@@ -217,12 +217,12 @@
     .open-cast .ring { width: 92px; height: 92px; border-radius: 50%; box-shadow: 0 0 0 3px rgba(255,255,255,.14); }
     .open-cast .ring.boss { box-shadow: 0 0 0 3px var(--signal); }
     .vals { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; margin-top: 8px; }
-    .val { display: flex; flex-direction: column; text-decoration: none; color: var(--ink); background: var(--page); border-top: 4px solid var(--v); padding: 22px 20px 24px; min-height: 250px; transition: background .2s ease, transform .2s ease; }
+    .val { --v: var(--river); display: flex; flex-direction: column; text-decoration: none; color: var(--ink); background: var(--page); border-top: 4px solid var(--v); padding: 22px 20px 26px; transition: background .2s ease, transform .2s ease; }
     .val:hover { background: #ECE7DA; transform: translateY(-2px); }
     .val .vn { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--v); }
     .val .vd { font-size: 14.5px; line-height: 1.5; color: var(--muted); margin-top: 10px; flex: 1; }
-    .val .vt { display: flex; align-items: center; gap: 10px; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--rule); font-family: var(--serif); font-weight: 600; font-size: 17px; line-height: 1.25; }
-    .val .vt .ring { width: 40px; height: 40px; flex: none; }
+    .val .vt { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; margin-top: 16px; font-family: var(--serif); font-weight: 600; font-size: 19px; line-height: 1.25; }
+    .val .vt .ring { width: 72px; height: 72px; flex: none; }
     .boss-band { background: var(--night); color: #fff; padding: 104px 0; }
     .boss-band .wrap { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 64px; align-items: center; }
     .boss-band .ring { width: 240px; height: 240px; border-radius: 50%; box-shadow: 0 0 0 4px var(--signal); }
@@ -389,11 +389,11 @@
 </div>
 </a>
 <a href="#" class="door chap" onclick="return show('valores')">
-<div class="door-cast" aria-hidden="true"><div class="grid"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-helena"/></svg></div><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-rosilene"/></svg></div><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-juliana"/></svg></div><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-ricardo"/></svg></div><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-marcos"/></svg></div><div class="ring boss"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-toninho"/></svg></div></div></div>
+<div class="duo"><img src="https://images.unsplash.com/photo-1778793920279-fa83b2dd4f63?auto=format&fit=crop&w=1400&q=80" alt="" loading="lazy" /></div></div>
 <div class="txt">
 <div class="kicker">Capítulo 2</div>
 <h3>Quando o certo custa caro</h3>
-<p>Cinco dilemas, um para cada valor ético: igualdade, equidade, respeito, honestidade e liberdade. Em todos eles, Toninho tem um ponto.</p>
+<p>Cinco pessoas da Confluência diante de escolhas em que fazer o certo tem um preço.</p>
 <span class="go">Abrir o capítulo</span>
 </div>
 </a>
@@ -683,14 +683,12 @@
 
 <!-- ═════════ CAPÍTULO 2 · VALORES ═════════ -->
 <main id="valores" class="page">
-<header class="opening plain">
+<header class="opening">
+<div class="duo"><img src="https://images.unsplash.com/photo-1766229034549-0103e6d4a75f?auto=format&fit=crop&w=2000&q=80" alt="" /></div>
 <div class="wrap">
-<div>
 <div class="place">Capítulo 2 · Aula 2: Valores</div>
 <h1>Quando o certo custa caro</h1>
-<p class="sub">Cinco pessoas da Confluência, cinco valores éticos e um presidente do Conselho que sempre tem um ponto.</p>
-</div>
-<div class="open-cast" aria-hidden="true"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-helena"/></svg></div><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-rosilene"/></svg></div><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-juliana"/></svg></div><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-ricardo"/></svg></div><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-marcos"/></svg></div><div class="ring boss"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-toninho"/></svg></div></div>
+<p class="sub">Os dilemas éticos da Confluência.</p>
 </div>
 </header>
 
@@ -699,7 +697,7 @@
 <h2>Saber o que é certo nunca foi a parte difícil.</h2>
 <div class="prose">
 <p>Depois da reunião do Conselho, Helena pendurou o mapa dos doze stakeholders na parede da sala da diretoria. Saber de quem a Confluência depende ajudava a entender o ano que não fechou. Não ajudava em outra coisa: nos momentos em que alguém, dentro da cooperativa, sabia exatamente o que era certo e sabia também quanto ia custar.</p>
-<p>Nos últimos meses de 2026, cinco pessoas da Confluência viveram um desses momentos. Em cada um, um dos cinco valores éticos estava em jogo. E, em cada um, o preço de fazer o certo era concreto: uma promoção, um posto, um cliente, um bônus, um mandato.</p>
+<p>Nos últimos meses de 2026, cinco pessoas da Confluência viveram um desses momentos. Em cada um, o preço de fazer o certo era concreto: uma promoção, um posto, um cliente, um bônus, um mandato.</p>
 </div>
 </div>
 </section>
@@ -708,10 +706,8 @@
 <div class="wrap">
 <div class="ring"><svg class="av" viewBox="0 0 120 120" role="img" aria-label="Toninho"><use href="#av-toninho"/></svg></div>
 <div>
-<div class="k">Presente nos cinco dilemas</div>
 <h2>Antônio Carlos Brandão, o Toninho</h2>
 <p>Sessenta e um anos, cafeicultor em Três Pontas, neto do fundador José Brandão e presidente do Conselho de Administração. Conhece pelo nome metade dos cafeicultores do Sul de Minas. Fala devagar, escuta até o fim e não levanta a voz.</p>
-<p class="punch">Toninho nunca diz que o errado é certo. Diz que o certo, naquele caso, tem um preço alto demais. E sempre tem um ponto.</p>
 </div>
 </div>
 </section>
@@ -719,19 +715,17 @@
 <section class="block" style="padding-bottom:40px">
 <div class="wrap">
 <h2 class="sec">Os cinco dilemas</h2>
-<div class="vals"><a href="#d1" class="val" style="--v:#1B3A6B" onclick="document.getElementById('d1').scrollIntoView({behavior:'smooth'});return false"><span class="vn">1 · Igualdade</span><span class="vd">Ninguém é tratado pior por causa de quem é.</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-helena"/></svg></div>A melhor candidata</span></a><a href="#d2" class="val" style="--v:#2E6A5C" onclick="document.getElementById('d2').scrollIntoView({behavior:'smooth'});return false"><span class="vn">2 · Equidade</span><span class="vd">Tratar diferente com uma boa razão.</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-rosilene"/></svg></div>Os que chegaram depois</span></a><a href="#d3" class="val" style="--v:#A64B30" onclick="document.getElementById('d3').scrollIntoView({behavior:'smooth'});return false"><span class="vn">3 · Respeito</span><span class="vd">A dignidade é um limite.</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-juliana"/></svg></div>Eles aceitaram vir</span></a><a href="#d4" class="val" style="--v:#8A6418" onclick="document.getElementById('d4').scrollIntoView({behavior:'smooth'});return false"><span class="vn">4 · Honestidade</span><span class="vd">Não enganar, nem por omissão.</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-ricardo"/></svg></div>O consórcio da dona Aparecida</span></a><a href="#d5" class="val" style="--v:#6B4C7A" onclick="document.getElementById('d5').scrollIntoView({behavior:'smooth'});return false"><span class="vn">5 · Liberdade</span><span class="vd">Escolher, agir e falar sem coação.</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-marcos"/></svg></div>O analista que falou demais</span></a></div>
+<div class="vals"><a href="#d1" class="val" onclick="document.getElementById('d1').scrollIntoView({behavior:'smooth'});return false"><span class="vn">Dilema 1</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-helena"/></svg></div>A melhor candidata</span></a><a href="#d2" class="val" onclick="document.getElementById('d2').scrollIntoView({behavior:'smooth'});return false"><span class="vn">Dilema 2</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-rosilene"/></svg></div>Os que chegaram depois</span></a><a href="#d3" class="val" onclick="document.getElementById('d3').scrollIntoView({behavior:'smooth'});return false"><span class="vn">Dilema 3</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-juliana"/></svg></div>Eles aceitaram vir</span></a><a href="#d4" class="val" onclick="document.getElementById('d4').scrollIntoView({behavior:'smooth'});return false"><span class="vn">Dilema 4</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-ricardo"/></svg></div>O consórcio da dona Aparecida</span></a><a href="#d5" class="val" onclick="document.getElementById('d5').scrollIntoView({behavior:'smooth'});return false"><span class="vn">Dilema 5</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-marcos"/></svg></div>O analista que falou demais</span></a></div>
 </div>
 </section>
 
 <section class="dilemas">
 <div class="wrap">
 
-<article class="dilema" id="d1" style="--v:#1B3A6B">
+<article class="dilema" id="d1">
 <div class="d-side">
 <div class="d-num">Dilema 1</div>
-<div class="d-val">Igualdade</div>
 <h3>A melhor candidata</h3>
-<p class="d-def">Reconhecer que todas as pessoas têm o mesmo valor e os mesmos direitos. Ninguém pode ser tratado pior por causa de quem é.</p>
 <ul class="cast"><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-helena"/></svg></div><div><b>Helena Vilela</b><span>Diretora executiva</span></div></li><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-camila"/></svg></div><div><b>Camila Rocha</b><span>Finalista à gerência regional de BH</span></div></li><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-rodrigo"/></svg></div><div><b>Rodrigo Lage</b><span>Finalista à gerência regional de BH</span></div></li><li class="boss"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-toninho"/></svg></div><div><b>Toninho</b><span>Presidente do Conselho</span></div></li></ul>
 </div>
 <div class="d-body">
@@ -741,12 +735,10 @@
 <p class="d-end">A carta-proposta para Camila estava pronta na mesa. Faltava a assinatura.</p>
 </div>
 </article>
-<article class="dilema" id="d2" style="--v:#2E6A5C">
+<article class="dilema" id="d2">
 <div class="d-side">
 <div class="d-num">Dilema 2</div>
-<div class="d-val">Equidade</div>
 <h3>Os que chegaram depois</h3>
-<p class="d-def">Tratar de forma justa pessoas em situações diferentes, conforme a contribuição, a necessidade ou a desvantagem de cada uma.</p>
 <ul class="cast"><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-rosilene"/></svg></div><div><b>Rosilene Batista</b><span>Gerente do posto de Linhares</span></div></li><li class="boss"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-toninho"/></svg></div><div><b>Toninho</b><span>Presidente do Conselho</span></div></li></ul>
 </div>
 <div class="d-body">
@@ -756,12 +748,10 @@
 <p class="d-end">Rosilene olhou a lista dos cooperados que esperavam uma resposta. Sem o posto, eles teriam de ir até Vitória para falar com alguém da cooperativa da qual são donos.</p>
 </div>
 </article>
-<article class="dilema" id="d3" style="--v:#A64B30">
+<article class="dilema" id="d3">
 <div class="d-side">
 <div class="d-num">Dilema 3</div>
-<div class="d-val">Respeito</div>
 <h3>Eles aceitaram vir</h3>
-<p class="d-def">Tratar cada pessoa como alguém que tem dignidade própria e não ultrapassar os limites que ela estabelece.</p>
 <ul class="cast"><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-juliana"/></svg></div><div><b>Juliana Prado</b><span>Analista de crédito rural, Carmo de Minas</span></div></li><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-sergio"/></svg></div><div><b>Sérgio Mendes</b><span>Segundo maior cooperado da Confluência</span></div></li><li class="boss"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-toninho"/></svg></div><div><b>Toninho</b><span>Presidente do Conselho</span></div></li></ul>
 </div>
 <div class="d-body">
@@ -771,12 +761,10 @@
 <p class="d-end">O sistema pedia o parecer até sexta.</p>
 </div>
 </article>
-<article class="dilema" id="d4" style="--v:#8A6418">
+<article class="dilema" id="d4">
 <div class="d-side">
 <div class="d-num">Dilema 4</div>
-<div class="d-val">Honestidade</div>
 <h3>O consórcio da dona Aparecida</h3>
-<p class="d-def">Ser fiel aos fatos: dizer a verdade que se conhece e não esconder o que o outro precisa saber para tomar uma decisão informada.</p>
 <ul class="cast"><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-ricardo"/></svg></div><div><b>Ricardo Assis</b><span>Gerente do posto de Três Pontas</span></div></li><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-aparecida"/></svg></div><div><b>Dona Aparecida</b><span>Cooperada desde 1994</span></div></li><li class="boss"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-toninho"/></svg></div><div><b>Toninho</b><span>Presidente do Conselho</span></div></li></ul>
 </div>
 <div class="d-body">
@@ -786,12 +774,10 @@
 <p class="d-end">O assistente falou baixo, do lado dele: <em>“Ela pode dar lance e sair logo. Não é mentira. E todo mundo aqui precisa desse bônus.”</em></p>
 </div>
 </article>
-<article class="dilema" id="d5" style="--v:#6B4C7A">
+<article class="dilema" id="d5">
 <div class="d-side">
 <div class="d-num">Dilema 5</div>
-<div class="d-val">Liberdade</div>
 <h3>O analista que falou demais</h3>
-<p class="d-def">Poder escolher, agir e dizer o que pensa sem coação, desde que a mesma liberdade valha para todos.</p>
 <ul class="cast"><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-marcos"/></svg></div><div><b>Marcos Teixeira</b><span>Superintendente de BH</span></div></li><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-pedro"/></svg></div><div><b>Pedro Aguiar</b><span>Analista de investimentos e cooperado</span></div></li><li class="boss"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-toninho"/></svg></div><div><b>Toninho</b><span>Presidente do Conselho</span></div></li></ul>
 </div>
 <div class="d-body">
