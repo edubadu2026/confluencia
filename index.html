@@ -211,6 +211,9 @@
 
 
     /* ─── Capítulo 2 · Valores ─── */
+    .op-fork .duo { background: linear-gradient(180deg, var(--river) 0%, var(--river) 66%, var(--night) 100%); }
+    .op-fork .duo img { height: 86%; object-position: center bottom; -webkit-mask-image: linear-gradient(180deg, #000 80%, transparent 100%); mask-image: linear-gradient(180deg, #000 80%, transparent 100%); }
+    .op-fork .duo::after { background: linear-gradient(180deg, rgba(15,32,28,0.55) 0%, rgba(15,32,28,0.12) 32%, rgba(15,32,28,0.25) 68%, rgba(15,32,28,0.9) 100%); }
     .av { display: block; width: 100%; height: 100%; }
     .opening.plain { min-height: 82vh; background: radial-gradient(120% 90% at 85% 20%, #24564A 0%, var(--ink) 45%, var(--night) 100%); }
     .opening.plain .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 48px; align-items: end; }
@@ -684,8 +687,8 @@
 
 <!-- ═════════ CAPÍTULO 2 · VALORES ═════════ -->
 <main id="valores" class="page">
-<header class="opening">
-<div class="duo"><img src="https://images.unsplash.com/photo-1766229034549-0103e6d4a75f?auto=format&fit=crop&w=2000&h=1125&crop=bottom&q=80" alt="" style="object-position: center bottom" /></div>
+<header class="opening op-fork">
+<div class="duo"><img src="https://images.unsplash.com/photo-1766229034549-0103e6d4a75f?auto=format&rect=0,600,3264,1848&w=2000&q=80" alt="" /></div>
 <div class="wrap">
 <div class="place">Capítulo 2 · Aula 2: Valores</div>
 <h1>Quando o certo custa caro</h1>
