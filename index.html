@@ -208,6 +208,82 @@
     .reset:hover { color: var(--river); text-decoration: underline; }
     .prof-note { font-family: var(--serif); font-size: 19px; line-height: 1.6; color: var(--ink); max-width: 62ch; margin-top: 32px; padding: 24px 28px; background: var(--page); border-left: 3px solid var(--signal); }
 
+
+    /* ─── Capítulo 2 · Valores ─── */
+    .av { display: block; width: 100%; height: 100%; }
+    .opening.plain { min-height: 82vh; background: radial-gradient(120% 90% at 85% 20%, #24564A 0%, var(--ink) 45%, var(--night) 100%); }
+    .opening.plain .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 48px; align-items: end; }
+    .open-cast { display: grid; grid-template-columns: repeat(3, 92px); gap: 14px; padding-bottom: 8px; }
+    .open-cast .ring { width: 92px; height: 92px; border-radius: 50%; box-shadow: 0 0 0 3px rgba(255,255,255,.14); }
+    .open-cast .ring.boss { box-shadow: 0 0 0 3px var(--signal); }
+    .vals { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; margin-top: 8px; }
+    .val { display: flex; flex-direction: column; text-decoration: none; color: var(--ink); background: var(--page); border-top: 4px solid var(--v); padding: 22px 20px 24px; min-height: 250px; transition: background .2s ease, transform .2s ease; }
+    .val:hover { background: #ECE7DA; transform: translateY(-2px); }
+    .val .vn { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--v); }
+    .val .vd { font-size: 14.5px; line-height: 1.5; color: var(--muted); margin-top: 10px; flex: 1; }
+    .val .vt { display: flex; align-items: center; gap: 10px; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--rule); font-family: var(--serif); font-weight: 600; font-size: 17px; line-height: 1.25; }
+    .val .vt .ring { width: 40px; height: 40px; flex: none; }
+    .boss-band { background: var(--night); color: #fff; padding: 104px 0; }
+    .boss-band .wrap { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 64px; align-items: center; }
+    .boss-band .ring { width: 240px; height: 240px; border-radius: 50%; box-shadow: 0 0 0 4px var(--signal); }
+    .boss-band .k { font-size: 14px; color: var(--signal); font-weight: 500; margin-bottom: 12px; }
+    .boss-band h2 { font-family: var(--serif); font-weight: 600; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1; }
+    .boss-band p { font-family: var(--serif); font-size: 19.5px; line-height: 1.65; color: rgba(255,255,255,.84); margin-top: 20px; max-width: 60ch; }
+    .boss-band p.punch { font-style: italic; color: #fff; font-size: 22px; border-left: 3px solid var(--signal); padding-left: 20px; }
+    .dilemas { padding: 40px 0 72px; }
+    .dilema { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 72px; padding: 80px 0; border-top: 1px solid var(--rule); scroll-margin-top: 24px; }
+    .dilema:first-child { border-top: 0; }
+    .d-side { position: sticky; top: 32px; align-self: start; }
+    .d-num { font-size: 14px; color: var(--muted); font-weight: 500; }
+    .d-val { display: inline-block; margin-top: 10px; background: var(--v); color: #fff; font-size: 13px; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; padding: 6px 12px; border-radius: 2px; }
+    .d-side h3 { font-family: var(--serif); font-weight: 600; font-size: clamp(30px, 3vw, 42px); line-height: 1.08; color: var(--ink); margin-top: 18px; }
+    .d-def { font-size: 15px; line-height: 1.6; color: var(--muted); margin-top: 16px; padding-left: 14px; border-left: 2px solid var(--v); }
+    .cast { list-style: none; margin-top: 30px; display: grid; gap: 14px; }
+    .cast li { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 14px; align-items: center; }
+    .cast .ring { width: 56px; height: 56px; }
+    .cast b { display: block; font-family: var(--serif); font-size: 18px; color: var(--ink); line-height: 1.2; }
+    .cast span { display: block; font-size: 13.5px; color: var(--muted); line-height: 1.35; margin-top: 2px; }
+    .cast li.boss .ring { box-shadow: 0 0 0 2px var(--signal); border-radius: 50%; }
+    .d-body p { font-family: var(--serif); font-size: 19.5px; line-height: 1.72; margin-bottom: 22px; max-width: 64ch; }
+    .d-body em { font-style: italic; }
+    .fala { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 20px; margin: 34px 0 34px; padding: 28px 30px; background: var(--page); border-left: 3px solid var(--signal); max-width: 64ch; }
+    .fala .ring { width: 64px; height: 64px; border-radius: 50%; box-shadow: 0 0 0 2px var(--signal); }
+    .fala .who { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #8A6418; margin-bottom: 8px; }
+    .fala blockquote p { font-size: 19px; line-height: 1.66; color: var(--ink); margin-bottom: 14px; }
+    .fala blockquote p:last-child { margin-bottom: 0; }
+    .d-body p.d-end { font-weight: 600; color: var(--ink); border-top: 1px solid var(--rule); padding-top: 22px; margin-top: 8px; }
+    .fine { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--rule); font-size: 14px; line-height: 1.6; color: var(--muted); max-width: 80ch; }
+    .door-cast { background: radial-gradient(110% 100% at 30% 20%, #2C6556 0%, var(--ink) 55%, var(--night) 100%); display: flex; align-items: center; justify-content: center; min-height: 320px; }
+    .door-cast .grid { display: grid; grid-template-columns: repeat(3, 96px); gap: 18px; }
+    .door-cast .ring { width: 96px; height: 96px; border-radius: 50%; box-shadow: 0 0 0 3px rgba(255,255,255,.12); transition: transform .3s ease; }
+    .door-cast .ring.boss { box-shadow: 0 0 0 3px var(--signal); }
+    .door:hover .door-cast .ring { transform: scale(1.04); }
+    .chapters .door + .door { margin-top: 24px; }
+    @media (max-width: 1000px) {
+      .opening.plain .wrap { grid-template-columns: 1fr; }
+      .open-cast { grid-template-columns: repeat(6, 64px); }
+      .open-cast .ring { width: 64px; height: 64px; }
+      .vals { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .boss-band .wrap { grid-template-columns: 1fr; gap: 32px; }
+      .boss-band .ring { width: 160px; height: 160px; }
+      .dilema { grid-template-columns: 1fr; gap: 32px; padding: 64px 0; }
+      .d-side { position: static; }
+    }
+    @media (max-width: 640px) {
+      .topnav ul { gap: 12px; }
+      .topnav a.link { font-size: 13px; white-space: nowrap; }
+      .logo > span { display: none; }
+      .open-cast { grid-template-columns: repeat(6, 44px); gap: 8px; }
+      .open-cast .ring { width: 44px; height: 44px; }
+      .vals { grid-template-columns: 1fr; }
+      .val { min-height: 0; }
+      .boss-band { padding: 72px 0; }
+      .d-body p, .fala blockquote p { font-size: 17.5px; }
+      .fala { grid-template-columns: 1fr; padding: 22px; }
+      .door-cast .grid { grid-template-columns: repeat(3, 64px); gap: 12px; }
+      .door-cast .ring { width: 64px; height: 64px; }
+    }
+
     footer { background: var(--night); color: rgba(255,255,255,0.55); font-size: 14px; padding: 40px 0; }
     footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 
@@ -265,6 +341,7 @@
   </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="avclip"><circle cx="60" cy="60" r="60"/></clipPath><symbol id="av-toninho" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#F2E1B8"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#7B5A3A"/><path d="M50 88 L60 100 L70 88 Z" fill="#F3E6D3"/><path d="M47 88 L56 98 L50 104 Z" fill="#F7F2EA"/><path d="M73 88 L64 98 L70 104 Z" fill="#F7F2EA"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#E6AF86"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#E6AF86"/><circle cx="82" cy="58" r="5.5" fill="#E6AF86"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#E6AF86"/><path d="M38 57 C35 36 46 26 60 26 C74 26 85 36 82 57 C80 47 78 42 74 39 C70 35 66 34 60 34 C54 34 50 35 46 39 C42 42 40 47 38 57 Z" fill="#B9B7AF"/><path d="M46 49 Q51 46 56 48" stroke="#8E8C85" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#8E8C85" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M51 67 C54 63 58 64 60 65 C62 64 66 63 69 67 C65 69 62 68 60 67 C58 68 55 69 51 67 Z" fill="#B9B7AF"/><path d="M53 71.5 Q61 73.5 67.5 69" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-helena" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#D7E6DF"/><g clip-path="url(#avclip)"><path d="M35 58 C32 32 46 24 60 24 C74 24 88 32 85 58 C85 70 87 78 89 83 L31 83 C33 78 35 70 35 58 Z" fill="#3B2A22"/><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#1B3A6B"/><path d="M50 88 L60 102 L70 88 Z" fill="#FFFFFF"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#F0C7A6"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#F0C7A6"/><circle cx="82" cy="58" r="5.5" fill="#F0C7A6"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#F0C7A6"/><circle cx="37.5" cy="64.5" r="2" fill="#E2A945"/><circle cx="82.5" cy="64.5" r="2" fill="#E2A945"/><path d="M37 57 C36 34 48 26 62 27 C76 28 85 38 83 56 C80 44 72 38 64 36 C56 41 46 45 37 57 Z" fill="#3B2A22"/><path d="M46 49 Q51 46 56 48" stroke="#3B2A22" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#3B2A22" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-camila" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#E6DFEE"/><g clip-path="url(#avclip)"><path d="M34 60 C30 30 46 22 60 22 C76 22 90 30 86 60 C86 78 90 92 94 104 L26 104 C30 92 34 78 34 60 Z" fill="#2A1C16"/><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#2E6A5C"/><path d="M50 88 L60 102 L70 88 Z" fill="#FFFFFF"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#C98E66"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#C98E66"/><circle cx="82" cy="58" r="5.5" fill="#C98E66"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#C98E66"/><circle cx="37.5" cy="64.5" r="2" fill="#E2A945"/><circle cx="82.5" cy="64.5" r="2" fill="#E2A945"/><path d="M37 55 C36 34 46 27 60 27 C74 27 84 34 83 55 C78 42 68 36 57 37 C49 40 42 46 37 55 Z" fill="#2A1C16"/><path d="M46 49 Q51 46 56 48" stroke="#2A1C16" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#2A1C16" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M51.5 68 Q60 77 68.5 68 Z" fill="#FFFFFF" stroke="#7A2E24" stroke-width="2" stroke-linejoin="round"/></g></symbol><symbol id="av-rodrigo" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#E3E6EA"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#5D6A64"/><path d="M50 88 L60 104 L70 88 Z" fill="#FFFFFF"/><path d="M58 92 L62 92 L63 110 L60 114 L57 110 Z" fill="#E2A945"/><path d="M48 89 L60 108 L52 120 L40 94 Z" fill="rgba(0,0,0,.18)"/><path d="M72 89 L60 108 L68 120 L80 94 Z" fill="rgba(0,0,0,.18)"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#EDC3A0"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#EDC3A0"/><circle cx="82" cy="58" r="5.5" fill="#EDC3A0"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#EDC3A0"/><path d="M37 56 C35 34 46 25 60 25 C75 25 86 34 83 56 C81 46 77 40 72 37 C64 41 50 41 43 39 C39 44 38 50 37 56 Z" fill="#5A3D2B"/><path d="M46 49 Q51 46 56 48" stroke="#5A3D2B" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#5A3D2B" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M51.5 68 Q60 77 68.5 68 Z" fill="#FFFFFF" stroke="#7A2E24" stroke-width="2" stroke-linejoin="round"/></g></symbol><symbol id="av-rosilene" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#F5DCCB"/><g clip-path="url(#avclip)"><path d="M60 20 C84 20 92 36 92 56 C92 70 88 78 84 82 L36 82 C32 78 28 70 28 56 C28 36 36 20 60 20 Z" fill="#1E1512"/><circle cx="34.0" cy="67.0" r="9.5" fill="#1E1512"/><circle cx="30.5" cy="57.2" r="9.5" fill="#1E1512"/><circle cx="30.5" cy="46.8" r="9.5" fill="#1E1512"/><circle cx="34.0" cy="37.0" r="9.5" fill="#1E1512"/><circle cx="40.7" cy="29.0" r="9.5" fill="#1E1512"/><circle cx="49.7" cy="23.8" r="9.5" fill="#1E1512"/><circle cx="60.0" cy="22.0" r="9.5" fill="#1E1512"/><circle cx="70.3" cy="23.8" r="9.5" fill="#1E1512"/><circle cx="79.3" cy="29.0" r="9.5" fill="#1E1512"/><circle cx="86.0" cy="37.0" r="9.5" fill="#1E1512"/><circle cx="89.5" cy="46.8" r="9.5" fill="#1E1512"/><circle cx="89.5" cy="57.2" r="9.5" fill="#1E1512"/><circle cx="86.0" cy="67.0" r="9.5" fill="#1E1512"/><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#B5573B"/><path d="M50 88 L60 102 L70 88 Z" fill="#FFFFFF"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#7A4B32"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#7A4B32"/><circle cx="82" cy="58" r="5.5" fill="#7A4B32"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#7A4B32"/><circle cx="37.5" cy="64.5" r="2" fill="#E2A945"/><circle cx="82.5" cy="64.5" r="2" fill="#E2A945"/><path d="M38 51 C40 36 50 30 60 30 C70 30 80 36 82 51 C76 43 68 40 60 40 C52 40 44 43 38 51 Z" fill="#1E1512"/><path d="M46 49 Q51 46 56 48" stroke="#1E1512" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#1E1512" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M51.5 68 Q60 77 68.5 68 Z" fill="#FFFFFF" stroke="#7A2E24" stroke-width="2" stroke-linejoin="round"/></g></symbol><symbol id="av-juliana" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#DCE9E0"/><g clip-path="url(#avclip)"><path d="M78 34 C97 38 100 62 93 84 C90 68 86 54 79 46 Z" fill="#7A3E1E"/><circle cx="81" cy="38" r="4" fill="#E2A945"/><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#2E6A5C"/><path d="M50 88 L60 102 L70 88 Z" fill="#FFFFFF"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#F2CBAA"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#F2CBAA"/><circle cx="82" cy="58" r="5.5" fill="#F2CBAA"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#F2CBAA"/><path d="M37 54 C36 34 47 27 60 27 C73 27 84 34 83 54 C80 42 72 37 60 37 C48 37 40 42 37 54 Z" fill="#7A3E1E"/><path d="M46 49 Q51 46 56 48" stroke="#7A3E1E" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#7A3E1E" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-sergio" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#EFE6D2"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#3B4A3F"/><path d="M50 88 L60 100 L70 88 Z" fill="#F3E6D3"/><path d="M47 88 L56 98 L50 104 Z" fill="#F7F2EA"/><path d="M73 88 L64 98 L70 104 Z" fill="#F7F2EA"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#E2A67F"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#E2A67F"/><circle cx="82" cy="58" r="5.5" fill="#E2A67F"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#E2A67F"/><path d="M38 56 C39 75 49 83 60 83 C71 83 81 75 82 56 C80 65 76 71 70 72 C66 68 54 68 50 72 C44 71 40 65 38 56 Z" fill="#9E9C95"/><path d="M37 61 C35 51 37 43 42 38 C41 46 40 53 41 61 Z" fill="#9E9C95"/><path d="M83 61 C85 51 83 43 78 38 C79 46 80 53 79 61 Z" fill="#9E9C95"/><path d="M46 49 Q51 46 56 48" stroke="#9E9C95" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#9E9C95" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-ricardo" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#F2E1B8"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#2E6A5C"/><path d="M50 88 L60 102 L70 88 Z" fill="#FFFFFF"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#8D5A3B"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#8D5A3B"/><circle cx="82" cy="58" r="5.5" fill="#8D5A3B"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#8D5A3B"/><path d="M38 52 C37 34 47 28 60 28 C73 28 83 34 82 52 C79 42 72 37 60 37 C48 37 41 42 38 52 Z" fill="#1B1411"/><path d="M46 49 Q51 46 56 48" stroke="#1B1411" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#1B1411" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-aparecida" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#F1E4EA"/><g clip-path="url(#avclip)"><circle cx="60" cy="26" r="9" fill="#CFCBC3"/><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#7A5C8C"/><path d="M50 88 Q60 96 70 88 Z" fill="#F3E6D3"/><path d="M58 96 L62 96 L62 124 L58 124 Z" fill="rgba(0,0,0,.15)"/><circle cx="60" cy="104" r="1.8" fill="#F3E6D3"/><circle cx="60" cy="114" r="1.8" fill="#F3E6D3"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#E9BC97"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#E9BC97"/><circle cx="82" cy="58" r="5.5" fill="#E9BC97"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#E9BC97"/><path d="M38 55 C37 36 47 29 60 29 C73 29 83 36 82 55 C78 43 70 38 60 38 C50 38 42 43 38 55 Z" fill="#CFCBC3"/><path d="M46 49 Q51 46 56 48" stroke="#BDBAB3" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#BDBAB3" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M51.5 68 Q60 77 68.5 68 Z" fill="#FFFFFF" stroke="#7A2E24" stroke-width="2" stroke-linejoin="round"/><circle cx="51" cy="56" r="7" stroke="#2B2B2B" stroke-width="1.8" fill="rgba(255,255,255,.18)"/><circle cx="69" cy="56" r="7" stroke="#2B2B2B" stroke-width="1.8" fill="rgba(255,255,255,.18)"/><path d="M58 56 L62 56 M44 55 L39 54 M76 55 L81 54" stroke="#2B2B2B" stroke-width="1.8"/></g></symbol><symbol id="av-pedro" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#DDE5F0"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#1B3A6B"/><path d="M50 88 L60 102 L70 88 Z" fill="#FFFFFF"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#D9A07A"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#D9A07A"/><circle cx="82" cy="58" r="5.5" fill="#D9A07A"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#D9A07A"/><path d="M38 56 C39 75 49 83 60 83 C71 83 81 75 82 56 C80 65 76 71 70 72 C66 68 54 68 50 72 C44 71 40 65 38 56 Z" fill="#2B1D17"/><path d="M37 56 C35 34 46 25 60 25 C75 25 86 34 83 56 C81 46 77 40 72 37 C64 41 50 41 43 39 C39 44 38 50 37 56 Z" fill="#2B1D17"/><path d="M46 49 Q51 46 56 48" stroke="#2B1D17" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#2B1D17" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M51.5 68 Q60 77 68.5 68 Z" fill="#FFFFFF" stroke="#7A2E24" stroke-width="2" stroke-linejoin="round"/></g></symbol><symbol id="av-marcos" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#E4E8E2"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#16352E"/><path d="M50 88 L60 104 L70 88 Z" fill="#FFFFFF"/><path d="M58 92 L62 92 L63 110 L60 114 L57 110 Z" fill="#E2A945"/><path d="M48 89 L60 108 L52 120 L40 94 Z" fill="rgba(0,0,0,.18)"/><path d="M72 89 L60 108 L68 120 L80 94 Z" fill="rgba(0,0,0,.18)"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#EBC09C"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#EBC09C"/><circle cx="82" cy="58" r="5.5" fill="#EBC09C"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#EBC09C"/><path d="M37 56 C35 33 47 25 61 25 C76 25 86 34 83 56 C81 45 78 40 74 38 C66 38 56 36 50 33 C45 38 40 45 37 56 Z" fill="#4A4540"/><path d="M46 49 Q51 46 56 48" stroke="#4A4540" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#4A4540" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="7" stroke="#2B2B2B" stroke-width="1.8" fill="rgba(255,255,255,.18)"/><circle cx="69" cy="56" r="7" stroke="#2B2B2B" stroke-width="1.8" fill="rgba(255,255,255,.18)"/><path d="M58 56 L62 56 M44 55 L39 54 M76 55 L81 54" stroke="#2B2B2B" stroke-width="1.8"/></g></symbol></defs></svg>
 
 <header class="topnav">
 <div class="wrap">
@@ -276,6 +353,7 @@
 <li><a href="#" class="link active" data-page="inicio" onclick="return show('inicio')">Início</a></li>
 <li><a href="#" class="link" data-page="historia" onclick="return show('historia')">A história</a></li>
 <li><a href="#" class="link" data-page="stakeholders" onclick="return show('stakeholders')">Capítulo 1</a></li>
+<li><a href="#" class="link" data-page="valores" onclick="return show('valores')">Capítulo 2</a></li>
 </ul>
 </nav>
 </div>
@@ -307,6 +385,15 @@
 <div class="kicker">Capítulo 1</div>
 <h3>Os stakeholders da Confluência</h3>
 <p>Dos 23 cafeicultores de 1991 aos 110 mil cooperados de hoje, e os doze atores de quem a cooperativa depende, ou que dependem dela.</p>
+<span class="go">Abrir o capítulo</span>
+</div>
+</a>
+<a href="#" class="door chap" onclick="return show('valores')">
+<div class="door-cast" aria-hidden="true"><div class="grid"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-helena"/></svg></div><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-rosilene"/></svg></div><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-juliana"/></svg></div><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-ricardo"/></svg></div><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-marcos"/></svg></div><div class="ring boss"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-toninho"/></svg></div></div></div>
+<div class="txt">
+<div class="kicker">Capítulo 2</div>
+<h3>Quando o certo custa caro</h3>
+<p>Cinco dilemas, um para cada valor ético: igualdade, equidade, respeito, honestidade e liberdade. Em todos eles, Toninho tem um ponto.</p>
 <span class="go">Abrir o capítulo</span>
 </div>
 </a>
@@ -589,6 +676,132 @@
 </div>
 
 <div class="key-link"><button type="button" class="reset" id="env-reset">Fechar todos os envelopes</button> · <a href="#" onclick="return show('gabarito')">Gabarito da matriz</a></div>
+<a href="#" class="next" style="margin-top:72px" onclick="return show('valores')"><div><div class="kicker">Capítulo 2</div><h3>Quando o certo custa caro</h3></div><span class="go">Abrir o capítulo</span></a>
+</div>
+</section>
+</main>
+
+<!-- ═════════ CAPÍTULO 2 · VALORES ═════════ -->
+<main id="valores" class="page">
+<header class="opening plain">
+<div class="wrap">
+<div>
+<div class="place">Capítulo 2 · Aula 2: Valores</div>
+<h1>Quando o certo custa caro</h1>
+<p class="sub">Cinco pessoas da Confluência, cinco valores éticos e um presidente do Conselho que sempre tem um ponto.</p>
+</div>
+<div class="open-cast" aria-hidden="true"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-helena"/></svg></div><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-rosilene"/></svg></div><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-juliana"/></svg></div><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-ricardo"/></svg></div><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-marcos"/></svg></div><div class="ring boss"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-toninho"/></svg></div></div>
+</div>
+</header>
+
+<section class="block">
+<div class="wrap statement">
+<h2>Saber o que é certo nunca foi a parte difícil.</h2>
+<div class="prose">
+<p>Depois da reunião do Conselho, Helena pendurou o mapa dos doze stakeholders na parede da sala da diretoria. Saber de quem a Confluência depende ajudava a entender o ano que não fechou. Não ajudava em outra coisa: nos momentos em que alguém, dentro da cooperativa, sabia exatamente o que era certo e sabia também quanto ia custar.</p>
+<p>Nos últimos meses de 2026, cinco pessoas da Confluência viveram um desses momentos. Em cada um, um dos cinco valores éticos estava em jogo. E, em cada um, o preço de fazer o certo era concreto: uma promoção, um posto, um cliente, um bônus, um mandato.</p>
+</div>
+</div>
+</section>
+
+<section class="boss-band">
+<div class="wrap">
+<div class="ring"><svg class="av" viewBox="0 0 120 120" role="img" aria-label="Toninho"><use href="#av-toninho"/></svg></div>
+<div>
+<div class="k">Presente nos cinco dilemas</div>
+<h2>Antônio Carlos Brandão, o Toninho</h2>
+<p>Sessenta e um anos, cafeicultor em Três Pontas, neto do fundador José Brandão e presidente do Conselho de Administração. Conhece pelo nome metade dos cafeicultores do Sul de Minas. Fala devagar, escuta até o fim e não levanta a voz.</p>
+<p class="punch">Toninho nunca diz que o errado é certo. Diz que o certo, naquele caso, tem um preço alto demais. E sempre tem um ponto.</p>
+</div>
+</div>
+</section>
+
+<section class="block" style="padding-bottom:40px">
+<div class="wrap">
+<h2 class="sec">Os cinco dilemas</h2>
+<div class="vals"><a href="#d1" class="val" style="--v:#1B3A6B" onclick="document.getElementById('d1').scrollIntoView({behavior:'smooth'});return false"><span class="vn">1 · Igualdade</span><span class="vd">Ninguém é tratado pior por causa de quem é.</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-helena"/></svg></div>A melhor candidata</span></a><a href="#d2" class="val" style="--v:#2E6A5C" onclick="document.getElementById('d2').scrollIntoView({behavior:'smooth'});return false"><span class="vn">2 · Equidade</span><span class="vd">Tratar diferente com uma boa razão.</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-rosilene"/></svg></div>Os que chegaram depois</span></a><a href="#d3" class="val" style="--v:#A64B30" onclick="document.getElementById('d3').scrollIntoView({behavior:'smooth'});return false"><span class="vn">3 · Respeito</span><span class="vd">A dignidade é um limite.</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-juliana"/></svg></div>Eles aceitaram vir</span></a><a href="#d4" class="val" style="--v:#8A6418" onclick="document.getElementById('d4').scrollIntoView({behavior:'smooth'});return false"><span class="vn">4 · Honestidade</span><span class="vd">Não enganar, nem por omissão.</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-ricardo"/></svg></div>O consórcio da dona Aparecida</span></a><a href="#d5" class="val" style="--v:#6B4C7A" onclick="document.getElementById('d5').scrollIntoView({behavior:'smooth'});return false"><span class="vn">5 · Liberdade</span><span class="vd">Escolher, agir e falar sem coação.</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-marcos"/></svg></div>O analista que falou demais</span></a></div>
+</div>
+</section>
+
+<section class="dilemas">
+<div class="wrap">
+
+<article class="dilema" id="d1" style="--v:#1B3A6B">
+<div class="d-side">
+<div class="d-num">Dilema 1</div>
+<div class="d-val">Igualdade</div>
+<h3>A melhor candidata</h3>
+<p class="d-def">Reconhecer que todas as pessoas têm o mesmo valor e os mesmos direitos. Ninguém pode ser tratado pior por causa de quem é.</p>
+<ul class="cast"><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-helena"/></svg></div><div><b>Helena Vilela</b><span>Diretora executiva</span></div></li><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-camila"/></svg></div><div><b>Camila Rocha</b><span>Finalista à gerência regional de BH</span></div></li><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-rodrigo"/></svg></div><div><b>Rodrigo Lage</b><span>Finalista à gerência regional de BH</span></div></li><li class="boss"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-toninho"/></svg></div><div><b>Toninho</b><span>Presidente do Conselho</span></div></li></ul>
+</div>
+<div class="d-body">
+<p>Helena passou três semanas escolhendo quem ocuparia a gerência regional de Belo Horizonte, a região que concentra os cooperados urbanos e quase metade dos depósitos. Sobraram dois finalistas. <strong>Camila Rocha</strong>, 34 anos, teve as melhores notas em todas as etapas, conhecia a carteira urbana como ninguém e tinha trazido para a Confluência, sozinha, três das maiores empresas cooperadas de BH. <strong>Rodrigo Lage</strong> era bom, mas era claramente o segundo.</p><p>Na entrevista final, sem que ninguém perguntasse, Camila contou que estava grávida de quatro meses. Disse que preferia que Helena soubesse por ela.</p><p>Helena mencionou a escolha na reunião do Conselho. À noite, Toninho ligou. Não levantou a voz.</p>
+<figure class="fala"><div class="ring"><svg class="av" viewBox="0 0 120 120" role="img" aria-label="Toninho"><use href="#av-toninho"/></svg></div><div><div class="who">Toninho</div><blockquote><p>“Helena, eu não tenho nada contra a moça. Mas faz a conta comigo. Ela sai de licença em abril, bem na abertura do Plano Safra, e volta em outubro, com a campanha encerrada. A regional fica seis meses sem comando no período que define o ano. Quem paga não é a Confluência, são os 77 mil cooperados de BH, que vão ser atendidos por um interino.</p><p>Você mesma diz que a gente tem de pensar em todos os stakeholders. Contrata o Rodrigo. Ninguém precisa saber o motivo: é só dizer que o perfil dele encaixa melhor. Daqui a dois anos, a Camila tem outra chance.”</p></blockquote></div></figure>
+<p>Helena sabia que deixar de contratar uma mulher por estar grávida é discriminação, proibida pela Lei 9.029, de 1995. Sabia também que a renovação do mandato dela, que vence em dezembro, seria votada pelo Conselho que Toninho preside. E sabia que o argumento dele não era tolo: a licença ia mesmo cair no pior momento do ano.</p>
+<p class="d-end">A carta-proposta para Camila estava pronta na mesa. Faltava a assinatura.</p>
+</div>
+</article>
+<article class="dilema" id="d2" style="--v:#2E6A5C">
+<div class="d-side">
+<div class="d-num">Dilema 2</div>
+<div class="d-val">Equidade</div>
+<h3>Os que chegaram depois</h3>
+<p class="d-def">Tratar de forma justa pessoas em situações diferentes, conforme a contribuição, a necessidade ou a desvantagem de cada uma.</p>
+<ul class="cast"><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-rosilene"/></svg></div><div><b>Rosilene Batista</b><span>Gerente do posto de Linhares</span></div></li><li class="boss"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-toninho"/></svg></div><div><b>Toninho</b><span>Presidente do Conselho</span></div></li></ul>
+</div>
+<div class="d-body">
+<p><strong>Rosilene Batista</strong> dirigia a pequena cooperativa de Linhares até ela ser incorporada pela Confluência, em 2025. Hoje é gerente do posto. Conhece pelo nome quase todos os seus 6 mil cooperados: pescadores, agricultores familiares e comerciantes do Baixo Rio Doce. Muitos perderam o sustento quando a lama da barragem de Mariana chegou à foz, em 2015. A pesca ficou proibida por anos. Alguns até hoje não sabem se o peixe que vendem é seguro, e a indenização de boa parte deles ainda não saiu.</p><p>Rosilene montou uma proposta: uma linha de crédito com taxa menor e carência maior para os cooperados atingidos, bancada em parte pelo FATES, o fundo que as cooperativas reservam para assistência e educação dos associados. Com documentos e laudos, provou que eles largaram atrás por um dano que não causaram. A proposta iria à reunião do Conselho na quinta-feira.</p><p>Na terça, Toninho ligou para ela.</p>
+<figure class="fala"><div class="ring"><svg class="av" viewBox="0 0 120 120" role="img" aria-label="Toninho"><use href="#av-toninho"/></svg></div><div><div class="who">Toninho</div><blockquote><p>“Rosilene, eu entendo a sua gente, de verdade. Mas olha o ano que a gente teve. As sobras caíram pela metade. A geada levou um terço da safra de muito cafeicultor que está nesta cooperativa há trinta e cinco anos, e eles também perderam o que não causaram. Ninguém propôs taxa especial para eles.</p><p>Se o Conselho aprova uma regra que vale só para quem chegou há um ano, eu vou ter que explicar na assembleia por que o filho do fundador paga mais caro que o pescador de Linhares. Cooperativa é a mesma regra para todos. Isso também é um valor.”</p></blockquote></div></figure>
+<p>Antes de desligar, ele acrescentou: <em>“O seu posto ainda dá prejuízo, você sabe. Tem gente no Conselho querendo fechar. Se você retirar essa proposta, eu seguro o posto aberto mais dois anos. Se ela for à votação e perder, eu não seguro mais nada.”</em></p>
+<p class="d-end">Rosilene olhou a lista dos cooperados que esperavam uma resposta. Sem o posto, eles teriam de ir até Vitória para falar com alguém da cooperativa da qual são donos.</p>
+</div>
+</article>
+<article class="dilema" id="d3" style="--v:#A64B30">
+<div class="d-side">
+<div class="d-num">Dilema 3</div>
+<div class="d-val">Respeito</div>
+<h3>Eles aceitaram vir</h3>
+<p class="d-def">Tratar cada pessoa como alguém que tem dignidade própria e não ultrapassar os limites que ela estabelece.</p>
+<ul class="cast"><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-juliana"/></svg></div><div><b>Juliana Prado</b><span>Analista de crédito rural, Carmo de Minas</span></div></li><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-sergio"/></svg></div><div><b>Sérgio Mendes</b><span>Segundo maior cooperado da Confluência</span></div></li><li class="boss"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-toninho"/></svg></div><div><b>Toninho</b><span>Presidente do Conselho</span></div></li></ul>
+</div>
+<div class="d-body">
+<p><strong>Juliana Prado</strong>, 29 anos, analista de crédito rural do posto de Carmo de Minas, foi vistoriar a fazenda de <strong>Sérgio Mendes</strong>, o segundo maior cooperado da Confluência. Ele pedia R$ 3 milhões para comprar um secador de café. A vistoria era rotina: medir a área, ver a lavoura, conferir as garantias.</p><p>No fundo da propriedade, longe da sede, ela encontrou um galpão de telha de amianto. Lá dormiam 30 colhedores trazidos do Vale do Jequitinhonha: colchões no chão, um banheiro para todos, a água num tambor. Um rapaz de 19 anos contou, olhando para os lados, que o turmeiro guardava os documentos de todos “para não perder” e que a comida era descontada do pagamento no fim da safra. Ele não sabia quanto devia. Juliana tirou fotos.</p><p>Sérgio não se abalou: <em>“Essa turma é do gato, é terceirizada. Eu pago o gato, o gato paga eles. E ninguém trouxe ninguém amarrado. Eles aceitaram vir.”</em></p><p>À noite, Toninho, que é compadre de Sérgio, ligou para Juliana. Foi educado.</p>
+<figure class="fala"><div class="ring"><svg class="av" viewBox="0 0 120 120" role="img" aria-label="Toninho"><use href="#av-toninho"/></svg></div><div><div class="who">Toninho</div><blockquote><p>“Juliana, eu sei o que você viu, e não está certo. Mas pensa comigo. Se você põe isso no laudo, o crédito é negado e o Sérgio vai ao banco da praça no dia seguinte. O banco empresta, o secador sai do mesmo jeito, e os trinta continuam no galpão. A única diferença é que a cooperativa perde o direito de sentar com ele e exigir que melhore.</p><p>Dentro da cooperativa, a gente consegue mudar o Sérgio. Fora dela, ninguém consegue. Escreve “sem observações” e deixa comigo que eu converso com ele.”</p></blockquote></div></figure>
+<p>Juliana sabia que documentos retidos, dívida descontada no salário e alojamento degradante são os sinais que os fiscais usam para identificar trabalho análogo ao de escravo. Sabia também que a carteira de Sérgio pagava boa parte dos resultados do posto. E que, em Carmo de Minas, todo mundo saberia em uma semana quem tinha escrito o laudo.</p>
+<p class="d-end">O sistema pedia o parecer até sexta.</p>
+</div>
+</article>
+<article class="dilema" id="d4" style="--v:#8A6418">
+<div class="d-side">
+<div class="d-num">Dilema 4</div>
+<div class="d-val">Honestidade</div>
+<h3>O consórcio da dona Aparecida</h3>
+<p class="d-def">Ser fiel aos fatos: dizer a verdade que se conhece e não esconder o que o outro precisa saber para tomar uma decisão informada.</p>
+<ul class="cast"><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-ricardo"/></svg></div><div><b>Ricardo Assis</b><span>Gerente do posto de Três Pontas</span></div></li><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-aparecida"/></svg></div><div><b>Dona Aparecida</b><span>Cooperada desde 1994</span></div></li><li class="boss"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-toninho"/></svg></div><div><b>Toninho</b><span>Presidente do Conselho</span></div></li></ul>
+</div>
+<div class="d-body">
+<p>Era o último dia útil do mês, e o posto de Três Pontas estava com 92% da meta de consórcios. Se chegasse a 100%, os sete funcionários receberiam um salário a mais de bônus. Fernanda, a caixa, contava com esse dinheiro para o enxoval do bebê. <strong>Ricardo Assis</strong>, 36 anos, gerente do posto e filho de colhedor de café, contava com o resultado para disputar a gerência regional em janeiro.</p><p>Às quatro da tarde, entrou <strong>dona Aparecida</strong>, 71 anos, viúva de um dos 23 fundadores. Tinha vendido um pedaço de terra e estava com R$ 60 mil. Queria reformar a casa e ajudar a neta a entrar na faculdade no ano seguinte. O assistente já tinha preenchido a proposta de um consórcio de imóvel de R$ 80 mil, com taxa de administração de 18%. A carta podia sair no primeiro mês ou depois de dez anos. Dona Aparecida não sabia disso, porque ninguém tinha mentido para ela: apenas não tinham falado.</p><p>Na reunião de gerentes do mês anterior, Toninho tinha sido claro.</p>
+<figure class="fala"><div class="ring"><svg class="av" viewBox="0 0 120 120" role="img" aria-label="Toninho"><use href="#av-toninho"/></svg></div><div><div class="who">Toninho</div><blockquote><p>“Consórcio na Confluência não é empurrar produto. A taxa que o cooperado paga aqui volta para ele mesmo, nas sobras, porque ele é dono. Se a gente não vende, o banco da praça vende, com taxa pior e sem devolver nada.</p><p>Gerente que não vende está mandando o cooperado para o banco.”</p></blockquote></div></figure>
+<p>Dona Aparecida pegou a caneta, parou e olhou para Ricardo: <em>“Você conheceu o meu marido. Você faria isso no meu lugar?”</em></p>
+<p class="d-end">O assistente falou baixo, do lado dele: <em>“Ela pode dar lance e sair logo. Não é mentira. E todo mundo aqui precisa desse bônus.”</em></p>
+</div>
+</article>
+<article class="dilema" id="d5" style="--v:#6B4C7A">
+<div class="d-side">
+<div class="d-num">Dilema 5</div>
+<div class="d-val">Liberdade</div>
+<h3>O analista que falou demais</h3>
+<p class="d-def">Poder escolher, agir e dizer o que pensa sem coação, desde que a mesma liberdade valha para todos.</p>
+<ul class="cast"><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-marcos"/></svg></div><div><b>Marcos Teixeira</b><span>Superintendente de BH</span></div></li><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-pedro"/></svg></div><div><b>Pedro Aguiar</b><span>Analista de investimentos e cooperado</span></div></li><li class="boss"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-toninho"/></svg></div><div><b>Toninho</b><span>Presidente do Conselho</span></div></li></ul>
+</div>
+<div class="d-body">
+<p><strong>Pedro Aguiar</strong>, 31 anos, é analista de investimentos da regional de Belo Horizonte e, como todo funcionário, também é cooperado. Na assembleia de março, a mais tensa da história, pediu a palavra. Disse que os cooperados urbanos trazem 45% dos depósitos e não têm uma cadeira sequer no Conselho, e que as sobras caíram pela metade enquanto o Conselho aprovava crédito para as próprias famílias. Foi aplaudido por quase todos os poucos urbanos presentes.</p><p>Desde então, Pedro criou um grupo de mensagens com 4 mil cooperados de BH e Campinas. Explica como funciona a assembleia, publica os números do balanço e chama os cooperados a votar na eleição do Conselho de 2027. Não ofende ninguém e não divulga nada sigiloso. Mas já está claro que o grupo vai lançar uma chapa urbana.</p><p><strong>Marcos Teixeira</strong>, superintendente de BH e chefe de Pedro, recebeu um telefonema de Toninho.</p>
+<figure class="fala"><div class="ring"><svg class="av" viewBox="0 0 120 120" role="img" aria-label="Toninho"><use href="#av-toninho"/></svg></div><div><div class="who">Toninho</div><blockquote><p>“Marcos, eu respeito o direito de qualquer cooperado de falar. Mas o Pedro não é qualquer cooperado. Ele é funcionário. Recebe salário de uma diretoria que responde a este Conselho e usa o que aprende no trabalho para fazer campanha contra o Conselho. Em qualquer empresa séria, isso é conflito de interesse.</p><p>Ou ele escolhe ser funcionário, ou escolhe ser político. Conversa com ele. Se ele não parar, transfere para Linhares, ou acha um motivo na avaliação. Você sabe fazer.”</p></blockquote></div></figure>
+<p>Marcos sabia que Pedro tinha a melhor avaliação da equipe e que nada no código de conduta proibia um cooperado de falar na assembleia ou com outros cooperados. Sabia também que Toninho tinha um ponto: havia mesmo uma linha delicada entre o funcionário e o cooperado. E que a vaga de diretor comercial, que Marcos esperava havia três anos, seria aprovada pelo Conselho no primeiro semestre.</p>
+<p class="d-end">Pedro tinha pedido uma conversa para segunda-feira. Queria saber se podia contar com o apoio do chefe.</p>
+</div>
+</article>
+<p class="fine">A Confluência e todos os personagens são fictícios. Os valores em reais, os percentuais e os prazos são ilustrativos. A Lei 9.029/1995, que proíbe práticas discriminatórias na contratação, inclusive por gravidez, e o FATES, fundo obrigatório das cooperativas, existem de verdade.</p>
 </div>
 </section>
 </main>
