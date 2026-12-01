@@ -211,6 +211,15 @@
 
 
     /* ─── Capítulo 2 · Valores ─── */
+    .opening.mini { min-height: 0; background: radial-gradient(120% 140% at 85% 0%, #24564A 0%, var(--ink) 45%, var(--night) 100%); }
+    .opening.mini .wrap { padding-top: 150px; padding-bottom: 56px; }
+    .opening.mini h1 { font-size: clamp(36px, 5vw, 68px); max-width: 20ch; }
+    .dil-page { padding-top: 72px; }
+    .dil-page .dilema { padding-top: 0; padding-bottom: 40px; border-top: 0; }
+    .dil-nav { margin: 8px 0 28px; }
+    .dil-nav .back { font-size: 15px; font-weight: 500; color: var(--river); text-decoration: none; }
+    .dil-nav .back:hover { text-decoration: underline; text-underline-offset: 4px; }
+    @media (max-width: 640px) { .opening.mini .wrap { padding-top: 110px; padding-bottom: 40px; } .dil-page { padding-top: 48px; } }
     .op-fork .duo { background: linear-gradient(180deg, var(--river) 0%, var(--river) 66%, var(--night) 100%); }
     .op-fork .duo img { height: 86%; object-position: center bottom; -webkit-mask-image: linear-gradient(180deg, #000 80%, transparent 100%); mask-image: linear-gradient(180deg, #000 80%, transparent 100%); }
     .op-fork .duo::after { background: linear-gradient(180deg, rgba(15,32,28,0.55) 0%, rgba(15,32,28,0.12) 32%, rgba(15,32,28,0.25) 68%, rgba(15,32,28,0.9) 100%); }
@@ -719,17 +728,29 @@
 <section class="block" style="padding-bottom:40px">
 <div class="wrap">
 <h2 class="sec">Os cinco dilemas</h2>
-<div class="vals"><a href="#d1" class="val" onclick="document.getElementById('d1').scrollIntoView({behavior:'smooth'});return false"><span class="vn">Dilema 1</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-helena"/></svg></div>A melhor candidata</span></a><a href="#d2" class="val" onclick="document.getElementById('d2').scrollIntoView({behavior:'smooth'});return false"><span class="vn">Dilema 2</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-rosilene"/></svg></div>Os que chegaram depois</span></a><a href="#d3" class="val" onclick="document.getElementById('d3').scrollIntoView({behavior:'smooth'});return false"><span class="vn">Dilema 3</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-juliana"/></svg></div>Eles aceitaram vir</span></a><a href="#d4" class="val" onclick="document.getElementById('d4').scrollIntoView({behavior:'smooth'});return false"><span class="vn">Dilema 4</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-ricardo"/></svg></div>O consórcio da dona Aparecida</span></a><a href="#d5" class="val" onclick="document.getElementById('d5').scrollIntoView({behavior:'smooth'});return false"><span class="vn">Dilema 5</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-marcos"/></svg></div>O analista que falou demais</span></a></div>
+<div class="vals"><a href="#" class="val" onclick="return show(\'dilema-1\')"><span class="vn">Dilema 1</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-helena"/></svg></div>A melhor candidata</span></a><a href="#" class="val" onclick="return show(\'dilema-2\')"><span class="vn">Dilema 2</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-rosilene"/></svg></div>Os que chegaram depois</span></a><a href="#" class="val" onclick="return show(\'dilema-3\')"><span class="vn">Dilema 3</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-juliana"/></svg></div>Eles aceitaram vir</span></a><a href="#" class="val" onclick="return show(\'dilema-4\')"><span class="vn">Dilema 4</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-ricardo"/></svg></div>O consórcio da dona Aparecida</span></a><a href="#" class="val" onclick="return show(\'dilema-5\')"><span class="vn">Dilema 5</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-marcos"/></svg></div>O analista que falou demais</span></a></div>
 </div>
 </section>
 
-<section class="dilemas">
+<section style="padding:0 0 96px">
 <div class="wrap">
+<p class="fine">A Confluência e todos os personagens são fictícios. Os valores em reais, os percentuais e os prazos são ilustrativos. A Lei 9.029/1995, que proíbe práticas discriminatórias na contratação, inclusive por gravidez, e o FATES, fundo obrigatório das cooperativas, existem de verdade.</p>
+</div>
+</section>
+</main>
 
-<article class="dilema" id="d1">
+<!-- ═════════ DILEMAS (subpáginas do Capítulo 2) ═════════ -->
+<main id="dilema-1" class="page">
+<header class="opening mini">
+<div class="wrap">
+<div class="place">Capítulo 2 · Dilema 1</div>
+<h1>A melhor candidata</h1>
+</div>
+</header>
+<section class="block dil-page">
+<div class="wrap">
+<article class="dilema">
 <div class="d-side">
-<div class="d-num">Dilema 1</div>
-<h3>A melhor candidata</h3>
 <ul class="cast"><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-helena"/></svg></div><div><b>Helena Vilela</b><span>Diretora executiva</span></div></li><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-camila"/></svg></div><div><b>Camila Rocha</b><span>Finalista à gerência regional de BH</span></div></li><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-rodrigo"/></svg></div><div><b>Rodrigo Lage</b><span>Finalista à gerência regional de BH</span></div></li><li class="boss"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-toninho"/></svg></div><div><b>Toninho</b><span>Presidente do Conselho</span></div></li></ul>
 </div>
 <div class="d-body">
@@ -739,10 +760,25 @@
 <p class="d-end">A carta-proposta para Camila estava pronta na mesa. Faltava a assinatura.</p>
 </div>
 </article>
-<article class="dilema" id="d2">
+<div class="dil-nav">
+<a href="#" class="back" onclick="return show('valores')">← Voltar aos dilemas</a>
+</div>
+<a href="#" class="next" onclick="return show('dilema-2')"><div><div class="kicker">Dilema 2</div><h3>Os que chegaram depois</h3></div><span class="go">Próximo dilema</span></a>
+</div>
+</section>
+</main>
+
+<main id="dilema-2" class="page">
+<header class="opening mini">
+<div class="wrap">
+<div class="place">Capítulo 2 · Dilema 2</div>
+<h1>Os que chegaram depois</h1>
+</div>
+</header>
+<section class="block dil-page">
+<div class="wrap">
+<article class="dilema">
 <div class="d-side">
-<div class="d-num">Dilema 2</div>
-<h3>Os que chegaram depois</h3>
 <ul class="cast"><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-rosilene"/></svg></div><div><b>Rosilene Batista</b><span>Gerente do posto de Linhares</span></div></li><li class="boss"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-toninho"/></svg></div><div><b>Toninho</b><span>Presidente do Conselho</span></div></li></ul>
 </div>
 <div class="d-body">
@@ -752,10 +788,25 @@
 <p class="d-end">Rosilene olhou a lista dos cooperados que esperavam uma resposta. Sem o posto, eles teriam de ir até Vitória para falar com alguém da cooperativa da qual são donos.</p>
 </div>
 </article>
-<article class="dilema" id="d3">
+<div class="dil-nav">
+<a href="#" class="back" onclick="return show('valores')">← Voltar aos dilemas</a>
+</div>
+<a href="#" class="next" onclick="return show('dilema-3')"><div><div class="kicker">Dilema 3</div><h3>Eles aceitaram vir</h3></div><span class="go">Próximo dilema</span></a>
+</div>
+</section>
+</main>
+
+<main id="dilema-3" class="page">
+<header class="opening mini">
+<div class="wrap">
+<div class="place">Capítulo 2 · Dilema 3</div>
+<h1>Eles aceitaram vir</h1>
+</div>
+</header>
+<section class="block dil-page">
+<div class="wrap">
+<article class="dilema">
 <div class="d-side">
-<div class="d-num">Dilema 3</div>
-<h3>Eles aceitaram vir</h3>
 <ul class="cast"><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-juliana"/></svg></div><div><b>Juliana Prado</b><span>Analista de crédito rural, Carmo de Minas</span></div></li><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-sergio"/></svg></div><div><b>Sérgio Mendes</b><span>Segundo maior cooperado da Confluência</span></div></li><li class="boss"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-toninho"/></svg></div><div><b>Toninho</b><span>Presidente do Conselho</span></div></li></ul>
 </div>
 <div class="d-body">
@@ -765,10 +816,25 @@
 <p class="d-end">O sistema pedia o parecer até sexta.</p>
 </div>
 </article>
-<article class="dilema" id="d4">
+<div class="dil-nav">
+<a href="#" class="back" onclick="return show('valores')">← Voltar aos dilemas</a>
+</div>
+<a href="#" class="next" onclick="return show('dilema-4')"><div><div class="kicker">Dilema 4</div><h3>O consórcio da dona Aparecida</h3></div><span class="go">Próximo dilema</span></a>
+</div>
+</section>
+</main>
+
+<main id="dilema-4" class="page">
+<header class="opening mini">
+<div class="wrap">
+<div class="place">Capítulo 2 · Dilema 4</div>
+<h1>O consórcio da dona Aparecida</h1>
+</div>
+</header>
+<section class="block dil-page">
+<div class="wrap">
+<article class="dilema">
 <div class="d-side">
-<div class="d-num">Dilema 4</div>
-<h3>O consórcio da dona Aparecida</h3>
 <ul class="cast"><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-ricardo"/></svg></div><div><b>Ricardo Assis</b><span>Gerente do posto de Três Pontas</span></div></li><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-aparecida"/></svg></div><div><b>Dona Aparecida</b><span>Cooperada desde 1994</span></div></li><li class="boss"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-toninho"/></svg></div><div><b>Toninho</b><span>Presidente do Conselho</span></div></li></ul>
 </div>
 <div class="d-body">
@@ -778,10 +844,25 @@
 <p class="d-end">O assistente falou baixo, do lado dele: <em>“Ela pode dar lance e sair logo. Não é mentira. E todo mundo aqui precisa desse bônus.”</em></p>
 </div>
 </article>
-<article class="dilema" id="d5">
+<div class="dil-nav">
+<a href="#" class="back" onclick="return show('valores')">← Voltar aos dilemas</a>
+</div>
+<a href="#" class="next" onclick="return show('dilema-5')"><div><div class="kicker">Dilema 5</div><h3>O analista que falou demais</h3></div><span class="go">Próximo dilema</span></a>
+</div>
+</section>
+</main>
+
+<main id="dilema-5" class="page">
+<header class="opening mini">
+<div class="wrap">
+<div class="place">Capítulo 2 · Dilema 5</div>
+<h1>O analista que falou demais</h1>
+</div>
+</header>
+<section class="block dil-page">
+<div class="wrap">
+<article class="dilema">
 <div class="d-side">
-<div class="d-num">Dilema 5</div>
-<h3>O analista que falou demais</h3>
 <ul class="cast"><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-marcos"/></svg></div><div><b>Marcos Teixeira</b><span>Superintendente de BH</span></div></li><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-pedro"/></svg></div><div><b>Pedro Aguiar</b><span>Analista de investimentos e cooperado</span></div></li><li class="boss"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-toninho"/></svg></div><div><b>Toninho</b><span>Presidente do Conselho</span></div></li></ul>
 </div>
 <div class="d-body">
@@ -791,7 +872,10 @@
 <p class="d-end">Pedro tinha pedido uma conversa para segunda-feira. Queria saber se podia contar com o apoio do chefe.</p>
 </div>
 </article>
-<p class="fine">A Confluência e todos os personagens são fictícios. Os valores em reais, os percentuais e os prazos são ilustrativos. A Lei 9.029/1995, que proíbe práticas discriminatórias na contratação, inclusive por gravidez, e o FATES, fundo obrigatório das cooperativas, existem de verdade.</p>
+<div class="dil-nav">
+<a href="#" class="back" onclick="return show('valores')">← Voltar aos dilemas</a>
+</div>
+<a href="#" class="next" onclick="return show('valores')"><div><div class="kicker">Capítulo 2</div><h3>Quando o certo custa caro</h3></div><span class="go">Voltar aos dilemas</span></a>
 </div>
 </section>
 </main>
@@ -862,7 +946,8 @@
 <script>
   function show(pageId) {
     document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.id === pageId));
-    document.querySelectorAll('.topnav a.link').forEach(a => a.classList.toggle('active', a.dataset.page === pageId));
+    const navId = pageId.startsWith('dilema-') ? 'valores' : pageId;
+    document.querySelectorAll('.topnav a.link').forEach(a => a.classList.toggle('active', a.dataset.page === navId));
     window.scrollTo(0, 0);
     return false;
   }
