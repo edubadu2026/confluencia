@@ -728,7 +728,7 @@
 <section class="block" style="padding-bottom:40px">
 <div class="wrap">
 <h2 class="sec">Os cinco dilemas</h2>
-<div class="vals"><a href="#" class="val" onclick="return show(\'dilema-1\')"><span class="vn">Dilema 1</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-helena"/></svg></div>A melhor candidata</span></a><a href="#" class="val" onclick="return show(\'dilema-2\')"><span class="vn">Dilema 2</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-rosilene"/></svg></div>Os que chegaram depois</span></a><a href="#" class="val" onclick="return show(\'dilema-3\')"><span class="vn">Dilema 3</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-juliana"/></svg></div>Eles aceitaram vir</span></a><a href="#" class="val" onclick="return show(\'dilema-4\')"><span class="vn">Dilema 4</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-ricardo"/></svg></div>O consórcio da dona Aparecida</span></a><a href="#" class="val" onclick="return show(\'dilema-5\')"><span class="vn">Dilema 5</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-marcos"/></svg></div>O analista que falou demais</span></a></div>
+<div class="vals"><a href="#dilema-1" class="val" onclick="return show('dilema-1')"><span class="vn">Dilema 1</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-helena"/></svg></div>A melhor candidata</span></a><a href="#dilema-2" class="val" onclick="return show('dilema-2')"><span class="vn">Dilema 2</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-rosilene"/></svg></div>Os que chegaram depois</span></a><a href="#dilema-3" class="val" onclick="return show('dilema-3')"><span class="vn">Dilema 3</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-juliana"/></svg></div>Eles aceitaram vir</span></a><a href="#dilema-4" class="val" onclick="return show('dilema-4')"><span class="vn">Dilema 4</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-ricardo"/></svg></div>O consórcio da dona Aparecida</span></a><a href="#dilema-5" class="val" onclick="return show('dilema-5')"><span class="vn">Dilema 5</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-marcos"/></svg></div>O analista que falou demais</span></a></div>
 </div>
 </section>
 
@@ -949,8 +949,17 @@
     const navId = pageId.startsWith('dilema-') ? 'valores' : pageId;
     document.querySelectorAll('.topnav a.link').forEach(a => a.classList.toggle('active', a.dataset.page === navId));
     window.scrollTo(0, 0);
+    const h = pageId === 'inicio' ? '' : '#' + pageId;
+    if (location.hash !== h) history.pushState(null, '', h || location.pathname);
     return false;
   }
+  function fromHash() {
+    const id = location.hash.slice(1);
+    const el = id && document.getElementById(id);
+    if (el && el.classList.contains('page')) show(id); else if (!id) show('inicio');
+  }
+  window.addEventListener('popstate', fromHash);
+  document.addEventListener('DOMContentLoaded', fromHash);
 
   (function () {
     const KEY = 'confluencia-cap1-envelopes';
