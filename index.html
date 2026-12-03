@@ -351,6 +351,10 @@
       .why li { grid-template-columns: 1fr; gap: 8px; }
     }
     @media (prefers-reduced-motion: reduce) { .duo img, .duo::after, .env .flap, .env .seal { transition: none; } }
+    /* ─── Capítulo 3 · Meio ambiente ─── */
+    .envs.three { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 720px; margin-top: 110px; }
+    .event .fala { margin: 24px 0; }
+    @media (max-width: 640px) { .envs.three { grid-template-columns: 1fr 1fr; margin-top: 80px; } }
   </style>
 </head>
 <body>
@@ -367,6 +371,7 @@
 <li><a href="#" class="link" data-page="historia" onclick="return show('historia')">A história</a></li>
 <li><a href="#" class="link" data-page="stakeholders" onclick="return show('stakeholders')">Capítulo 1</a></li>
 <li><a href="#" class="link" data-page="valores" onclick="return show('valores')">Capítulo 2</a></li>
+<li><a href="#" class="link" data-page="clima" onclick="return show('clima')">Capítulo 3</a></li>
 </ul>
 </nav>
 </div>
@@ -407,6 +412,15 @@
 <div class="kicker">Capítulo 2</div>
 <h3>Quando o certo custa caro</h3>
 <p>Cinco pessoas da Confluência diante de escolhas em que fazer o certo tem um preço.</p>
+<span class="go">Abrir o capítulo</span>
+</div>
+</a>
+<a href="#" class="door chap" onclick="return show('clima')">
+<div class="duo"><img src="https://images.unsplash.com/photo-1763821412252-d28dc3a76315?auto=format&fit=crop&w=1400&q=80" alt="" loading="lazy" /></div>
+<div class="txt">
+<div class="kicker">Capítulo 3</div>
+<h3>A política que ninguém leu</h3>
+<p>Uma geada, um rio atingido pela lama e uma lei europeia com data marcada. O clima entra na carteira da Confluência.</p>
 <span class="go">Abrir o capítulo</span>
 </div>
 </a>
@@ -602,7 +616,7 @@
 <div class="axis-x"><span>Baixo</span><b>INTERESSE</b><span>Alto</span></div>
 </div>
 
-<div class="envelopes-inline">
+<div class="envelopes-inline env-set" data-key="confluencia-cap1-envelopes" data-salt="confluencia-" data-prefix="ev-">
 <div class="task" style="margin-bottom:40px">
 <h2>Os envelopes</h2>
 <div>
@@ -617,11 +631,11 @@
 <button type="button" class="env" data-env="5" aria-controls="ev-5" aria-expanded="false"><span class="flap" aria-hidden="true"></span><span class="seal" aria-hidden="true">5</span><span class="env-label">Grupo 5</span><span class="env-state">Fechado</span></button>
 </div>
 
-<form class="env-lock" id="env-lock" hidden autocomplete="off">
-<label for="env-pw">Senha do envelope <span id="env-n"></span></label>
+<form class="env-lock" hidden autocomplete="off">
+<label for="env-pw">Senha do envelope <span class="env-n"></span></label>
 <input id="env-pw" type="password" inputmode="text" autocapitalize="none" />
 <button type="submit">Abrir</button>
-<span class="env-err" id="env-err" role="status"></span>
+<span class="env-err" role="status"></span>
 </form>
 
 <div class="events">
@@ -686,9 +700,8 @@
 </div>
 </article>
 </div>
+<div class="key-link"><button type="button" class="reset">Fechar todos os envelopes</button> · <a href="#" onclick="return show('gabarito')">Gabarito da matriz</a></div>
 </div>
-
-<div class="key-link"><button type="button" class="reset" id="env-reset">Fechar todos os envelopes</button> · <a href="#" onclick="return show('gabarito')">Gabarito da matriz</a></div>
 <a href="#" class="next" style="margin-top:72px" onclick="return show('valores')"><div><div class="kicker">Capítulo 2</div><h3>Quando o certo custa caro</h3></div><span class="go">Abrir o capítulo</span></a>
 </div>
 </section>
@@ -734,6 +747,7 @@
 
 <section style="padding:0 0 96px">
 <div class="wrap">
+<a href="#" class="next" style="margin-bottom:56px" onclick="return show('clima')"><div><div class="kicker">Capítulo 3</div><h3>A política que ninguém leu</h3></div><span class="go">Abrir o capítulo</span></a>
 <p class="fine">A Confluência e todos os personagens são fictícios. Os valores em reais, os percentuais e os prazos são ilustrativos. A Lei 9.029/1995, que proíbe práticas discriminatórias na contratação, inclusive por gravidez, e o FATES, fundo obrigatório das cooperativas, existem de verdade.</p>
 </div>
 </section>
@@ -880,6 +894,197 @@
 </section>
 </main>
 
+<!-- ═════════ CAPÍTULO 3 · MEIO AMBIENTE ═════════ -->
+<main id="clima" class="page">
+<header class="opening">
+<div class="duo"><img src="https://images.unsplash.com/photo-1675857482662-b813cbd60864?auto=format&fit=crop&w=2000&q=80" alt="" /></div>
+<div class="wrap">
+<div class="place">Capítulo 3 · Aula 3: Meio ambiente</div>
+<h1>A política que ninguém leu</h1>
+<p class="sub">O clima entra na carteira da Confluência.</p>
+</div>
+</header>
+
+<section class="block">
+<div class="wrap statement">
+<h2>Trinta e oito páginas, aprovadas sem discussão.</h2>
+<div class="prose">
+<p>Na terceira aula do MBA, o professor projetou uma pergunta e pediu que cada aluno respondesse por escrito: a política de responsabilidade social, ambiental e climática da sua cooperativa já mudou alguma decisão de crédito? Helena não soube responder. Na segunda-feira, foi procurar.</p>
+<p>Achou a PRSAC num PDF de 38 páginas, escrito pela Central em 2022 para as trinta singulares do sistema, como a norma permite. O Conselho da Confluência tinha aprovado o documento numa reunião em que ele era o item 9 de 11, entre a compra de um gerador e a festa de fim de ano. A ata registra: “aprovado por unanimidade, sem discussão”.</p>
+<p>Helena pediu à equipe de crédito um levantamento dos últimos três anos. Nenhuma proposta tinha sido negada, alterada ou precificada por causa da política. O formulário de análise rural tinha um campo “riscos socioambientais”, preenchido em 96% dos casos com a mesma expressão: “nada a declarar”.</p>
+<p>A norma dizia mais uma coisa, que Helena leu duas vezes. A Confluência não tem comitê de responsabilidade socioambiental, e, sem comitê, quem responde por propor e acompanhar a política é a diretoria. Ou seja, ela. A revisão do documento, que deveria acontecer a cada três anos, estava atrasada: a Central a tinha empurrado para março de 2027.</p>
+</div>
+</div>
+</section>
+
+<section class="boss-band">
+<div class="wrap">
+<div class="ring"><svg class="av" viewBox="0 0 120 120" role="img" aria-label="Toninho"><use href="#av-toninho"/></svg></div>
+<div>
+<div class="k">Presidente do Conselho de Administração</div>
+<h2>Antônio Carlos Brandão, o Toninho</h2>
+<p>Cafeicultor em Três Pontas há quarenta anos, perdeu lavoura em três geadas e replantou nas três. Desconfia de quem fala de clima sem nunca ter acordado às quatro da manhã para olhar o termômetro.</p>
+<p class="punch">“Isso é papel que a Central fez para o Banco Central ler, Helena. Quem cuida do clima é Deus. Quem cuida do cafeicultor é a cooperativa.”</p>
+</div>
+</div>
+</section>
+
+<section class="block">
+<div class="wrap">
+<div class="task">
+<h2>O que a política não viu</h2>
+<div>
+<p>Enquanto o PDF estava na gaveta, o clima entrou na carteira da Confluência por quatro portas. Nenhuma delas passou pelo campo “riscos socioambientais”.</p>
+</div>
+</div>
+<div class="dossier">
+<article class="file">
+<div class="duo live"><img src="https://images.unsplash.com/photo-1675857482662-b813cbd60864?auto=format&fit=crop&w=320&h=320&q=75" alt="Grama coberta de geada" loading="lazy" /></div>
+<div><div class="rel">Risco físico · Sul de Minas</div><h3>A geada de julho</h3>
+<p>Numa madrugada de julho de 2026, os termômetros marcaram dois graus negativos nas baixadas do Sul de Minas. Um terço das lavouras perdeu a safra seguinte, e 1.400 cafeicultores pediram prorrogação. A geada atingiu os dois lados de cada contrato: a renda que pagaria a parcela e a lavoura que servia de garantia. Quarenta por cento da carteira da Confluência está num só produto e num só clima, e só um em cada cinco contratos de custeio tinha seguro rural.</p>
+<ul class="stake"><li>O que a análise de crédito deveria ter perguntado antes?</li><li>Quem paga a próxima geada?</li></ul></div>
+</article><article class="file">
+<div class="duo live"><img src="https://images.unsplash.com/photo-1691683771012-73376adac185?auto=format&fit=crop&w=320&h=320&q=75" alt="Um barco no meio de um rio" loading="lazy" /></div>
+<div><div class="rel">Desastre ambiental · Baixo Rio Doce</div><h3>A foz do Rio Doce</h3>
+<p>Onze anos depois da lama de Mariana, os 6 mil cooperados de Linhares ainda vivem do rio que ela atingiu. A pesca voltou, mas o comprador desconfia do peixe. As indenizações do acordo começaram a sair, e o posto, que dá prejuízo, guarda hoje quase R$ 100 milhões em depósitos de gente que não sabe bem o que fazer com o dinheiro. Em toda a região, não há outra cooperativa.</p>
+<ul class="stake"><li>O que a Confluência deve a uma comunidade atingida por um dano que ela não causou?</li><li>Para onde deve ir o dinheiro das indenizações?</li></ul></div>
+</article><article class="file">
+<div class="duo live"><img src="https://images.unsplash.com/photo-1586095516671-d085ff58cdd4?auto=format&fit=crop&w=320&h=320&q=75" alt="Frutos vermelhos de café entre folhas verdes" loading="lazy" /></div>
+<div><div class="rel">Risco de transição · mercado europeu</div><h3>Trinta de dezembro</h3>
+<p>Em 30 de dezembro de 2026, a lei europeia contra o desmatamento passa a valer para importadores médios e grandes. A Serra Verde Exportadora, que compra metade do café dos cooperados, mandou uma carta: a partir de janeiro, só compra café de lavoura com mapa georreferenciado, sem desmatamento depois de 2020 e em dia com a lei, inclusive a trabalhista. Dos 9 mil cafeicultores da Confluência, 6 mil têm menos de 20 hectares, e só um em cada três deles tem o mapa. Sérgio Mendes tem a fazenda inteira mapeada há anos.</p>
+<ul class="stake"><li>Isso é problema do cafeicultor, da trading ou da cooperativa?</li><li>O que acontece com o pequeno que ficar de fora?</li></ul></div>
+</article><article class="file">
+<div class="duo live"><img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=320&h=320&q=75" alt="Painéis solares num campo verde" loading="lazy" /></div>
+<div><div class="rel">Oportunidade · crédito verde</div><h3>Os que pediram e foram embora</h3>
+<p>Em 2026, 1.300 cooperados procuraram a Confluência para financiar placa solar, irrigação ou armazém. A cooperativa não tem linha própria para nada disso e repassa pouco do RenovAgro, porque quase ninguém nos postos sabe montar o projeto. Mais de dois terços desses cooperados fecharam o financiamento num banco. Entre eles, 280 cafeicultores que queriam irrigar depois da estiagem.</p>
+<ul class="stake"><li>Que linha a Confluência deveria lançar no Plano Safra 2027/28?</li><li>Com que dinheiro?</li></ul></div>
+</article>
+</div>
+</div>
+</section>
+
+<section class="question">
+<div class="duo"><img src="https://images.unsplash.com/photo-1768984418592-5b54e4fe7af5?auto=format&fit=crop&w=2000&q=75" alt="" loading="lazy" /></div>
+<div class="wrap">
+<blockquote>Aqui, quem toma o dinheiro é dono do banco. Então o risco climático de quem toma o dinheiro é risco de quem?</blockquote>
+<div class="who">Helena Vilela, diretora executiva</div>
+<p class="then">Helena levou a pergunta e as quatro portas à reunião do Conselho de dezembro. Toninho ouviu até o fim e respondeu sem levantar a voz: “A gente sobreviveu trinta e cinco anos sem política de clima, Helena. Traga uma proposta. Mas traga uma que o cafeicultor entenda.” A proposta será votada em fevereiro, antes do Plano Safra. É essa proposta que você fará a seguir.</p>
+</div>
+</section>
+
+<section class="block">
+<div class="wrap">
+<div class="task">
+<h2>As quatro decisões</h2>
+<div>
+<p>A turma é a diretoria da Confluência. Transformem a PRSAC em quatro decisões concretas para o Plano Safra 2027/28, uma para cada porta.</p>
+<p>Para cada decisão, respondam em poucas linhas: o que muda na prática, quem ganha, quem paga e como o Conselho vai saber, daqui a um ano, se funcionou.</p>
+</div>
+</div>
+<ul class="why">
+<li><div class="who">A análise de crédito<small>Porta: a geada de julho</small></div><p>O que passa a ser perguntado em cada proposta rural, e em que casos a resposta muda a taxa, o prazo, a garantia ou a própria decisão.</p></li>
+<li><div class="who">A concentração<small>Porta: a geada de julho</small></div><p>O que fazer com 40% da carteira num só produto e num só clima: seguro, limites, diversificação ou outra saída.</p></li>
+<li><div class="who">A linha verde<small>Portas: os que foram embora e trinta de dezembro</small></div><p>Que linha lançar no próximo Plano Safra, para quem e com que recursos. Levem em conta o mapa que o pequeno cafeicultor não tem.</p></li>
+<li><div class="who">Linhares<small>Porta: a foz do Rio Doce</small></div><p>O que a Confluência faz, como única instituição financeira do Baixo Rio Doce, pelos cooperados atingidos e com o dinheiro das indenizações.</p></li>
+</ul>
+
+<div class="envelopes-inline env-set" data-key="confluencia-cap3-envelopes" data-salt="confluencia-c3-" data-prefix="ev3-" style="margin-top:96px">
+<div class="task" style="margin-bottom:40px">
+<h2>Os envelopes do Toninho</h2>
+<div>
+<p>Com a proposta pronta, abram um envelope de cada vez, só quando o professor der a senha. Em cada um, o presidente do Conselho tem uma objeção, e ele sempre tem um ponto. Decidam se a proposta muda, e por quê.</p>
+</div>
+</div>
+<div class="envs three">
+<button type="button" class="env" data-env="1" aria-controls="ev3-1" aria-expanded="false"><span class="flap" aria-hidden="true"></span><span class="seal" aria-hidden="true">1</span><span class="env-label">Envelope 1</span><span class="env-state">Fechado</span></button>
+<button type="button" class="env" data-env="2" aria-controls="ev3-2" aria-expanded="false"><span class="flap" aria-hidden="true"></span><span class="seal" aria-hidden="true">2</span><span class="env-label">Envelope 2</span><span class="env-state">Fechado</span></button>
+<button type="button" class="env" data-env="3" aria-controls="ev3-3" aria-expanded="false"><span class="flap" aria-hidden="true"></span><span class="seal" aria-hidden="true">3</span><span class="env-label">Envelope 3</span><span class="env-state">Fechado</span></button>
+</div>
+
+<form class="env-lock" hidden autocomplete="off">
+<label for="env3-pw">Senha do envelope <span class="env-n"></span></label>
+<input id="env3-pw" type="password" inputmode="text" autocapitalize="none" />
+<button type="submit">Abrir</button>
+<span class="env-err" role="status"></span>
+</form>
+
+<div class="events">
+<article class="event" id="ev3-1" hidden>
+<div>
+<div class="ev-group">Envelope 1</div>
+<h3>O caderno do avô</h3>
+</div>
+<div>
+<div class="ev-body">
+<p>Na reunião de fevereiro, Toninho tira da pasta um caderno de capa dura, com a letra de José Brandão. Lá estão anotadas, uma por uma, as geadas que a família viu: 1975, 1981, 1994, 2000, 2021 e agora 2026. Em todas, a cooperativa prorrogou as parcelas, o cafeicultor replantou e pagou.</p><figure class="fala"><div class="ring"><svg class="av" viewBox="0 0 120 120" role="img" aria-label="Toninho"><use href="#av-toninho"/></svg></div><div><div class="who">Toninho</div><blockquote><p>“A cooperativa atravessou todas essas sem política de clima nenhuma. Atravessou porque conhecia o produtor. Se a gente começar a cobrar mais de quem planta na baixada, onde a geada pega primeiro, vai punir o cafeicultor por um frio que ele não fez.</p><p>Em novembro, a Rosilene pediu taxa menor para o pescador de Linhares porque ele sofreu um dano que não causou. O cafeicultor da baixada também não causou a geada. Por que um ganha desconto e o outro paga mais?”</p></blockquote></div></figure><p>Toninho propõe trocar a parte de crédito da proposta por uma regra só: prorrogação automática de um ano para qualquer cooperado atingido por geada. Seis conselheiros balançam a cabeça. Revejam a proposta.</p>
+</div>
+</div>
+</article>
+<article class="event" id="ev3-2" hidden>
+<div>
+<div class="ev-group">Envelope 2</div>
+<h3>O acordo com a Serra Verde</h3>
+</div>
+<div>
+<div class="ev-body">
+<p>Toninho conta ao Conselho que almoçou com o diretor da Serra Verde Exportadora e fechou um acordo. A trading vai pagar o georreferenciamento e a assistência técnica dos cafeicultores com mais de 50 hectares, que entregam 70% do café da região. Os pequenos continuam vendendo ao atravessador, que revende, com desconto, para quem não exige mapa.</p><figure class="fala"><div class="ring"><svg class="av" viewBox="0 0 120 120" role="img" aria-label="Toninho"><use href="#av-toninho"/></svg></div><div><div class="who">Toninho</div><blockquote><p>“Banco não é fiscal de europeu, Helena. Se a Confluência começar a pedir mapa para dar custeio, o pequeno vai tomar dinheiro no banco da praça, que não pede nada. Do jeito que eu arrumei, ninguém perde o crédito, o grande continua exportando e a cooperativa não gasta um real.</p><p>E essa linha para pagar mapa de pequeno, quem banca? O cooperado de BH, com a sobra dele? Pergunta para a chapa do aplicativo se eles topam.”</p></blockquote></div></figure><p>Helena pede a lista dos produtores incluídos no acordo. O primeiro nome é o de Sérgio Mendes. Revejam a proposta.</p>
+</div>
+</div>
+</article>
+<article class="event" id="ev3-3" hidden>
+<div>
+<div class="ev-group">Envelope 3</div>
+<h3>O dinheiro de Linhares</h3>
+</div>
+<div>
+<div class="ev-body">
+<p>Toninho chega com uma proposta própria para a linha verde. O dinheiro, diz ele, já está na casa: os quase R$ 100 milhões das indenizações depositados no posto de Linhares.</p><figure class="fala"><div class="ring"><svg class="av" viewBox="0 0 120 120" role="img" aria-label="Toninho"><use href="#av-toninho"/></svg></div><div><div class="who">Toninho</div><blockquote><p>“Captar onde sobra e emprestar onde falta: é o que esta cooperativa faz desde 1991. Em Linhares ninguém pede crédito, e em Minas tem cafeicultor querendo irrigar. Com esse dinheiro, a linha verde sai em março, sem esperar BNDES nenhum, e o posto de Linhares passa a dar resultado com a captação.</p><p>Posto que dá resultado, ninguém fecha. A Rosilene devia me agradecer.”</p></blockquote></div></figure><p>Na mesma semana, a associação de pescadores de Linhares pede uma reunião com a diretoria. Quer saber onde está o dinheiro das indenizações e quanto ele está rendendo. Revejam a proposta.</p>
+</div>
+</div>
+</article>
+</div>
+<div class="key-link"><button type="button" class="reset">Fechar todos os envelopes</button> · <a href="#" onclick="return show('notas-3')">Notas do professor</a></div>
+</div>
+</div>
+</section>
+
+<section style="padding:0 0 96px">
+<div class="wrap">
+<p class="fine">A Confluência, a Serra Verde Exportadora e todos os personagens são fictícios. Os valores em reais, os percentuais e os prazos são ilustrativos. A Resolução CMN 4.945/2021, que obriga as cooperativas de crédito a ter uma PRSAC, o RenovAgro e o regulamento europeu contra o desmatamento (EUDR), que se aplica a importadores médios e grandes a partir de 30 de dezembro de 2026 e usa 31 de dezembro de 2020 como data de corte, existem de verdade.</p>
+</div>
+</section>
+</main>
+
+<!-- ═════════ NOTAS DO PROFESSOR · CAPÍTULO 3 (fora do menu) ═════════ -->
+<main id="notas-3" class="page">
+<header class="opening mini">
+<div class="wrap">
+<div class="place">Notas do professor · Capítulo 3</div>
+<h1>A política que ninguém leu</h1>
+</div>
+</header>
+<section class="block dil-page">
+<div class="wrap">
+<h2 class="sec">As quatro decisões</h2>
+<ul class="why">
+<li><div class="who">A análise de crédito<small>Integrada ao crédito</small></div><p>A proposta pergunta pela localização da lavoura (baixada ou altitude), pelo seguro, pela irrigação, pelo mapa e pela situação ambiental e trabalhista. E a resposta muda alguma coisa: seguro obrigatório acima de certo valor, prazo maior para quem se adapta, negativa quando há desmatamento ilegal ou trabalho degradante. Uma política que não muda nenhuma decisão de crédito é só um PDF.</p></li>
+<li><div class="who">A concentração<small>Risco físico duplo e concentração regional</small></div><p>A mesma geada atinge a renda e a garantia, e a cooperativa capta e empresta no mesmo território. Saídas possíveis: seguro rural como regra no custeio, limite de exposição por região ou cultura, crescimento das carteiras do Centro-Oeste e de BH, provisão. As enchentes do Rio Grande do Sul em 2024 mostram o custo de não ter feito.</p></li>
+<li><div class="who">A linha verde<small>Crédito verde cooperativo</small></div><p>Irrigação e armazenagem (adaptação), energia solar e eficiência (custo e renda), RenovAgro e uma linha de georreferenciamento e regularização para o pequeno cafeicultor antes da EUDR. Recursos: repasses, recursos próprios, parceria com a trading. Vale lembrar à turma que a linha verde também é retenção: são 1.300 cooperados que já foram embora.</p></li>
+<li><div class="who">Linhares<small>Função social</small></div><p>Onde é a única instituição financeira, a cooperativa vira infraestrutura de reconstrução. Uma boa proposta inclui orientação financeira para quem recebe indenização (sem repetir a venda de previdência do Capítulo 1), crédito para pesca e agricultura familiar e transparência sobre o fundo social e sobre o destino dos depósitos.</p></li>
+</ul>
+
+<h2 class="sec" style="margin-top:96px">Os envelopes</h2>
+<ul class="why">
+<li><div class="who">Envelope 1: O caderno do avô<small>Senha: caderno</small></div><p><strong>O ponto:</strong> cobrar mais caro de quem está exposto pode punir a vítima, e a cooperativa sempre atravessou as geadas pela relação com o produtor. <strong>O que ele não diz:</strong> as geadas do caderno estão cada vez mais próximas e a carteira cresceu; prorrogação automática empurra a perda para o balanço de todos, inclusive dos urbanos que trazem 45% dos depósitos. Entre punir e ignorar, há o crédito mais barato para quem se adapta. A comparação com Linhares rende boa discussão: dano sofrido não é o mesmo que risco conhecido e não mitigado.</p></li>
+<li><div class="who">Envelope 2: O acordo com a Serra Verde<small>Senha: mapa</small></div><p><strong>O ponto:</strong> a cooperativa não é fiscal, exigir mapa pode empurrar o pequeno para o banco, e o custo é real. <strong>O que ele não diz:</strong> o acordo divide os cafeicultores entre os que exportam e os que vendem com desconto, e a maioria dos votos do café é de pequenos. Renda menor volta para a carteira como risco de crédito. E o primeiro da lista é o dono do galpão do Dilema 3: a EUDR exige que o café esteja em dia com a lei do país, inclusive a trabalhista, e nem ele passa na diligência sem resolver o que Juliana viu.</p></li>
+<li><div class="who">Envelope 3: O dinheiro de Linhares<small>Senha: rio</small></div><p><strong>O ponto:</strong> é assim que cooperativa funciona; os depósitos de uma região financiam o crédito de outra, e o posto passaria a se pagar. <strong>O que ele não diz:</strong> é dinheiro de reparação de um desastre ambiental, de gente que já viu o fundo social ir para o Sul de Minas. Usá-lo sem transparência e sem retorno local repete o padrão que levou Linhares ao Ministério Público. Há versões defensáveis: parte da linha reservada ao Baixo Rio Doce, remuneração justa e explicada, consulta aos cooperados.</p></li>
+</ul>
+<p class="prof-note">Para a plenária: a PRSAC da Confluência existia, estava aprovada e nunca mudou uma decisão de crédito. Por isso o clima entrou pela carteira, e não pela política. A Confluência nasceu porque um gerente de banco dizia não ao cafeicultor. Cuidar do risco climático do cooperado não é agenda europeia nem moda: é a volta às origens. Se quem toma o dinheiro é dono do banco, o risco do dono é o risco do banco.</p>
+<div class="dil-nav" style="margin-top:56px"><a href="#" class="back" onclick="return show('clima')">← Voltar ao Capítulo 3</a></div>
+</div>
+</section>
+</main>
+
 <!-- ═════════ GABARITO (fora do menu: uso do professor) ═════════ -->
 <main id="gabarito" class="page">
 <header class="opening">
@@ -946,7 +1151,7 @@
 <script>
   function show(pageId) {
     document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.id === pageId));
-    const navId = pageId.startsWith('dilema-') ? 'valores' : pageId;
+    const navId = pageId.startsWith('dilema-') ? 'valores' : (pageId === 'notas-3' ? 'clima' : pageId);
     document.querySelectorAll('.topnav a.link').forEach(a => a.classList.toggle('active', a.dataset.page === navId));
     window.scrollTo(0, 0);
     const h = pageId === 'inicio' ? '' : '#' + pageId;
@@ -961,33 +1166,34 @@
   window.addEventListener('popstate', fromHash);
   document.addEventListener('DOMContentLoaded', fromHash);
 
-  (function () {
-    const KEY = 'confluencia-cap1-envelopes';
+  const ENV_HASH = {"confluencia-cap1-envelopes": {"1": "442db80f8d1b60362496011a1402e34e1bd0ff1e87b28f4a0b66e4525176b566", "2": "f91857cc62c2ad8fafaaa09e08f2a017f98a05375ef14913f32408ae6aeed131", "3": "a052f442bfc4c10cfe4a0016805d54156a15c226d9aa88beb53224f254376619", "4": "f265bf053879057122dea030ca9eac8e753b501827083f9bb154966b8e19adf0", "5": "03ba2f6d429f79c1e356b4bae7fc53c05b03cc3c9c999f2881d3064b6110dd61"}, "confluencia-cap3-envelopes": {"1": "51651626ac22eb8e8d65a30bf19a6020c100c9ac086f6bd126b57e9d6ed639f4", "2": "177528bb9185e59c218a1d253c88fdd2dc355a2e0661b8f139eb53e2244024ab", "3": "112eae348d4f2ff91706ead7a3e8fbd67daa3dd9587f1da628814097ee9a545b"}};
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  async function sha(t) { const d = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)); return [...new Uint8Array(d)].map(x => x.toString(16).padStart(2, '0')).join(''); }
+  document.querySelectorAll('.env-set').forEach(root => {
+    const KEY = root.dataset.key, SALT = root.dataset.salt, PRE = root.dataset.prefix, HASH = ENV_HASH[KEY];
     let opened = [];
     try { opened = JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) {}
     const save = () => { try { localStorage.setItem(KEY, JSON.stringify(opened)); } catch (e) {} };
-    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const envs = document.querySelectorAll('.env');
+    const envs = root.querySelectorAll('.env');
+    const lock = root.querySelector('.env-lock'), pw = lock.querySelector('input'), err = root.querySelector('.env-err'), num = root.querySelector('.env-n');
+    const evOf = n => document.getElementById(PRE + n);
+    let current = null;
     function paint() {
       envs.forEach(b => {
         const n = b.dataset.env, isOpen = opened.includes(n);
         b.classList.toggle('open', isOpen);
         b.setAttribute('aria-expanded', isOpen);
         b.querySelector('.env-state').textContent = isOpen ? 'Aberto' : (b.classList.contains('armed') ? 'Digite a senha' : 'Fechado');
-        document.getElementById('ev-' + n).hidden = !isOpen;
+        evOf(n).hidden = !isOpen;
       });
     }
-    const HASH = {"1": "442db80f8d1b60362496011a1402e34e1bd0ff1e87b28f4a0b66e4525176b566", "2": "f91857cc62c2ad8fafaaa09e08f2a017f98a05375ef14913f32408ae6aeed131", "3": "a052f442bfc4c10cfe4a0016805d54156a15c226d9aa88beb53224f254376619", "4": "f265bf053879057122dea030ca9eac8e753b501827083f9bb154966b8e19adf0", "5": "03ba2f6d429f79c1e356b4bae7fc53c05b03cc3c9c999f2881d3064b6110dd61"};
-    const lock = document.getElementById('env-lock'), pw = document.getElementById('env-pw'), err = document.getElementById('env-err');
-    let current = null;
-    async function sha(t) { const d = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)); return [...new Uint8Array(d)].map(x => x.toString(16).padStart(2, '0')).join(''); }
     envs.forEach(b => {
       b.addEventListener('click', () => {
-        const n = b.dataset.env, ev = document.getElementById('ev-' + n);
-        if (opened.includes(n)) { ev.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); return; }
+        const n = b.dataset.env;
+        if (opened.includes(n)) { evOf(n).scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' }); return; }
         envs.forEach(o => o.classList.remove('armed'));
         b.classList.add('armed'); current = n;
-        document.getElementById('env-n').textContent = n;
+        num.textContent = n;
         lock.hidden = false; err.textContent = ''; pw.value = ''; pw.focus();
         paint();
       });
@@ -995,20 +1201,19 @@
     lock.addEventListener('submit', async e => {
       e.preventDefault();
       if (!current) return;
-      const n = current, h = await sha('confluencia-' + n + ':' + pw.value.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''));
-      if (h !== HASH[n]) { err.textContent = 'Senha incorreta.'; pw.select(); return; }
+      const n = current, hv = await sha(SALT + n + ':' + pw.value.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''));
+      if (hv !== HASH[n]) { err.textContent = 'Senha incorreta.'; pw.select(); return; }
       lock.hidden = true; current = null;
       envs.forEach(o => o.classList.remove('armed'));
       opened.push(n); opened.sort(); save(); paint();
-      const ev = document.getElementById('ev-' + n);
-      ev.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+      evOf(n).scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
     });
-    document.getElementById('env-reset').addEventListener('click', () => {
+    root.querySelector('.reset').addEventListener('click', () => {
       opened = []; save(); current = null; lock.hidden = true;
       envs.forEach(o => o.classList.remove('armed')); paint();
     });
     paint();
-  })();
+  });
 </script>
 </body>
 </html>
