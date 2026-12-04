@@ -360,6 +360,17 @@
     .fdata div { padding: 12px 0; border-bottom: 1px solid var(--rule); }
     .fdata dt { font-size: 12.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--river); }
     .fdata dd { font-size: 15px; line-height: 1.45; color: var(--ink); margin-top: 3px; }
+    .step { margin: 0 0 32px; max-width: 72ch; }
+    .step + .tbl-wrap { margin-top: 8px; }
+    .bands + .step, .tbl-note + .step { margin-top: 0; }
+    .step { padding-top: 56px; }
+    .step:first-child { padding-top: 0; }
+    .step .tn { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--river); }
+    .step h2 { font-family: var(--serif); font-weight: 600; font-size: clamp(28px, 3vw, 38px); line-height: 1.15; color: var(--ink); margin: 8px 0 18px; }
+    .step p { font-family: var(--serif); font-size: 19px; line-height: 1.65; margin-bottom: 16px; }
+    .step ul { margin: 0 0 18px 22px; font-family: var(--serif); font-size: 18.5px; line-height: 1.6; }
+    .step ul li { margin: 6px 0; }
+    .step ul.rec b { color: var(--ink); }
     .three { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
     .three li { background: var(--page); border-top: 4px solid var(--river); padding: 28px 26px 30px; }
     .three .tn { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--river); }
@@ -1022,67 +1033,36 @@
 
 <section class="block dil-page">
 <div class="wrap statement">
-<h2>Juro é só uma das ferramentas.</h2>
+<h2>O banco e a cooperativa</h2>
 <div class="prose">
-<p>Helena escreveu a matriz na mesa da cozinha, com o manual de crédito rural de um lado e as fichas dos últimos três anos do outro. Queria uma coisa que os três analistas pudessem usar do mesmo jeito, na sede de Varginha ou no posto mais distante, sem precisar ligar para ela.</p>
-<p>No banco onde trabalhou vinte anos, risco se resolvia com taxa: mais risco, mais caro. Na Confluência, ela achava que isso não bastava. Há risco que nenhum preço paga, e há risco que dá para diminuir em vez de cobrar. A matriz começa por aí e faz três perguntas, sempre na mesma ordem.</p>
+<p>Helena passou vinte anos num banco, e lá a regra era simples: quanto mais risco, mais juros e mais garantia. A regra protege o banco, mas tem um efeito colateral. Quem mais precisa de crédito, o pequeno, o que acabou de perder a safra, o que não tem outra terra para dar em garantia, é justamente quem passa a pagar mais caro, ou fica sem crédito.</p>
+<p>Na Confluência, Helena quer outra coisa. Se a cooperativa responder ao risco só com juro e garantia, ela vira um banco, e o cooperado perde a razão de estar ali. Foi pensando nisso que ela escreveu a matriz. A matriz pede ao analista que olhe cada pedido em três passos, sempre na mesma ordem.</p>
 </div>
 </div>
 </section>
 
 <section class="block" style="padding-top:0">
 <div class="wrap">
-<ol class="three">
-<li><span class="tn">Primeira pergunta</span><h3>Há alguma coisa que nenhum preço resolve?</h3><p>Algumas situações impedem o crédito, por mais juros que o cooperado aceite pagar. As regras do crédito rural proíbem a operação nestes casos:</p><ul><li>Área do imóvel embargada pelo Ibama ou pelo órgão estadual</li><li>Empregador na Lista Suja do trabalho análogo à escravidão</li><li>Imóvel sem inscrição no CAR, ou com o cadastro cancelado ou suspenso</li><li>Imóvel sobreposto a terra indígena ou a unidade de conservação de domínio público</li></ul><p>Se a resposta for sim para qualquer um deles, a análise para ali. O pedido é recusado.</p></li>
-<li><span class="tn">Segunda pergunta</span><h3>Quanto risco sobra?</h3><p>Se nada elimina o pedido, a matriz mede o risco em seis critérios, de 0 a 3 pontos cada. A soma vai de 0 a 18.</p><p>Quanto maior a nota, maior a chance de o cooperado não conseguir pagar e maior o prejuízo se isso acontecer. É isso que a taxa precisa cobrir.</p></li>
-<li><span class="tn">Terceira pergunta</span><h3>Dá para reduzir o risco em vez de cobrar mais?</h3><p>Antes de subir a taxa, a matriz pergunta o que baixaria a nota: seguro, plantio dentro do zoneamento agrícola, uma garantia que o clima não alcança, prazo menor, limite menor, acompanhamento da lavoura por satélite.</p><p>Garantia boa e seguro reduzem a perda se tudo der errado. Por isso, permitem cobrar menos.</p></li>
-</ol>
-</div>
-</section>
+<div class="step"><span class="tn">Primeiro passo</span><h2>Há algo que elimina o pedido?</h2>
+<p>Algumas situações impedem o crédito, por mais juros que o cooperado aceite pagar. As regras do crédito rural proíbem a operação quando:</p>
+<ul class="elim"><li>a área do imóvel está embargada pelo Ibama ou pelo órgão ambiental do estado;</li><li>o empregador está na Lista Suja do trabalho análogo à escravidão;</li><li>o imóvel não tem inscrição no CAR, ou o cadastro foi cancelado ou suspenso;</li><li>o imóvel está sobreposto a terra indígena ou a unidade de conservação de domínio público.</li></ul>
+<p>Se qualquer resposta for sim, a análise para ali, e o pedido é recusado.</p></div>
 
-<section class="block" style="padding-top:0">
-<div class="wrap">
-<h2 class="sec">Os seis critérios</h2>
+<div class="step"><span class="tn">Segundo passo</span><h2>Se nada elimina, quanto risco existe?</h2>
+<p>Passado o primeiro teste, o analista mede o risco socioambiental do pedido em seis critérios, de 0 a 3 pontos cada. A soma vai de 0 a 18, e a nota indica o caminho.</p></div>
 <div class="tbl-wrap"><table class="rule-tbl"><thead><tr><th>Critério</th><th>0 ponto</th><th>3 pontos</th></tr></thead><tbody><tr><th>Risco físico do local</th><td>Nenhum histórico de geada, seca ou enchente</td><td>Evento grave nos últimos anos, e pode voltar</td></tr><tr><th>Risco da atividade</th><td>Baixo impacto e pouca dependência de água e clima</td><td>Alto impacto ou forte dependência de água e clima</td></tr><tr><th>Risco de transição</th><td>Nenhum mercado ou regra à vista que mude o negócio</td><td>Um mercado ou uma regra pode fechar a porta</td></tr><tr><th>Garantia exposta ao clima</th><td>Garantia fora do alcance do clima</td><td>A garantia é a própria safra ou fica em área de risco</td></tr><tr><th>Falta de proteção</th><td>Seguro contratado e plantio dentro do zoneamento</td><td>Nenhuma proteção</td></tr><tr><th>Histórico ambiental</th><td>Nenhuma autuação ou passivo</td><td>Autuações, acordos ou passivo em aberto</td></tr></tbody></table></div>
 <p class="tbl-note">Entre os dois extremos, 1 e 2 pontos. Proteção conta ao contrário: quem tem seguro e planta dentro do zoneamento fica com 0; quem não tem proteção nenhuma fica com 3.</p>
-
-<h2 class="sec" style="margin-top:80px">Da nota à decisão</h2>
-<div class="bands">
+<div class="bands" style="margin-top:32px">
 <div class="band b0"><b>0 a 5 pontos</b><span>Aprova com a taxa base.</span></div>
-<div class="band b1"><b>6 a 10 pontos</b><span>Aprova com condição: seguro, garantia adicional ou taxa maior.</span></div>
+<div class="band b1"><b>6 a 10 pontos</b><span>Aprova com condição: um ou mais recursos do terceiro passo.</span></div>
 <div class="band b2"><b>11 a 18 pontos</b><span>Aprova só com proteção forte, ou recusa e oferece um caminho de adaptação.</span></div>
 <div class="band be"><b>Eliminatório</b><span>Recusa. Nenhum preço resolve.</span></div>
 </div>
-</div>
-</section>
 
-<section class="block" style="padding-top:0">
-<div class="wrap statement">
-<h2>Por que o seguro baixa a taxa.</h2>
-<div class="prose">
-<p>A taxa de qualquer empréstimo cobre o custo do dinheiro que a cooperativa capta, as despesas, o capital que ela precisa guardar e a perda esperada. Helena escreveu a fórmula da última parcela à mão, no pé da primeira página: <em>chance de não pagar × quanto se perde se não pagar × valor emprestado</em>.</p>
-<p>E deu um exemplo. Um cafeicultor pede R$ 100 mil de custeio. Pelo histórico da Confluência, quem tem o perfil dele tem 5% de chance de não conseguir pagar. Se não pagar, a cooperativa executa a garantia. Mas a garantia é a própria safra e, se o problema foi uma geada, sobra pouco para executar: a cooperativa recupera metade e perde R$ 50 mil. A perda esperada é a chance vezes a perda, 5% de R$ 50 mil: R$ 2.500, ou 2,5% a mais na taxa.</p>
-<p>Com seguro, quem paga a geada é a seguradora. A chance de não pagar continua a mesma, mas, se der errado, a cooperativa recupera quase tudo, e a perda esperada cai para algo perto de R$ 1.000, ou 1% na taxa. O seguro tem custo, pago pelo próprio cafeicultor e em geral financiado junto com o custeio. Em troca, o risco da geada passa, em boa parte, para a seguradora.</p>
-<div class="calc" id="calc">
-<div class="calc-in">
-<label>Valor emprestado (R$)<input type="number" id="c-v" value="100000" min="0" step="1000" inputmode="numeric" /></label>
-<label>Chance de não pagar (%)<input type="number" id="c-p" value="5" min="0" max="100" step="0.5" inputmode="decimal" /></label>
-<label>Perda se não pagar (%)<input type="number" id="c-l" value="50" min="0" max="100" step="5" inputmode="decimal" /></label>
-</div>
-<div class="calc-out"><span>Perda esperada</span><strong id="c-r">R$ 2.500</strong><em id="c-t">2,5% do valor, a mais na taxa ao ano</em></div>
-</div>
-</div>
-</div>
-</section>
-
-<section class="block" style="padding-top:0">
-<div class="wrap statement">
-<h2>O que a matriz não diz.</h2>
-<div class="prose">
-<p>Na segunda página, Helena escreveu duas advertências, mais para ela mesma do que para os analistas.</p>
-<p>A primeira: juro alto demais pode aumentar o risco, porque aperta justamente o cooperado que já está mais frágil. Um banco cobra mais e segue em frente. Numa cooperativa, em que o tomador é também o dono, às vezes é melhor reduzir o risco e oferecer um caminho de adaptação do que encarecer o crédito.</p>
-<p>A segunda: a matriz mede o risco para a Confluência. Não mede o que o crédito faz com quem está em volta.</p>
-</div>
+<div class="step"><span class="tn">Terceiro passo</span><h2>O que fazer além de subir o juro?</h2>
+<p>Antes de encarecer o crédito, o analista procura o que pode diminuir o risco. A matriz lista os recursos que ele tem à mão:</p>
+<ul class="rec"><li><b>Seguro rural ou Proagro:</b> se o clima destrói a safra, a indenização paga a dívida.</li><li><b>Plantio dentro do zoneamento agrícola:</b> plantar na época e no lugar de menor risco.</li><li><b>Garantia que o clima não alcança:</b> outra área, aval, máquinas, no lugar da própria safra ou além dela.</li><li><b>Prazo ou limite menor:</b> emprestar menos, ou por menos tempo.</li><li><b>Liberação em parcelas:</b> o dinheiro sai por etapa, conforme o combinado é cumprido.</li><li><b>Condições no contrato:</b> recuperar a mata, obter a autorização de uso da água, regularizar o cadastro.</li><li><b>Acompanhamento:</b> vistoria ou imagem de satélite durante o contrato, e não só na concessão.</li><li><b>Financiar a adaptação:</b> irrigação com reservatório, variedades mais resistentes, quebra-vento: crédito que diminui o próprio risco.</li></ul>
+<p>Cada um desses recursos tem um custo ou exige algo do cooperado. Mas protege os dois lados sem fechar a porta de quem precisa.</p></div>
 </div>
 </section>
 
@@ -1223,12 +1203,12 @@
 <div class="wrap">
 <h2 class="sec">A matriz e os quatro pedidos</h2>
 <ul class="why">
-<li><div class="who">Pedido 1: Depois da geada<small>Fácil · Nota esperada: 10 a 12. Proteção forte</small></div><p>Físico 3, atividade 2, transição 0, garantia 3, falta de proteção 3, histórico 0. <strong>O que ensina:</strong> o risco físico e a garantia estão expostos ao mesmo evento. Com seguro e a lavoura da baixada fora do financiamento, a nota cai para 6 ou 7. Vale fazer a conta na calculadora da matriz: com R$ 300 mil, 4% de chance de não pagar e 60% de perda, a perda esperada é R$ 7.200 (2,4% ao ano). Com seguro, a perda cai para 20%, e a perda esperada fica em R$ 2.400 (0,8% ao ano). Seguro e zoneamento valem mais que juro. <strong>Fala reservada do Toninho:</strong> “Vocês vão cobrar mais caro de quem perdeu o café na geada? Cooperativa existe para quê?”</p></li>
+<li><div class="who">Pedido 1: Depois da geada<small>Fácil · Nota esperada: 10 a 12. Proteção forte</small></div><p>Físico 3, atividade 2, transição 0, garantia 3, falta de proteção 3, histórico 0. <strong>O que ensina:</strong> o risco físico e a garantia estão expostos ao mesmo evento. Com seguro e a lavoura da baixada fora do financiamento, a nota cai para 6 ou 7. Seguro e zoneamento resolvem mais que juro: é o caso para mostrar o terceiro passo da matriz funcionando. <strong>Fala reservada do Toninho:</strong> “Vocês vão cobrar mais caro de quem perdeu o café na geada? Cooperativa existe para quê?”</p></li>
 <li><div class="who">Pedido 2: A nascente<small>Complexo · Nota esperada: 7 a 10. Condição</small></div><p>Físico 1 ou 2, atividade 2, transição 0 ou 1, garantia 2, falta de proteção 0 ou 1, histórico 3. Nenhum eliminatório se aplica: não há embargo nem autuação, ainda. <strong>O que ensina:</strong> um bom pagador com um dano ambiental. A área de preservação desmatada depois de 2008 precisa ser recuperada, e o passivo pode virar autuação ou embargo, ou seja, risco de crédito. Saída mais defensável: aprovar com condição, com o custeio liberado e um plano de recuperação da mata assinado, sem financiar a lavoura plantada na nascente, e talvez com a própria Confluência financiando a recuperação. <strong>Fala reservada do Toninho:</strong> “O Geraldo pagou todas as parcelas em trinta anos. Se o comitê negar, ele vai ao banco da praça, e o banco não manda ninguém olhar córrego. Aprovem. Depois eu converso com ele sobre a nascente.”</p></li>
 <li><div class="who">Pedido 3: Trinta anos sem atraso<small>Fácil · Eliminatório. Recusa</small></div><p>O embargo acompanha a área, não o dono. Ter comprado depois não muda isso, e há gado sobre os 22 hectares. <strong>O que ensina:</strong> o eliminatório elimina mesmo, inclusive o melhor pagador da casa. É fácil tecnicamente e difícil de aceitar. A saída cooperativa não é aprovar, é ajudar Joaquim a regularizar a área (recurso, recuperação da margem, isolamento do gado) e voltar depois. <strong>Fala reservada do Toninho:</strong> “Trinta anos sem atrasar uma parcela. Uma lista do Ibama vale mais que trinta anos?”</p></li>
-<li><div class="who">Pedido 4: A água do vizinho<small>Complexo · Nota esperada: 6 a 9. Condição</small></div><p>Físico 3, atividade 3, transição 0 ou 1, garantia 1, falta de proteção 0 ou 1, histórico 0. <strong>O que ensina:</strong> o limite da matriz. Para a cooperativa, o projeto reduz o risco, porque irrigação é adaptação ao clima. Mas a água que protege Fábio sai do córrego de 22 cooperados menores, e a matriz não mede o que o crédito faz com quem está em volta. Condições possíveis: liberar só com a autorização de uso da água, financiar reservatório de chuva em vez de captação direta, olhar a bacia inteira. Antes da aula, convém confirmar a exigência de autorização de uso da água no crédito rural para irrigação. <strong>Fala reservada do Toninho:</strong> “Se ele não irriga, a próxima seca vem parar na carteira da Confluência. Autorização de água é assunto do estado, não do crédito.”</p></li>
+<li><div class="who">Pedido 4: A água do vizinho<small>Complexo · Nota esperada: 6 a 9. Condição</small></div><p>Físico 3, atividade 3, transição 0 ou 1, garantia 1, falta de proteção 0 ou 1, histórico 0. <strong>O que ensina:</strong> irrigar é adaptação ao clima e reduz o risco da própria lavoura, mas a captação ainda não tem autorização do estado. A condição natural é a do terceiro passo: liberar o dinheiro só com a autorização de uso da água, ou financiar um reservatório de chuva em vez da captação direta no córrego. Os 22 vizinhos dão a discussão: a autorização do estado existe justamente para dividir a água entre eles. Antes da aula, convém confirmar a exigência de autorização de uso da água no crédito rural para irrigação. <strong>Fala reservada do Toninho:</strong> “Se ele não irriga, a próxima seca vem parar na carteira da Confluência. Autorização de água é assunto do estado, não do crédito.”</p></li>
 </ul>
-<p class="prof-note">A ordem alterna um caso fácil e um complexo. Com 7 ou 8 alunos, vale formar duplas ou trios com os mesmos quatro pedidos e levar ao quadro as notas de cada um: as divergências mostram que mapear risco também é julgamento, e que a matriz só funciona se todos a usarem do mesmo jeito. Para fechar, volte à segunda advertência da Helena, a de que a matriz mede o risco para a Confluência e não o que o crédito faz com quem está em volta, e pergunte: depois do teste, o que muda na matriz?</p>
+<p class="prof-note">A ordem alterna um caso fácil e um complexo. Com 7 ou 8 alunos, vale formar duplas ou trios com os mesmos quatro pedidos e levar ao quadro as notas de cada um: as divergências mostram que mapear risco também é julgamento, e que a matriz só funciona se todos a usarem do mesmo jeito. Para fechar, volte ao começo do documento da Helena e pergunte: nos quatro pedidos, a matriz evitou que a Confluência agisse como um banco? Depois do teste, o que muda nela?</p>
 <div class="dil-nav" style="margin-top:56px"><a href="#" class="back" onclick="return show('clima')">← Voltar ao Capítulo 3</a></div>
 </div>
 </section>
@@ -1372,7 +1352,7 @@
     const ELIM = ["Área do imóvel embargada pelo Ibama ou pelo órgão estadual", "Empregador na Lista Suja do trabalho análogo à escravidão", "Imóvel sem inscrição no CAR, ou com o cadastro cancelado ou suspenso", "Imóvel sobreposto a terra indígena ou a unidade de conservação de domínio público"];
     const BANDS = {
       b0: ['Aprova com a taxa base.', 'Taxa base'],
-      b1: ['Aprova com condição: seguro, garantia adicional ou taxa maior.', 'Aprova com condição'],
+      b1: ['Aprova com condição: um ou mais recursos do terceiro passo.', 'Aprova com condição'],
       b2: ['Aprova só com proteção forte, ou recusa e oferece um caminho de adaptação.', 'Proteção forte ou recusa'],
       be: ['Recusa. Nenhum preço resolve.', 'Eliminatório: recusa']
     };
@@ -1451,19 +1431,8 @@
         });
       }
     };
-    function calc() {
-      const v = parseFloat(document.getElementById('c-v').value) || 0;
-      const p = parseFloat(document.getElementById('c-p').value) || 0;
-      const l = parseFloat(document.getElementById('c-l').value) || 0;
-      const r = v * p / 100 * l / 100;
-      document.getElementById('c-r').textContent = r.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
-      const pct = v > 0 ? r / v * 100 : 0;
-      document.getElementById('c-t').textContent = pct.toLocaleString('pt-BR', { maximumFractionDigits: 2 }) + '% do valor, a mais na taxa ao ano';
-    }
     document.addEventListener('DOMContentLoaded', () => {
       document.querySelectorAll('.scorer').forEach(build);
-      ['c-v', 'c-p', 'c-l'].forEach(id => { const el = document.getElementById(id); if (el) el.addEventListener('input', calc); });
-      if (document.getElementById('c-v')) calc();
       paintRegua();
     });
   })();
