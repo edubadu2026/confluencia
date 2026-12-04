@@ -418,6 +418,12 @@
     .sc-total .res b { display: block; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
     .sc-total .res span { display: block; font-family: var(--serif); font-size: 20px; line-height: 1.35; color: var(--ink); margin-top: 4px; }
     .sc-total.b0 { background: #D2E8D5; } .sc-total.b1 { background: #F6E3B8; } .sc-total.b2 { background: #F1C9A5; } .sc-total.be { background: #E9B8B0; }
+    .recs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 20px; padding: 14px 0 4px; }
+    .rck { display: flex; gap: 10px; align-items: center; font-size: 15.5px; color: var(--ink); cursor: pointer; padding: 8px 12px; border: 1px solid var(--rule); border-radius: 2px; background: #fff; }
+    .rck:hover { border-color: var(--ink); }
+    .rck input { width: 18px; height: 18px; accent-color: var(--ink); flex: none; }
+    .rck:has(input:checked) { background: var(--page); border-color: var(--ink); font-weight: 600; }
+    @media (max-width: 640px) { .recs { grid-template-columns: 1fr; } }
     .scorer label.note { display: block; margin-top: 24px; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--river); }
     .scorer textarea { display: block; width: 100%; min-height: 110px; margin-top: 8px; font: inherit; font-size: 16px; line-height: 1.5; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 2px; resize: vertical; color: var(--ink); }
     .scorer .reset { margin-top: 14px; }
@@ -1336,6 +1342,7 @@
     const KEY = 'confluencia-cap3-matriz';
     const CRIT = [["Risco físico do local", "Nenhum histórico de geada, seca ou enchente", "Evento grave nos últimos anos, e pode voltar"], ["Risco da atividade", "Baixo impacto e pouca dependência de água e clima", "Alto impacto ou forte dependência de água e clima"], ["Risco de transição", "Nenhum mercado ou regra à vista que mude o negócio", "Um mercado ou uma regra pode fechar a porta"], ["Garantia exposta ao clima", "Garantia fora do alcance do clima", "A garantia é a própria safra ou fica em área de risco"], ["Falta de proteção", "Seguro contratado e plantio dentro do zoneamento", "Nenhuma proteção"], ["Histórico ambiental", "Nenhuma autuação ou passivo", "Autuações, acordos ou passivo em aberto"]];
     const ELIM = ["Área do imóvel embargada pelo Ibama ou pelo órgão estadual", "Empregador na Lista Suja do trabalho análogo à escravidão", "Imóvel sem inscrição no CAR, ou com o cadastro cancelado ou suspenso", "Imóvel sobreposto a terra indígena ou a unidade de conservação de domínio público"];
+    const REC = ["Seguro rural ou Proagro", "Plantio dentro do zoneamento agrícola", "Garantia que o clima não alcança", "Prazo ou limite menor", "Liberação em parcelas", "Condições no contrato", "Acompanhamento durante o contrato", "Financiar a adaptação"];
     const BANDS = {
       b0: ['Aprova com a taxa base.', 'Taxa base'],
       b1: ['Aprova com condição: um ou mais recursos do terceiro passo.', 'Aprova com condição'],
@@ -1345,7 +1352,7 @@
     let st = {};
     try { st = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { st = {}; }
     const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
-    const rec = n => (st[n] = st[n] || { e: ELIM.map(() => 0), c: CRIT.map(() => null), t: '' });
+    const rec = n => { st[n] = st[n] || { e: ELIM.map(() => 0), c: CRIT.map(() => null), t: '' }; if (!st[n].r) st[n].r = REC.map(() => false); return st[n]; };
     function evalRec(r) {
       if (!r) return { state: 'empty' };
       if (r.e.some(v => v === 1)) return { state: 'done', band: 'be', sum: null };
@@ -1358,27 +1365,34 @@
     function build(box) {
       const n = box.dataset.ficha, r = rec(n);
       let h = '<h3>A pontuação</h3>';
-      h += '<div class="sc-step">Primeira pergunta: eliminatórios</div>';
+      h += '<div class="sc-step">Primeiro passo: há algo que elimina o pedido?</div>';
       ELIM.forEach((t, i) => {
         h += '<div class="sc-row"><div><b>' + t + '</b></div><div class="pick yn" data-k="e" data-i="' + i + '"><button type="button" data-v="0">Não</button><button type="button" data-v="1" class="yes-btn">Sim</button></div></div>';
       });
-      h += '<div class="sc-step">Segunda pergunta: quanto risco sobra</div>';
+      h += '<div class="sc-step">Segundo passo: quanto risco existe?</div>';
       CRIT.forEach((c, i) => {
         h += '<div class="sc-row"><div><b>' + c[0] + '</b><small>0: ' + c[1] + '. 3: ' + c[2] + '.</small></div><div class="pick" data-k="c" data-i="' + i + '">' + [0, 1, 2, 3].map(v => '<button type="button" data-v="' + v + '">' + v + '</button>').join('') + '</div></div>';
       });
       h += '<div class="sc-total"><div class="pts"></div><div class="res"><b>Resultado</b><span></span></div></div>';
+      h += '<div class="sc-step">Terceiro passo: o que fazer além de subir o juro</div><div class="recs">';
+      REC.forEach((t, i) => { h += '<label class="rck"><input type="checkbox" data-r="' + i + '" /><span>' + t + '</span></label>'; });
+      h += '</div>';
       h += '<label class="note" for="sc-t-' + n + '">Decisão e condição</label><textarea id="sc-t-' + n + '"></textarea>';
-      h += '<button type="button" class="reset">Apagar a pontuação desta ficha</button>';
+      h += '<button type="button" class="reset">Apagar a pontuação deste pedido</button>';
       box.innerHTML = h;
       box.querySelectorAll('.pick button').forEach(b => b.addEventListener('click', () => {
         const p = b.parentElement, k = p.dataset.k, i = +p.dataset.i, v = +b.dataset.v, r = rec(n);
         if (k === 'c') r.c[i] = (r.c[i] === v ? null : v); else r.e[i] = v;
         save(); paint(box);
       }));
+      box.querySelectorAll('.recs input').forEach(cb => {
+        cb.checked = !!(rec(n).r[+cb.dataset.r]);
+        cb.addEventListener('change', () => { rec(n).r[+cb.dataset.r] = cb.checked; save(); });
+      });
       const ta = box.querySelector('textarea');
       ta.value = r.t || '';
       ta.addEventListener('input', () => { rec(n).t = ta.value; save(); });
-      box.querySelector('.reset').addEventListener('click', () => { delete st[n]; save(); ta.value = ''; paint(box); });
+      box.querySelector('.reset').addEventListener('click', () => { delete st[n]; save(); ta.value = ''; box.querySelectorAll('.recs input').forEach(cb => cb.checked = false); paint(box); });
       paint(box);
     }
     function paint(box) {
