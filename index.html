@@ -352,10 +352,80 @@
     }
     @media (prefers-reduced-motion: reduce) { .duo img, .duo::after, .env .flap, .env .seal { transition: none; } }
     /* ─── Capítulo 3 · Meio ambiente ─── */
+    .vals.six { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .val .vs { margin-top: 16px; font-size: 13.5px; font-weight: 600; color: var(--muted); min-height: 1em; }
+    .val .vs.done { color: var(--river); }
+    .val .vs.elim { color: #9B2C1F; }
+    .fdata { margin-top: 32px; border-top: 2px solid var(--ink); }
+    .fdata div { padding: 12px 0; border-bottom: 1px solid var(--rule); }
+    .fdata dt { font-size: 12.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--river); }
+    .fdata dd { font-size: 15px; line-height: 1.45; color: var(--ink); margin-top: 3px; }
+    .three { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+    .three li { background: var(--page); border-top: 4px solid var(--river); padding: 28px 26px 30px; }
+    .three .tn { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--river); }
+    .three h3 { font-family: var(--serif); font-size: 24px; line-height: 1.2; color: var(--ink); margin: 10px 0 14px; }
+    .three p { font-size: 15.5px; line-height: 1.6; margin-bottom: 12px; }
+    .three ul { margin: 0 0 14px 18px; font-size: 15px; line-height: 1.5; }
+    .three ul li { background: none; border: 0; padding: 0; margin: 6px 0; }
+    .tbl-wrap { overflow-x: auto; }
+    .rule-tbl, .quadro { width: 100%; border-collapse: collapse; font-size: 15.5px; }
+    .rule-tbl th, .rule-tbl td, .quadro th, .quadro td { text-align: left; vertical-align: top; padding: 16px 18px 16px 0; border-bottom: 1px solid var(--rule); line-height: 1.5; }
+    .rule-tbl thead th, .quadro thead th { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--river); border-bottom: 2px solid var(--ink); }
+    .rule-tbl tbody th { font-family: var(--serif); font-size: 19px; font-weight: 600; color: var(--ink); width: 28%; }
+    .tbl-note { font-size: 15px; color: var(--muted); margin-top: 16px; max-width: 72ch; line-height: 1.6; }
+    .bands { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    .band { padding: 22px 22px 24px; border-radius: 4px; color: var(--ink); }
+    .band b { display: block; font-family: var(--serif); font-size: 21px; margin-bottom: 8px; }
+    .band span { font-size: 15px; line-height: 1.5; }
+    .b0 { background: #D2E8D5; } .b1 { background: #F6E3B8; } .b2 { background: #F1C9A5; } .be { background: #E9B8B0; }
+    .calc { margin-top: 32px; background: var(--page); border-left: 3px solid var(--signal); padding: 26px 28px; display: grid; gap: 22px; max-width: 64ch; }
+    .calc-in { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .calc label { font-size: 13px; font-weight: 600; color: var(--river); display: flex; flex-direction: column; gap: 6px; }
+    .calc input { font: inherit; font-size: 17px; padding: 10px 12px; border: 1px solid var(--rule); border-radius: 2px; background: #fff; color: var(--ink); width: 100%; }
+    .calc-out span { display: block; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+    .calc-out strong { display: block; font-family: var(--serif); font-size: 38px; color: var(--ink); line-height: 1.1; margin-top: 4px; }
+    .calc-out em { font-style: normal; font-size: 15px; color: var(--muted); }
+    .quadro td span { display: block; font-size: 13.5px; color: var(--muted); margin-top: 2px; }
+    .quadro td a { font-family: var(--serif); font-size: 18px; font-weight: 600; color: var(--ink); text-decoration: none; }
+    .quadro td a:hover { color: var(--river); text-decoration: underline; }
+    .quadro .q-pts { font-family: var(--serif); font-size: 20px; font-weight: 600; color: var(--ink); white-space: nowrap; }
+    .quadro .q-res { font-size: 15px; }
+    .scorer { margin-top: 56px; border-top: 2px solid var(--ink); padding-top: 28px; max-width: 64ch; }
+    .scorer h3 { font-family: var(--serif); font-size: 30px; font-weight: 600; color: var(--ink); margin-bottom: 6px; }
+    .scorer .sc-step { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--river); margin: 30px 0 4px; }
+    .sc-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 18px; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--rule); }
+    .sc-row b { display: block; font-size: 16px; color: var(--ink); }
+    .sc-row small { display: block; font-size: 13.5px; line-height: 1.45; color: var(--muted); margin-top: 3px; }
+    .pick { display: flex; gap: 6px; }
+    .pick button { font: inherit; font-weight: 600; font-size: 16px; min-width: 44px; height: 44px; padding: 0 10px; border: 1px solid var(--rule); background: #fff; color: var(--ink); border-radius: 2px; cursor: pointer; }
+    .pick button:hover { border-color: var(--ink); }
+    .pick button.on { background: var(--ink); border-color: var(--ink); color: #fff; }
+    .pick.yn button.on.yes { background: #9B2C1F; border-color: #9B2C1F; }
+    .sc-total { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 24px; align-items: center; margin-top: 28px; padding: 24px 26px; border-radius: 4px; background: var(--page); transition: background .3s ease; }
+    .sc-total .pts { font-family: var(--serif); font-weight: 700; font-size: 54px; line-height: 1; color: var(--ink); }
+    .sc-total .pts small { font-size: 18px; font-weight: 400; color: var(--muted); }
+    .sc-total .res b { display: block; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+    .sc-total .res span { display: block; font-family: var(--serif); font-size: 20px; line-height: 1.35; color: var(--ink); margin-top: 4px; }
+    .sc-total.b0 { background: #D2E8D5; } .sc-total.b1 { background: #F6E3B8; } .sc-total.b2 { background: #F1C9A5; } .sc-total.be { background: #E9B8B0; }
+    .scorer label.note { display: block; margin-top: 24px; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--river); }
+    .scorer textarea { display: block; width: 100%; min-height: 110px; margin-top: 8px; font: inherit; font-size: 16px; line-height: 1.5; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 2px; resize: vertical; color: var(--ink); }
+    .scorer .reset { margin-top: 14px; }
+    @media (max-width: 1000px) {
+      .vals.six { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .three { grid-template-columns: 1fr; }
+      .bands { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 640px) {
+      .vals.six { grid-template-columns: 1fr; }
+      .bands, .calc-in { grid-template-columns: 1fr; }
+      .sc-row { grid-template-columns: 1fr; gap: 10px; }
+      .sc-total { grid-template-columns: 1fr; gap: 12px; }
+      .rule-tbl tbody th { width: auto; }
+    }
   </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="avclip"><circle cx="60" cy="60" r="60"/></clipPath><symbol id="av-toninho" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#F2E1B8"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#7B5A3A"/><path d="M50 88 L60 100 L70 88 Z" fill="#F3E6D3"/><path d="M47 88 L56 98 L50 104 Z" fill="#F7F2EA"/><path d="M73 88 L64 98 L70 104 Z" fill="#F7F2EA"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#E6AF86"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#E6AF86"/><circle cx="82" cy="58" r="5.5" fill="#E6AF86"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#E6AF86"/><path d="M38 57 C35 36 46 26 60 26 C74 26 85 36 82 57 C80 47 78 42 74 39 C70 35 66 34 60 34 C54 34 50 35 46 39 C42 42 40 47 38 57 Z" fill="#B9B7AF"/><path d="M46 49 Q51 46 56 48" stroke="#8E8C85" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#8E8C85" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M51 67 C54 63 58 64 60 65 C62 64 66 63 69 67 C65 69 62 68 60 67 C58 68 55 69 51 67 Z" fill="#B9B7AF"/><path d="M53 71.5 Q61 73.5 67.5 69" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-helena" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#D7E6DF"/><g clip-path="url(#avclip)"><path d="M35 58 C32 32 46 24 60 24 C74 24 88 32 85 58 C85 70 87 78 89 83 L31 83 C33 78 35 70 35 58 Z" fill="#3B2A22"/><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#1B3A6B"/><path d="M50 88 L60 102 L70 88 Z" fill="#FFFFFF"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#F0C7A6"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#F0C7A6"/><circle cx="82" cy="58" r="5.5" fill="#F0C7A6"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#F0C7A6"/><circle cx="37.5" cy="64.5" r="2" fill="#E2A945"/><circle cx="82.5" cy="64.5" r="2" fill="#E2A945"/><path d="M37 57 C36 34 48 26 62 27 C76 28 85 38 83 56 C80 44 72 38 64 36 C56 41 46 45 37 57 Z" fill="#3B2A22"/><path d="M46 49 Q51 46 56 48" stroke="#3B2A22" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#3B2A22" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-camila" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#E6DFEE"/><g clip-path="url(#avclip)"><path d="M34 60 C30 30 46 22 60 22 C76 22 90 30 86 60 C86 78 90 92 94 104 L26 104 C30 92 34 78 34 60 Z" fill="#2A1C16"/><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#2E6A5C"/><path d="M50 88 L60 102 L70 88 Z" fill="#FFFFFF"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#C98E66"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#C98E66"/><circle cx="82" cy="58" r="5.5" fill="#C98E66"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#C98E66"/><circle cx="37.5" cy="64.5" r="2" fill="#E2A945"/><circle cx="82.5" cy="64.5" r="2" fill="#E2A945"/><path d="M37 55 C36 34 46 27 60 27 C74 27 84 34 83 55 C78 42 68 36 57 37 C49 40 42 46 37 55 Z" fill="#2A1C16"/><path d="M46 49 Q51 46 56 48" stroke="#2A1C16" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#2A1C16" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M51.5 68 Q60 77 68.5 68 Z" fill="#FFFFFF" stroke="#7A2E24" stroke-width="2" stroke-linejoin="round"/></g></symbol><symbol id="av-rodrigo" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#E3E6EA"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#5D6A64"/><path d="M50 88 L60 104 L70 88 Z" fill="#FFFFFF"/><path d="M58 92 L62 92 L63 110 L60 114 L57 110 Z" fill="#E2A945"/><path d="M48 89 L60 108 L52 120 L40 94 Z" fill="rgba(0,0,0,.18)"/><path d="M72 89 L60 108 L68 120 L80 94 Z" fill="rgba(0,0,0,.18)"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#EDC3A0"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#EDC3A0"/><circle cx="82" cy="58" r="5.5" fill="#EDC3A0"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#EDC3A0"/><path d="M37 56 C35 34 46 25 60 25 C75 25 86 34 83 56 C81 46 77 40 72 37 C64 41 50 41 43 39 C39 44 38 50 37 56 Z" fill="#5A3D2B"/><path d="M46 49 Q51 46 56 48" stroke="#5A3D2B" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#5A3D2B" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M51.5 68 Q60 77 68.5 68 Z" fill="#FFFFFF" stroke="#7A2E24" stroke-width="2" stroke-linejoin="round"/></g></symbol><symbol id="av-rosilene" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#F5DCCB"/><g clip-path="url(#avclip)"><path d="M60 20 C84 20 92 36 92 56 C92 70 88 78 84 82 L36 82 C32 78 28 70 28 56 C28 36 36 20 60 20 Z" fill="#1E1512"/><circle cx="34.0" cy="67.0" r="9.5" fill="#1E1512"/><circle cx="30.5" cy="57.2" r="9.5" fill="#1E1512"/><circle cx="30.5" cy="46.8" r="9.5" fill="#1E1512"/><circle cx="34.0" cy="37.0" r="9.5" fill="#1E1512"/><circle cx="40.7" cy="29.0" r="9.5" fill="#1E1512"/><circle cx="49.7" cy="23.8" r="9.5" fill="#1E1512"/><circle cx="60.0" cy="22.0" r="9.5" fill="#1E1512"/><circle cx="70.3" cy="23.8" r="9.5" fill="#1E1512"/><circle cx="79.3" cy="29.0" r="9.5" fill="#1E1512"/><circle cx="86.0" cy="37.0" r="9.5" fill="#1E1512"/><circle cx="89.5" cy="46.8" r="9.5" fill="#1E1512"/><circle cx="89.5" cy="57.2" r="9.5" fill="#1E1512"/><circle cx="86.0" cy="67.0" r="9.5" fill="#1E1512"/><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#B5573B"/><path d="M50 88 L60 102 L70 88 Z" fill="#FFFFFF"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#7A4B32"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#7A4B32"/><circle cx="82" cy="58" r="5.5" fill="#7A4B32"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#7A4B32"/><circle cx="37.5" cy="64.5" r="2" fill="#E2A945"/><circle cx="82.5" cy="64.5" r="2" fill="#E2A945"/><path d="M38 51 C40 36 50 30 60 30 C70 30 80 36 82 51 C76 43 68 40 60 40 C52 40 44 43 38 51 Z" fill="#1E1512"/><path d="M46 49 Q51 46 56 48" stroke="#1E1512" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#1E1512" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M51.5 68 Q60 77 68.5 68 Z" fill="#FFFFFF" stroke="#7A2E24" stroke-width="2" stroke-linejoin="round"/></g></symbol><symbol id="av-juliana" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#DCE9E0"/><g clip-path="url(#avclip)"><path d="M78 34 C97 38 100 62 93 84 C90 68 86 54 79 46 Z" fill="#7A3E1E"/><circle cx="81" cy="38" r="4" fill="#E2A945"/><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#2E6A5C"/><path d="M50 88 L60 102 L70 88 Z" fill="#FFFFFF"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#F2CBAA"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#F2CBAA"/><circle cx="82" cy="58" r="5.5" fill="#F2CBAA"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#F2CBAA"/><path d="M37 54 C36 34 47 27 60 27 C73 27 84 34 83 54 C80 42 72 37 60 37 C48 37 40 42 37 54 Z" fill="#7A3E1E"/><path d="M46 49 Q51 46 56 48" stroke="#7A3E1E" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#7A3E1E" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-sergio" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#EFE6D2"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#3B4A3F"/><path d="M50 88 L60 100 L70 88 Z" fill="#F3E6D3"/><path d="M47 88 L56 98 L50 104 Z" fill="#F7F2EA"/><path d="M73 88 L64 98 L70 104 Z" fill="#F7F2EA"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#E2A67F"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#E2A67F"/><circle cx="82" cy="58" r="5.5" fill="#E2A67F"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#E2A67F"/><path d="M38 56 C39 75 49 83 60 83 C71 83 81 75 82 56 C80 65 76 71 70 72 C66 68 54 68 50 72 C44 71 40 65 38 56 Z" fill="#9E9C95"/><path d="M37 61 C35 51 37 43 42 38 C41 46 40 53 41 61 Z" fill="#9E9C95"/><path d="M83 61 C85 51 83 43 78 38 C79 46 80 53 79 61 Z" fill="#9E9C95"/><path d="M46 49 Q51 46 56 48" stroke="#9E9C95" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#9E9C95" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-ricardo" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#F2E1B8"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#2E6A5C"/><path d="M50 88 L60 102 L70 88 Z" fill="#FFFFFF"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#8D5A3B"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#8D5A3B"/><circle cx="82" cy="58" r="5.5" fill="#8D5A3B"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#8D5A3B"/><path d="M38 52 C37 34 47 28 60 28 C73 28 83 34 82 52 C79 42 72 37 60 37 C48 37 41 42 38 52 Z" fill="#1B1411"/><path d="M46 49 Q51 46 56 48" stroke="#1B1411" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#1B1411" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-aparecida" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#F1E4EA"/><g clip-path="url(#avclip)"><circle cx="60" cy="26" r="9" fill="#CFCBC3"/><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#7A5C8C"/><path d="M50 88 Q60 96 70 88 Z" fill="#F3E6D3"/><path d="M58 96 L62 96 L62 124 L58 124 Z" fill="rgba(0,0,0,.15)"/><circle cx="60" cy="104" r="1.8" fill="#F3E6D3"/><circle cx="60" cy="114" r="1.8" fill="#F3E6D3"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#E9BC97"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#E9BC97"/><circle cx="82" cy="58" r="5.5" fill="#E9BC97"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#E9BC97"/><path d="M38 55 C37 36 47 29 60 29 C73 29 83 36 82 55 C78 43 70 38 60 38 C50 38 42 43 38 55 Z" fill="#CFCBC3"/><path d="M46 49 Q51 46 56 48" stroke="#BDBAB3" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#BDBAB3" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M51.5 68 Q60 77 68.5 68 Z" fill="#FFFFFF" stroke="#7A2E24" stroke-width="2" stroke-linejoin="round"/><circle cx="51" cy="56" r="7" stroke="#2B2B2B" stroke-width="1.8" fill="rgba(255,255,255,.18)"/><circle cx="69" cy="56" r="7" stroke="#2B2B2B" stroke-width="1.8" fill="rgba(255,255,255,.18)"/><path d="M58 56 L62 56 M44 55 L39 54 M76 55 L81 54" stroke="#2B2B2B" stroke-width="1.8"/></g></symbol><symbol id="av-pedro" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#DDE5F0"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#1B3A6B"/><path d="M50 88 L60 102 L70 88 Z" fill="#FFFFFF"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#D9A07A"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#D9A07A"/><circle cx="82" cy="58" r="5.5" fill="#D9A07A"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#D9A07A"/><path d="M38 56 C39 75 49 83 60 83 C71 83 81 75 82 56 C80 65 76 71 70 72 C66 68 54 68 50 72 C44 71 40 65 38 56 Z" fill="#2B1D17"/><path d="M37 56 C35 34 46 25 60 25 C75 25 86 34 83 56 C81 46 77 40 72 37 C64 41 50 41 43 39 C39 44 38 50 37 56 Z" fill="#2B1D17"/><path d="M46 49 Q51 46 56 48" stroke="#2B1D17" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#2B1D17" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M51.5 68 Q60 77 68.5 68 Z" fill="#FFFFFF" stroke="#7A2E24" stroke-width="2" stroke-linejoin="round"/></g></symbol><symbol id="av-marcos" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#E4E8E2"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#16352E"/><path d="M50 88 L60 104 L70 88 Z" fill="#FFFFFF"/><path d="M58 92 L62 92 L63 110 L60 114 L57 110 Z" fill="#E2A945"/><path d="M48 89 L60 108 L52 120 L40 94 Z" fill="rgba(0,0,0,.18)"/><path d="M72 89 L60 108 L68 120 L80 94 Z" fill="rgba(0,0,0,.18)"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#EBC09C"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#EBC09C"/><circle cx="82" cy="58" r="5.5" fill="#EBC09C"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#EBC09C"/><path d="M37 56 C35 33 47 25 61 25 C76 25 86 34 83 56 C81 45 78 40 74 38 C66 38 56 36 50 33 C45 38 40 45 37 56 Z" fill="#4A4540"/><path d="M46 49 Q51 46 56 48" stroke="#4A4540" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#4A4540" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="7" stroke="#2B2B2B" stroke-width="1.8" fill="rgba(255,255,255,.18)"/><circle cx="69" cy="56" r="7" stroke="#2B2B2B" stroke-width="1.8" fill="rgba(255,255,255,.18)"/><path d="M58 56 L62 56 M44 55 L39 54 M76 55 L81 54" stroke="#2B2B2B" stroke-width="1.8"/></g></symbol><symbol id="av-geraldo" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#E8DFC9"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#6B4F2E"/><path d="M50 88 L60 100 L70 88 Z" fill="#F3E6D3"/><path d="M47 88 L56 98 L50 104 Z" fill="#F7F2EA"/><path d="M73 88 L64 98 L70 104 Z" fill="#F7F2EA"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#C98E66"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#C98E66"/><circle cx="82" cy="58" r="5.5" fill="#C98E66"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#C98E66"/><path d="M38 56 C39 75 49 83 60 83 C71 83 81 75 82 56 C80 65 76 71 70 72 C66 68 54 68 50 72 C44 71 40 65 38 56 Z" fill="#E8E6E1"/><path d="M37 61 C35 51 37 43 42 38 C41 46 40 53 41 61 Z" fill="#E8E6E1"/><path d="M83 61 C85 51 83 43 78 38 C79 46 80 53 79 61 Z" fill="#E8E6E1"/><path d="M46 49 Q51 46 56 48" stroke="#E8E6E1" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#E8E6E1" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-fabio" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#DCE9E0"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#3E5C7A"/><path d="M50 88 L60 102 L70 88 Z" fill="#FFFFFF"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#EDC3A0"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#EDC3A0"/><circle cx="82" cy="58" r="5.5" fill="#EDC3A0"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#EDC3A0"/><path d="M38 52 C37 34 47 28 60 28 C73 28 83 34 82 52 C79 42 72 37 60 37 C48 37 41 42 38 52 Z" fill="#6B4A2E"/><path d="M46 49 Q51 46 56 48" stroke="#6B4A2E" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#6B4A2E" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-claudio" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#EAE3D8"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#2B2522"/><path d="M50 88 L60 104 L70 88 Z" fill="#FFFFFF"/><path d="M58 92 L62 92 L63 110 L60 114 L57 110 Z" fill="#E2A945"/><path d="M48 89 L60 108 L52 120 L40 94 Z" fill="rgba(0,0,0,.18)"/><path d="M72 89 L60 108 L68 120 L80 94 Z" fill="rgba(0,0,0,.18)"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#D9A07A"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#D9A07A"/><circle cx="82" cy="58" r="5.5" fill="#D9A07A"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#D9A07A"/><path d="M37 56 C35 33 47 25 61 25 C76 25 86 34 83 56 C81 45 78 40 74 38 C66 38 56 36 50 33 C45 38 40 45 37 56 Z" fill="#2B2522"/><path d="M46 49 Q51 46 56 48" stroke="#2B2522" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#2B2522" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="7" stroke="#2B2B2B" stroke-width="1.8" fill="rgba(255,255,255,.18)"/><circle cx="69" cy="56" r="7" stroke="#2B2B2B" stroke-width="1.8" fill="rgba(255,255,255,.18)"/><path d="M58 56 L62 56 M44 55 L39 54 M76 55 L81 54" stroke="#2B2B2B" stroke-width="1.8"/></g></symbol><symbol id="av-lucia" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#F2E1B8"/><g clip-path="url(#avclip)"><path d="M78 34 C97 38 100 62 93 84 C90 68 86 54 79 46 Z" fill="#1E1512"/><circle cx="81" cy="38" r="4" fill="#E2A945"/><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#7A5C8C"/><path d="M50 88 L60 102 L70 88 Z" fill="#FFFFFF"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#B07A55"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#B07A55"/><circle cx="82" cy="58" r="5.5" fill="#B07A55"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#B07A55"/><path d="M37 54 C36 34 47 27 60 27 C73 27 84 34 83 54 C80 42 72 37 60 37 C48 37 40 42 37 54 Z" fill="#1E1512"/><path d="M46 49 Q51 46 56 48" stroke="#1E1512" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#1E1512" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-renato" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#E3E6EA"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#2E4A3F"/><path d="M50 88 L60 100 L70 88 Z" fill="#F3E6D3"/><path d="M47 88 L56 98 L50 104 Z" fill="#F7F2EA"/><path d="M73 88 L64 98 L70 104 Z" fill="#F7F2EA"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#E6AF86"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#E6AF86"/><circle cx="82" cy="58" r="5.5" fill="#E6AF86"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#E6AF86"/><path d="M38 57 C35 36 46 26 60 26 C74 26 85 36 82 57 C80 47 78 42 74 39 C70 35 66 34 60 34 C54 34 50 35 46 39 C42 42 40 47 38 57 Z" fill="#4A3A2E"/><path d="M46 49 Q51 46 56 48" stroke="#3A2D24" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#3A2D24" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M51 67 C54 63 58 64 60 65 C62 64 66 63 69 67 C65 69 62 68 60 67 C58 68 55 69 51 67 Z" fill="#4A3A2E"/><path d="M53 71.5 Q61 73.5 67.5 69" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol></defs></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="avclip"><circle cx="60" cy="60" r="60"/></clipPath><symbol id="av-toninho" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#F2E1B8"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#7B5A3A"/><path d="M50 88 L60 100 L70 88 Z" fill="#F3E6D3"/><path d="M47 88 L56 98 L50 104 Z" fill="#F7F2EA"/><path d="M73 88 L64 98 L70 104 Z" fill="#F7F2EA"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#E6AF86"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#E6AF86"/><circle cx="82" cy="58" r="5.5" fill="#E6AF86"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#E6AF86"/><path d="M38 57 C35 36 46 26 60 26 C74 26 85 36 82 57 C80 47 78 42 74 39 C70 35 66 34 60 34 C54 34 50 35 46 39 C42 42 40 47 38 57 Z" fill="#B9B7AF"/><path d="M46 49 Q51 46 56 48" stroke="#8E8C85" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#8E8C85" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M51 67 C54 63 58 64 60 65 C62 64 66 63 69 67 C65 69 62 68 60 67 C58 68 55 69 51 67 Z" fill="#B9B7AF"/><path d="M53 71.5 Q61 73.5 67.5 69" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-helena" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#D7E6DF"/><g clip-path="url(#avclip)"><path d="M35 58 C32 32 46 24 60 24 C74 24 88 32 85 58 C85 70 87 78 89 83 L31 83 C33 78 35 70 35 58 Z" fill="#3B2A22"/><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#1B3A6B"/><path d="M50 88 L60 102 L70 88 Z" fill="#FFFFFF"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#F0C7A6"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#F0C7A6"/><circle cx="82" cy="58" r="5.5" fill="#F0C7A6"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#F0C7A6"/><circle cx="37.5" cy="64.5" r="2" fill="#E2A945"/><circle cx="82.5" cy="64.5" r="2" fill="#E2A945"/><path d="M37 57 C36 34 48 26 62 27 C76 28 85 38 83 56 C80 44 72 38 64 36 C56 41 46 45 37 57 Z" fill="#3B2A22"/><path d="M46 49 Q51 46 56 48" stroke="#3B2A22" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#3B2A22" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-camila" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#E6DFEE"/><g clip-path="url(#avclip)"><path d="M34 60 C30 30 46 22 60 22 C76 22 90 30 86 60 C86 78 90 92 94 104 L26 104 C30 92 34 78 34 60 Z" fill="#2A1C16"/><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#2E6A5C"/><path d="M50 88 L60 102 L70 88 Z" fill="#FFFFFF"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#C98E66"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#C98E66"/><circle cx="82" cy="58" r="5.5" fill="#C98E66"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#C98E66"/><circle cx="37.5" cy="64.5" r="2" fill="#E2A945"/><circle cx="82.5" cy="64.5" r="2" fill="#E2A945"/><path d="M37 55 C36 34 46 27 60 27 C74 27 84 34 83 55 C78 42 68 36 57 37 C49 40 42 46 37 55 Z" fill="#2A1C16"/><path d="M46 49 Q51 46 56 48" stroke="#2A1C16" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#2A1C16" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M51.5 68 Q60 77 68.5 68 Z" fill="#FFFFFF" stroke="#7A2E24" stroke-width="2" stroke-linejoin="round"/></g></symbol><symbol id="av-rodrigo" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#E3E6EA"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#5D6A64"/><path d="M50 88 L60 104 L70 88 Z" fill="#FFFFFF"/><path d="M58 92 L62 92 L63 110 L60 114 L57 110 Z" fill="#E2A945"/><path d="M48 89 L60 108 L52 120 L40 94 Z" fill="rgba(0,0,0,.18)"/><path d="M72 89 L60 108 L68 120 L80 94 Z" fill="rgba(0,0,0,.18)"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#EDC3A0"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#EDC3A0"/><circle cx="82" cy="58" r="5.5" fill="#EDC3A0"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#EDC3A0"/><path d="M37 56 C35 34 46 25 60 25 C75 25 86 34 83 56 C81 46 77 40 72 37 C64 41 50 41 43 39 C39 44 38 50 37 56 Z" fill="#5A3D2B"/><path d="M46 49 Q51 46 56 48" stroke="#5A3D2B" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#5A3D2B" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M51.5 68 Q60 77 68.5 68 Z" fill="#FFFFFF" stroke="#7A2E24" stroke-width="2" stroke-linejoin="round"/></g></symbol><symbol id="av-rosilene" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#F5DCCB"/><g clip-path="url(#avclip)"><path d="M60 20 C84 20 92 36 92 56 C92 70 88 78 84 82 L36 82 C32 78 28 70 28 56 C28 36 36 20 60 20 Z" fill="#1E1512"/><circle cx="34.0" cy="67.0" r="9.5" fill="#1E1512"/><circle cx="30.5" cy="57.2" r="9.5" fill="#1E1512"/><circle cx="30.5" cy="46.8" r="9.5" fill="#1E1512"/><circle cx="34.0" cy="37.0" r="9.5" fill="#1E1512"/><circle cx="40.7" cy="29.0" r="9.5" fill="#1E1512"/><circle cx="49.7" cy="23.8" r="9.5" fill="#1E1512"/><circle cx="60.0" cy="22.0" r="9.5" fill="#1E1512"/><circle cx="70.3" cy="23.8" r="9.5" fill="#1E1512"/><circle cx="79.3" cy="29.0" r="9.5" fill="#1E1512"/><circle cx="86.0" cy="37.0" r="9.5" fill="#1E1512"/><circle cx="89.5" cy="46.8" r="9.5" fill="#1E1512"/><circle cx="89.5" cy="57.2" r="9.5" fill="#1E1512"/><circle cx="86.0" cy="67.0" r="9.5" fill="#1E1512"/><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#B5573B"/><path d="M50 88 L60 102 L70 88 Z" fill="#FFFFFF"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#7A4B32"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#7A4B32"/><circle cx="82" cy="58" r="5.5" fill="#7A4B32"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#7A4B32"/><circle cx="37.5" cy="64.5" r="2" fill="#E2A945"/><circle cx="82.5" cy="64.5" r="2" fill="#E2A945"/><path d="M38 51 C40 36 50 30 60 30 C70 30 80 36 82 51 C76 43 68 40 60 40 C52 40 44 43 38 51 Z" fill="#1E1512"/><path d="M46 49 Q51 46 56 48" stroke="#1E1512" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#1E1512" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M51.5 68 Q60 77 68.5 68 Z" fill="#FFFFFF" stroke="#7A2E24" stroke-width="2" stroke-linejoin="round"/></g></symbol><symbol id="av-juliana" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#DCE9E0"/><g clip-path="url(#avclip)"><path d="M78 34 C97 38 100 62 93 84 C90 68 86 54 79 46 Z" fill="#7A3E1E"/><circle cx="81" cy="38" r="4" fill="#E2A945"/><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#2E6A5C"/><path d="M50 88 L60 102 L70 88 Z" fill="#FFFFFF"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#F2CBAA"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#F2CBAA"/><circle cx="82" cy="58" r="5.5" fill="#F2CBAA"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#F2CBAA"/><path d="M37 54 C36 34 47 27 60 27 C73 27 84 34 83 54 C80 42 72 37 60 37 C48 37 40 42 37 54 Z" fill="#7A3E1E"/><path d="M46 49 Q51 46 56 48" stroke="#7A3E1E" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#7A3E1E" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-sergio" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#EFE6D2"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#3B4A3F"/><path d="M50 88 L60 100 L70 88 Z" fill="#F3E6D3"/><path d="M47 88 L56 98 L50 104 Z" fill="#F7F2EA"/><path d="M73 88 L64 98 L70 104 Z" fill="#F7F2EA"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#E2A67F"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#E2A67F"/><circle cx="82" cy="58" r="5.5" fill="#E2A67F"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#E2A67F"/><path d="M38 56 C39 75 49 83 60 83 C71 83 81 75 82 56 C80 65 76 71 70 72 C66 68 54 68 50 72 C44 71 40 65 38 56 Z" fill="#9E9C95"/><path d="M37 61 C35 51 37 43 42 38 C41 46 40 53 41 61 Z" fill="#9E9C95"/><path d="M83 61 C85 51 83 43 78 38 C79 46 80 53 79 61 Z" fill="#9E9C95"/><path d="M46 49 Q51 46 56 48" stroke="#9E9C95" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#9E9C95" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-ricardo" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#F2E1B8"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#2E6A5C"/><path d="M50 88 L60 102 L70 88 Z" fill="#FFFFFF"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#8D5A3B"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#8D5A3B"/><circle cx="82" cy="58" r="5.5" fill="#8D5A3B"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#8D5A3B"/><path d="M38 52 C37 34 47 28 60 28 C73 28 83 34 82 52 C79 42 72 37 60 37 C48 37 41 42 38 52 Z" fill="#1B1411"/><path d="M46 49 Q51 46 56 48" stroke="#1B1411" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#1B1411" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-aparecida" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#F1E4EA"/><g clip-path="url(#avclip)"><circle cx="60" cy="26" r="9" fill="#CFCBC3"/><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#7A5C8C"/><path d="M50 88 Q60 96 70 88 Z" fill="#F3E6D3"/><path d="M58 96 L62 96 L62 124 L58 124 Z" fill="rgba(0,0,0,.15)"/><circle cx="60" cy="104" r="1.8" fill="#F3E6D3"/><circle cx="60" cy="114" r="1.8" fill="#F3E6D3"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#E9BC97"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#E9BC97"/><circle cx="82" cy="58" r="5.5" fill="#E9BC97"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#E9BC97"/><path d="M38 55 C37 36 47 29 60 29 C73 29 83 36 82 55 C78 43 70 38 60 38 C50 38 42 43 38 55 Z" fill="#CFCBC3"/><path d="M46 49 Q51 46 56 48" stroke="#BDBAB3" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#BDBAB3" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M51.5 68 Q60 77 68.5 68 Z" fill="#FFFFFF" stroke="#7A2E24" stroke-width="2" stroke-linejoin="round"/><circle cx="51" cy="56" r="7" stroke="#2B2B2B" stroke-width="1.8" fill="rgba(255,255,255,.18)"/><circle cx="69" cy="56" r="7" stroke="#2B2B2B" stroke-width="1.8" fill="rgba(255,255,255,.18)"/><path d="M58 56 L62 56 M44 55 L39 54 M76 55 L81 54" stroke="#2B2B2B" stroke-width="1.8"/></g></symbol><symbol id="av-pedro" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#DDE5F0"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#1B3A6B"/><path d="M50 88 L60 102 L70 88 Z" fill="#FFFFFF"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#D9A07A"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#D9A07A"/><circle cx="82" cy="58" r="5.5" fill="#D9A07A"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#D9A07A"/><path d="M38 56 C39 75 49 83 60 83 C71 83 81 75 82 56 C80 65 76 71 70 72 C66 68 54 68 50 72 C44 71 40 65 38 56 Z" fill="#2B1D17"/><path d="M37 56 C35 34 46 25 60 25 C75 25 86 34 83 56 C81 46 77 40 72 37 C64 41 50 41 43 39 C39 44 38 50 37 56 Z" fill="#2B1D17"/><path d="M46 49 Q51 46 56 48" stroke="#2B1D17" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#2B1D17" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M51.5 68 Q60 77 68.5 68 Z" fill="#FFFFFF" stroke="#7A2E24" stroke-width="2" stroke-linejoin="round"/></g></symbol><symbol id="av-marcos" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#E4E8E2"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#16352E"/><path d="M50 88 L60 104 L70 88 Z" fill="#FFFFFF"/><path d="M58 92 L62 92 L63 110 L60 114 L57 110 Z" fill="#E2A945"/><path d="M48 89 L60 108 L52 120 L40 94 Z" fill="rgba(0,0,0,.18)"/><path d="M72 89 L60 108 L68 120 L80 94 Z" fill="rgba(0,0,0,.18)"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#EBC09C"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#EBC09C"/><circle cx="82" cy="58" r="5.5" fill="#EBC09C"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#EBC09C"/><path d="M37 56 C35 33 47 25 61 25 C76 25 86 34 83 56 C81 45 78 40 74 38 C66 38 56 36 50 33 C45 38 40 45 37 56 Z" fill="#4A4540"/><path d="M46 49 Q51 46 56 48" stroke="#4A4540" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#4A4540" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="7" stroke="#2B2B2B" stroke-width="1.8" fill="rgba(255,255,255,.18)"/><circle cx="69" cy="56" r="7" stroke="#2B2B2B" stroke-width="1.8" fill="rgba(255,255,255,.18)"/><path d="M58 56 L62 56 M44 55 L39 54 M76 55 L81 54" stroke="#2B2B2B" stroke-width="1.8"/></g></symbol><symbol id="av-geraldo" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#E8DFC9"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#6B4F2E"/><path d="M50 88 L60 100 L70 88 Z" fill="#F3E6D3"/><path d="M47 88 L56 98 L50 104 Z" fill="#F7F2EA"/><path d="M73 88 L64 98 L70 104 Z" fill="#F7F2EA"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#C98E66"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#C98E66"/><circle cx="82" cy="58" r="5.5" fill="#C98E66"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#C98E66"/><path d="M38 56 C39 75 49 83 60 83 C71 83 81 75 82 56 C80 65 76 71 70 72 C66 68 54 68 50 72 C44 71 40 65 38 56 Z" fill="#E8E6E1"/><path d="M37 61 C35 51 37 43 42 38 C41 46 40 53 41 61 Z" fill="#E8E6E1"/><path d="M83 61 C85 51 83 43 78 38 C79 46 80 53 79 61 Z" fill="#E8E6E1"/><path d="M46 49 Q51 46 56 48" stroke="#E8E6E1" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#E8E6E1" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-fabio" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#DCE9E0"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#3E5C7A"/><path d="M50 88 L60 102 L70 88 Z" fill="#FFFFFF"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#EDC3A0"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#EDC3A0"/><circle cx="82" cy="58" r="5.5" fill="#EDC3A0"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#EDC3A0"/><path d="M38 52 C37 34 47 28 60 28 C73 28 83 34 82 52 C79 42 72 37 60 37 C48 37 41 42 38 52 Z" fill="#6B4A2E"/><path d="M46 49 Q51 46 56 48" stroke="#6B4A2E" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#6B4A2E" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-claudio" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#EAE3D8"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#2B2522"/><path d="M50 88 L60 104 L70 88 Z" fill="#FFFFFF"/><path d="M58 92 L62 92 L63 110 L60 114 L57 110 Z" fill="#E2A945"/><path d="M48 89 L60 108 L52 120 L40 94 Z" fill="rgba(0,0,0,.18)"/><path d="M72 89 L60 108 L68 120 L80 94 Z" fill="rgba(0,0,0,.18)"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#D9A07A"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#D9A07A"/><circle cx="82" cy="58" r="5.5" fill="#D9A07A"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#D9A07A"/><path d="M37 56 C35 33 47 25 61 25 C76 25 86 34 83 56 C81 45 78 40 74 38 C66 38 56 36 50 33 C45 38 40 45 37 56 Z" fill="#2B2522"/><path d="M46 49 Q51 46 56 48" stroke="#2B2522" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#2B2522" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="7" stroke="#2B2B2B" stroke-width="1.8" fill="rgba(255,255,255,.18)"/><circle cx="69" cy="56" r="7" stroke="#2B2B2B" stroke-width="1.8" fill="rgba(255,255,255,.18)"/><path d="M58 56 L62 56 M44 55 L39 54 M76 55 L81 54" stroke="#2B2B2B" stroke-width="1.8"/></g></symbol><symbol id="av-lucia" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#F2E1B8"/><g clip-path="url(#avclip)"><path d="M78 34 C97 38 100 62 93 84 C90 68 86 54 79 46 Z" fill="#1E1512"/><circle cx="81" cy="38" r="4" fill="#E2A945"/><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#7A5C8C"/><path d="M50 88 L60 102 L70 88 Z" fill="#FFFFFF"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#B07A55"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#B07A55"/><circle cx="82" cy="58" r="5.5" fill="#B07A55"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#B07A55"/><path d="M37 54 C36 34 47 27 60 27 C73 27 84 34 83 54 C80 42 72 37 60 37 C48 37 40 42 37 54 Z" fill="#1E1512"/><path d="M46 49 Q51 46 56 48" stroke="#1E1512" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#1E1512" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-renato" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#E3E6EA"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#2E4A3F"/><path d="M50 88 L60 100 L70 88 Z" fill="#F3E6D3"/><path d="M47 88 L56 98 L50 104 Z" fill="#F7F2EA"/><path d="M73 88 L64 98 L70 104 Z" fill="#F7F2EA"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#E6AF86"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#E6AF86"/><circle cx="82" cy="58" r="5.5" fill="#E6AF86"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#E6AF86"/><path d="M38 57 C35 36 46 26 60 26 C74 26 85 36 82 57 C80 47 78 42 74 39 C70 35 66 34 60 34 C54 34 50 35 46 39 C42 42 40 47 38 57 Z" fill="#4A3A2E"/><path d="M46 49 Q51 46 56 48" stroke="#3A2D24" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#3A2D24" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M51 67 C54 63 58 64 60 65 C62 64 66 63 69 67 C65 69 62 68 60 67 C58 68 55 69 51 67 Z" fill="#4A3A2E"/><path d="M53 71.5 Q61 73.5 67.5 69" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-carla" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#D7E6DF"/><g clip-path="url(#avclip)"><path d="M34 58 C31 32 46 24 60 24 C74 24 89 32 86 58 C86 72 88 80 91 88 L29 88 C32 80 34 72 34 58 Z" fill="#6B3A22"/><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#B5523B"/><path d="M50 88 L60 102 L70 88 Z" fill="#FFFFFF"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#F0C7A6"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#F0C7A6"/><circle cx="82" cy="58" r="5.5" fill="#F0C7A6"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#F0C7A6"/><path d="M37 57 C36 34 48 26 62 27 C76 28 85 38 83 56 C80 44 72 38 64 36 C56 41 46 45 37 57 Z" fill="#6B3A22"/><path d="M46 49 Q51 46 56 48" stroke="#6B3A22" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#6B3A22" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-sebastiao" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#E8DFC9"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#5E6B3A"/><path d="M50 88 L60 100 L70 88 Z" fill="#F3E6D3"/><path d="M47 88 L56 98 L50 104 Z" fill="#F7F2EA"/><path d="M73 88 L64 98 L70 104 Z" fill="#F7F2EA"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#C98E66"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#C98E66"/><circle cx="82" cy="58" r="5.5" fill="#C98E66"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#C98E66"/><path d="M38 55 C35 36 46 27 60 27 C74 27 85 36 82 55 C80 46 77 41 72 38 C68 35 64 35 60 35 C56 35 52 35 48 38 C43 41 40 46 38 55 Z" fill="#6E6C66"/><path d="M46 49 Q51 46 56 48" stroke="#6E6C66" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#6E6C66" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M51 67 C54 63 58 64 60 65 C62 64 66 63 69 67 C65 69 62 68 60 67 C58 68 55 69 51 67 Z" fill="#6E6C66"/><path d="M53 71.5 Q60 73.5 67 71" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-wanderley" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#DCE9E0"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#2F4F6E"/><path d="M50 88 L60 102 L70 88 Z" fill="#FFFFFF"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#E6AF86"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#E6AF86"/><circle cx="82" cy="58" r="5.5" fill="#E6AF86"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#E6AF86"/><path d="M38 52 C37 34 47 28 60 28 C73 28 83 34 82 52 C79 42 72 37 60 37 C48 37 41 42 38 52 Z" fill="#2A1E18"/><path d="M46 49 Q51 46 56 48" stroke="#2A1E18" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#2A1E18" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-henrique" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#F2E1B8"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#1F5C4C"/><path d="M50 88 L60 100 L70 88 Z" fill="#F3E6D3"/><path d="M47 88 L56 98 L50 104 Z" fill="#F7F2EA"/><path d="M73 88 L64 98 L70 104 Z" fill="#F7F2EA"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#EDC3A0"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#EDC3A0"/><circle cx="82" cy="58" r="5.5" fill="#EDC3A0"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#EDC3A0"/><path d="M38 52 C37 34 47 28 60 28 C73 28 83 34 82 52 C79 42 72 37 60 37 C48 37 41 42 38 52 Z" fill="#8A6A3E"/><path d="M46 49 Q51 46 56 48" stroke="#8A6A3E" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#8A6A3E" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-marlene" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#E9DDE6"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#2E6A5C"/><path d="M50 88 L60 102 L70 88 Z" fill="#FFFFFF"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#B07A55"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#B07A55"/><circle cx="82" cy="58" r="5.5" fill="#B07A55"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#B07A55"/><circle cx="60" cy="24" r="10" fill="#2A1E18"/><path d="M37 54 C36 34 47 27 60 27 C73 27 84 34 83 54 C80 42 72 37 60 37 C48 37 40 42 37 54 Z" fill="#2A1E18"/><path d="M46 49 Q51 46 56 48" stroke="#2A1E18" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#2A1E18" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol><symbol id="av-joaquim" viewBox="0 0 120 120"><circle cx="60" cy="60" r="60" fill="#EDE3CF"/><g clip-path="url(#avclip)"><path d="M8 124 C11 98 34 88 60 88 C86 88 109 98 112 124 Z" fill="#7B5A3A"/><path d="M50 88 L60 100 L70 88 Z" fill="#F3E6D3"/><path d="M47 88 L56 98 L50 104 Z" fill="#F7F2EA"/><path d="M73 88 L64 98 L70 104 Z" fill="#F7F2EA"/><rect x="51" y="70" width="18" height="22" rx="7" fill="#C98E66"/><rect x="51" y="70" width="18" height="10" fill="rgba(0,0,0,.12)"/><circle cx="38" cy="58" r="5.5" fill="#C98E66"/><circle cx="82" cy="58" r="5.5" fill="#C98E66"/><ellipse cx="60" cy="54" rx="22" ry="25" fill="#C98E66"/><path d="M37 61 C35 51 37 43 42 38 C41 46 40 53 41 61 Z" fill="#E8E6E1"/><path d="M83 61 C85 51 83 43 78 38 C79 46 80 53 79 61 Z" fill="#E8E6E1"/><path d="M46 49 Q51 46 56 48" stroke="#9A968E" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M64 48 Q69 46 74 49" stroke="#9A968E" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="51" cy="56" r="2.7" fill="#1F2522"/><circle cx="69" cy="56" r="2.7" fill="#1F2522"/><path d="M60 58 Q57.5 64 61 65" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M53 70 Q60 74 67 70" stroke="#7A2E24" stroke-width="2.2" fill="none" stroke-linecap="round"/></g></symbol></defs></svg>
 
 <header class="topnav">
 <div class="wrap">
@@ -404,7 +474,7 @@
 </div>
 </a>
 <a href="#" class="door chap" onclick="return show('valores')">
-<div class="duo"><img src="https://images.unsplash.com/photo-1778793920279-fa83b2dd4f63?auto=format&rect=0,3980,6349,2920&w=1400&q=80" alt="" loading="lazy" /></div></div>
+<div class="duo"><img src="https://images.unsplash.com/photo-1778793920279-fa83b2dd4f63?auto=format&rect=0,3980,6349,2920&w=1400&q=80" alt="" loading="lazy" /></div>
 <div class="txt">
 <div class="kicker">Capítulo 2</div>
 <h3>Quando o certo custa caro</h3>
@@ -417,7 +487,7 @@
 <div class="txt">
 <div class="kicker">Capítulo 3</div>
 <h3>Nada a declarar</h3>
-<p>Quatro pedidos de crédito, quatro problemas ambientais e um comitê que precisa decidir.</p>
+<p>Uma régua para medir o risco ambiental, seis fichas para testá-la e quatro pedidos que nenhuma régua resolve.</p>
 <span class="go">Abrir o capítulo</span>
 </div>
 </a>
@@ -909,18 +979,46 @@
 <p>Helena tinha sido contratada para profissionalizar a Confluência, e uma das primeiras coisas que aprendeu no cargo foi que o Banco Central cobra das cooperativas um olhar sobre o risco ambiental de quem elas financiam. Depois da geada, resolveu conferir se a Confluência olhava.</p>
 <p>Pediu à equipe de crédito as fichas de análise dos últimos três anos. Havia um campo chamado “riscos ambientais”. Em 96% das propostas, ele estava preenchido com a mesma expressão: “nada a declarar”. Ninguém mentia. Só que ninguém olhava.</p>
 <p>Helena mudou a vistoria. A partir de outubro, os analistas passaram a olhar também córrego, nascente, mata e água. Em poucas semanas, cerca de 140 pedidos apareceram na fila com alguma pendência ambiental.</p>
-<p>Ela não quis decidir os 140 sozinha, nem deixá-los parados. Separou quatro, que tinham chegado por caminhos diferentes e representavam os problemas mais comuns da fila, e foi falar com Toninho.</p>
+<p>Ela não quis decidir os 140 sozinha, nem deixá-los parados. Precisava de duas coisas: uma régua que os analistas pudessem usar na fila inteira, e uma conversa com Toninho sobre os casos que nenhuma régua resolveria.</p>
 </div>
 </div>
 </section>
 
+
+<section class="block" style="padding-top:0">
+<div class="wrap statement">
+<h2>Primeiro, a régua</h2>
+<div class="prose">
+<p>Os três analistas de crédito rural não decidiam do mesmo jeito. Um travava todo pedido que tivesse córrego na ficha. Outro aprovava tudo o que viesse com boa garantia. O terceiro ligava para Helena.</p>
+<p>Num fim de semana, ela escreveu uma régua de duas páginas: o que elimina um pedido, o que muda a taxa e o que pede proteção antes de qualquer juro. Na segunda-feira, tirou seis fichas da fila, escolhidas porque não se pareciam umas com as outras, e as entregou ao grupo de trabalho da diretoria com um pedido só: pontuar, decidir e dizer por quê.</p>
+<p>Toninho soube da régua pelo superintendente e mandou recado por ele: “Quero ver essas notas antes de qualquer comitê.”</p>
+</div>
+</div>
+</section>
+
+<section class="block" style="padding-top:0;padding-bottom:40px">
+<div class="wrap">
+<a href="#regua" class="next" onclick="return show('regua')"><div><div class="kicker">O documento da Helena</div><h3>A régua: mais risco, mais proteção</h3></div><span class="go">Abrir a régua</span></a>
+<h2 class="sec" style="margin-top:72px">As seis fichas</h2>
+<div class="vals six"><a href="#ficha-1" class="val" onclick="return show('ficha-1')"><span class="vn">Ficha 1</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-carla"/></svg></div>A conta de luz</span><span class="vs" data-score="1"></span></a><a href="#ficha-2" class="val" onclick="return show('ficha-2')"><span class="vn">Ficha 2</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-sebastiao"/></svg></div>Depois da geada</span><span class="vs" data-score="2"></span></a><a href="#ficha-3" class="val" onclick="return show('ficha-3')"><span class="vn">Ficha 3</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-wanderley"/></svg></div>O galpão na várzea</span><span class="vs" data-score="3"></span></a><a href="#ficha-4" class="val" onclick="return show('ficha-4')"><span class="vn">Ficha 4</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-henrique"/></svg></div>O café da Alemanha</span><span class="vs" data-score="4"></span></a><a href="#ficha-5" class="val" onclick="return show('ficha-5')"><span class="vn">Ficha 5</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-marlene"/></svg></div>O cadastro na gaveta</span><span class="vs" data-score="5"></span></a><a href="#ficha-6" class="val" onclick="return show('ficha-6')"><span class="vn">Ficha 6</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-joaquim"/></svg></div>Trinta anos sem atraso</span><span class="vs" data-score="6"></span></a></div>
+</div>
+</section>
+
+<section class="block" style="padding-top:72px">
+<div class="wrap statement">
+<h2>Depois, o comitê</h2>
+<div class="prose">
+<p>Com as notas na mão, Helena voltou à fila. A régua dava conta da maior parte dos pedidos. Quatro, não. Neles, o problema não cabia num número: havia vizinhos, empregos, um prefeito ao telefone e um parente do presidente do Conselho.</p>
+</div>
+</div>
+</section>
 <section class="block" style="padding-top:0">
 <div class="wrap statement">
 <h2>A conversa</h2>
 <div class="prose">
-<figure class="fala"><div class="ring"><svg class="av" viewBox="0 0 120 120" role="img" aria-label="Helena"><use href="#av-helena"/></svg></div><div><div class="who">Helena</div><blockquote><p>“Toninho, não é opinião minha. O Banco Central cobra isso da cooperativa, e hoje quase todas as nossas fichas dizem ‘nada a declarar’. Tenho 140 pedidos com pendência na fila. Quero levar quatro deles a um comitê especial e usar o que ele decidir como critério para os outros.”</p></blockquote></div></figure>
+<figure class="fala"><div class="ring"><svg class="av" viewBox="0 0 120 120" role="img" aria-label="Helena"><use href="#av-helena"/></svg></div><div><div class="who">Helena</div><blockquote><p>“Toninho, não é opinião minha. O Banco Central cobra isso da cooperativa, e hoje quase todas as nossas fichas dizem ‘nada a declarar’. A régua resolve a maior parte dos 140 pedidos da fila. Quatro, não. Quero levar esses quatro a um comitê especial e usar o que ele decidir para acertar a régua.”</p></blockquote></div></figure>
 <figure class="fala"><div class="ring"><svg class="av" viewBox="0 0 120 120" role="img" aria-label="Toninho"><use href="#av-toninho"/></svg></div><div><div class="who">Toninho</div><blockquote><p>“Banco da praça não pergunta de córrego, Helena. Se a cooperativa começar a perguntar, quem vai embora é o cooperado.”</p><p>Ficou um tempo em silêncio. “Faz o seu comitê. Se der certo, vira regra. Se espantar cooperado, a gente esquece esse assunto. E eu quero estar na sala.”</p></blockquote></div></figure>
-<p>Na quinta-feira seguinte, o comitê especial se reuniu na sede de Varginha. Helena coordenou a reunião. Toninho sentou na ponta da mesa, sem direito a voto, mas com opinião sobre cada caso. Para cada pedido, havia três caminhos: aprovar, negar ou aprovar com uma condição. E o que se decidisse ali valeria para os outros 136.</p>
+<p>Na quinta-feira seguinte, o comitê especial se reuniu na sede de Varginha. Helena coordenou a reunião. Toninho sentou na ponta da mesa, sem direito a voto, mas com opinião sobre cada caso. Para cada pedido, havia três caminhos: aprovar, negar ou aprovar com uma condição. E o que se decidisse ali entraria na régua que ia julgar os outros 136.</p>
 </div>
 </div>
 </section>
@@ -936,6 +1034,262 @@
 <section style="padding:0 0 96px">
 <div class="wrap">
 <p class="fine">A Confluência e todos os personagens são fictícios. Os valores em reais, as áreas e os prazos são ilustrativos.</p>
+</div>
+</section>
+</main>
+
+
+<!-- ═════════ A RÉGUA (subpágina do Capítulo 3) ═════════ -->
+<main id="regua" class="page">
+<header class="opening mini">
+<div class="wrap">
+<div class="place">Capítulo 3 · O documento da Helena</div>
+<h1>Mais risco, mais proteção</h1>
+</div>
+</header>
+
+<section class="block dil-page">
+<div class="wrap statement">
+<h2>Juro é só uma das ferramentas.</h2>
+<div class="prose">
+<p>Helena escreveu a régua na mesa da cozinha, com o manual de crédito rural de um lado e as fichas dos últimos três anos do outro. Queria uma coisa que os três analistas pudessem usar do mesmo jeito, na sede de Varginha ou no posto mais distante, sem precisar ligar para ela.</p>
+<p>No banco onde trabalhou vinte anos, risco se resolvia com taxa: mais risco, mais caro. Na Confluência, ela achava que isso não bastava. Há risco que nenhum preço paga, e há risco que dá para diminuir em vez de cobrar. A régua começa por aí e faz três perguntas, sempre na mesma ordem.</p>
+</div>
+</div>
+</section>
+
+<section class="block" style="padding-top:0">
+<div class="wrap">
+<ol class="three">
+<li><span class="tn">Primeira pergunta</span><h3>Há alguma coisa que nenhum preço resolve?</h3><p>Algumas situações impedem o crédito, por mais juros que o cooperado aceite pagar. As regras do crédito rural proíbem a operação nestes casos:</p><ul><li>Área do imóvel embargada pelo Ibama ou pelo órgão estadual</li><li>Empregador na Lista Suja do trabalho análogo à escravidão</li><li>Imóvel sem inscrição no CAR, ou com o cadastro cancelado ou suspenso</li><li>Imóvel sobreposto a terra indígena ou a unidade de conservação de domínio público</li></ul><p>Se a resposta for sim para qualquer um deles, a análise para ali. O pedido é recusado.</p></li>
+<li><span class="tn">Segunda pergunta</span><h3>Quanto risco sobra?</h3><p>Se nada elimina o pedido, a régua mede o risco em seis critérios, de 0 a 3 pontos cada. A soma vai de 0 a 18.</p><p>Quanto maior a nota, maior a chance de o cooperado não conseguir pagar e maior o prejuízo se isso acontecer. É isso que a taxa precisa cobrir.</p></li>
+<li><span class="tn">Terceira pergunta</span><h3>Dá para reduzir o risco em vez de cobrar mais?</h3><p>Antes de subir a taxa, a régua pergunta o que baixaria a nota: seguro, plantio dentro do zoneamento agrícola, uma garantia que o clima não alcança, prazo menor, limite menor, acompanhamento da lavoura por satélite.</p><p>Garantia boa e seguro reduzem a perda se tudo der errado. Por isso, permitem cobrar menos.</p></li>
+</ol>
+</div>
+</section>
+
+<section class="block" style="padding-top:0">
+<div class="wrap">
+<h2 class="sec">Os seis critérios</h2>
+<div class="tbl-wrap"><table class="rule-tbl"><thead><tr><th>Critério</th><th>0 ponto</th><th>3 pontos</th></tr></thead><tbody><tr><th>Risco físico do local</th><td>Nenhum histórico de geada, seca ou enchente</td><td>Evento grave nos últimos anos, e pode voltar</td></tr><tr><th>Risco da atividade</th><td>Baixo impacto e pouca dependência de água e clima</td><td>Alto impacto ou forte dependência de água e clima</td></tr><tr><th>Risco de transição</th><td>Nenhum mercado ou regra à vista que mude o negócio</td><td>Um mercado ou uma regra pode fechar a porta</td></tr><tr><th>Garantia exposta ao clima</th><td>Garantia fora do alcance do clima</td><td>A garantia é a própria safra ou fica em área de risco</td></tr><tr><th>Falta de proteção</th><td>Seguro contratado e plantio dentro do zoneamento</td><td>Nenhuma proteção</td></tr><tr><th>Histórico ambiental</th><td>Nenhuma autuação ou passivo</td><td>Autuações, acordos ou passivo em aberto</td></tr></tbody></table></div>
+<p class="tbl-note">Entre os dois extremos, 1 e 2 pontos. Proteção conta ao contrário: quem tem seguro e planta dentro do zoneamento fica com 0; quem não tem proteção nenhuma fica com 3.</p>
+
+<h2 class="sec" style="margin-top:80px">Da nota à decisão</h2>
+<div class="bands">
+<div class="band b0"><b>0 a 5 pontos</b><span>Aprova com a taxa base.</span></div>
+<div class="band b1"><b>6 a 10 pontos</b><span>Aprova com condição: seguro, garantia adicional ou taxa maior.</span></div>
+<div class="band b2"><b>11 a 18 pontos</b><span>Aprova só com proteção forte, ou recusa e oferece um caminho de adaptação.</span></div>
+<div class="band be"><b>Eliminatório</b><span>Recusa. Nenhum preço resolve.</span></div>
+</div>
+</div>
+</section>
+
+<section class="block" style="padding-top:0">
+<div class="wrap statement">
+<h2>Por que o seguro baixa a taxa.</h2>
+<div class="prose">
+<p>A taxa de qualquer empréstimo cobre o custo do dinheiro que a cooperativa capta, as despesas, o capital que ela precisa guardar e a perda esperada. Helena escreveu a fórmula da última parcela à mão, no pé da primeira página: <em>chance de não pagar × quanto se perde se não pagar × valor emprestado</em>.</p>
+<p>E deu um exemplo. Um custeio de R$ 100 mil, com 5% de chance de não ser pago. Sem seguro e com a safra como garantia, a cooperativa perderia metade do valor se desse errado: R$ 2.500 de perda esperada, ou 2,5% ao ano a mais na taxa. Com seguro, a perda cairia para um quinto: R$ 1.000, ou 1% ao ano.</p>
+<div class="calc" id="calc">
+<div class="calc-in">
+<label>Valor emprestado (R$)<input type="number" id="c-v" value="100000" min="0" step="1000" inputmode="numeric" /></label>
+<label>Chance de não pagar (%)<input type="number" id="c-p" value="5" min="0" max="100" step="0.5" inputmode="decimal" /></label>
+<label>Perda se não pagar (%)<input type="number" id="c-l" value="50" min="0" max="100" step="5" inputmode="decimal" /></label>
+</div>
+<div class="calc-out"><span>Perda esperada</span><strong id="c-r">R$ 2.500</strong><em id="c-t">2,5% do valor, a mais na taxa ao ano</em></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="block" style="padding-top:0">
+<div class="wrap statement">
+<h2>O que a régua não diz.</h2>
+<div class="prose">
+<p>Na segunda página, Helena escreveu duas advertências, mais para ela mesma do que para os analistas.</p>
+<p>A primeira: juro alto demais pode aumentar o risco, porque aperta justamente o cooperado que já está mais frágil. Um banco cobra mais e segue em frente. Numa cooperativa, em que o tomador é também o dono, às vezes é melhor reduzir o risco e oferecer um caminho de adaptação do que encarecer o crédito.</p>
+<p>A segunda: a régua mede o risco para a Confluência. Não mede o que o crédito faz com quem está em volta.</p>
+</div>
+</div>
+</section>
+
+<section class="block" style="padding-top:0;padding-bottom:40px">
+<div class="wrap">
+<h2 class="sec">As seis fichas</h2>
+<div class="tbl-wrap"><table class="quadro"><thead><tr><th>Ficha</th><th>Pontos</th><th>Resultado</th></tr></thead><tbody><tr><td><a href="#ficha-1" onclick="return show('ficha-1')">Ficha 1 · A conta de luz</a><span>Carla Nogueira</span></td><td class="q-pts" data-pts="1">–</td><td class="q-res" data-res="1">Sem nota</td></tr><tr><td><a href="#ficha-2" onclick="return show('ficha-2')">Ficha 2 · Depois da geada</a><span>Sebastião Mendes</span></td><td class="q-pts" data-pts="2">–</td><td class="q-res" data-res="2">Sem nota</td></tr><tr><td><a href="#ficha-3" onclick="return show('ficha-3')">Ficha 3 · O galpão na várzea</a><span>Casa Sapucaí</span></td><td class="q-pts" data-pts="3">–</td><td class="q-res" data-res="3">Sem nota</td></tr><tr><td><a href="#ficha-4" onclick="return show('ficha-4')">Ficha 4 · O café da Alemanha</a><span>Henrique Assis</span></td><td class="q-pts" data-pts="4">–</td><td class="q-res" data-res="4">Sem nota</td></tr><tr><td><a href="#ficha-5" onclick="return show('ficha-5')">Ficha 5 · O cadastro na gaveta</a><span>Marlene Couto</span></td><td class="q-pts" data-pts="5">–</td><td class="q-res" data-res="5">Sem nota</td></tr><tr><td><a href="#ficha-6" onclick="return show('ficha-6')">Ficha 6 · Trinta anos sem atraso</a><span>Joaquim Prado</span></td><td class="q-pts" data-pts="6">–</td><td class="q-res" data-res="6">Sem nota</td></tr></tbody></table></div>
+<p class="fine">A régua da Helena é uma simplificação criada para este case. Não reproduz a metodologia de nenhuma cooperativa.</p>
+<div class="dil-nav" style="margin-top:32px"><a href="#" class="back" onclick="return show('clima')">← Voltar ao Capítulo 3</a></div>
+<a href="#ficha-1" class="next" onclick="return show('ficha-1')"><div><div class="kicker">Ficha 1</div><h3>A conta de luz</h3></div><span class="go">Abrir a primeira ficha</span></a>
+</div>
+</section>
+</main>
+
+<!-- ═════════ FICHAS (subpáginas do Capítulo 3) ═════════ -->
+<main id="ficha-1" class="page">
+<header class="opening mini">
+<div class="wrap">
+<div class="place">Capítulo 3 · Ficha 1 de 6 · Marcada pelo sistema</div>
+<h1>A conta de luz</h1>
+</div>
+</header>
+<section class="block dil-page">
+<div class="wrap">
+<article class="dilema">
+<div class="d-side">
+<ul class="cast"><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-carla"/></svg></div><div><b>Carla Nogueira</b><span>Professora da rede estadual em Varginha</span></div></li><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-helena"/></svg></div><div><b>Helena Vilela</b><span>Diretora executiva, autora da régua</span></div></li></ul>
+<dl class="fdata"><div><dt>Pedido</dt><dd>Crédito pessoal para energia solar</dd></div><div><dt>Valor</dt><dd>R$ 40 mil em 60 parcelas</dd></div><div><dt>Garantia</dt><dd>Desconto em folha de pagamento</dd></div><div><dt>Seguro</dt><dd>Seguro prestamista</dd></div><div><dt>Imóvel</dt><dd>Casa própria no alto do bairro, longe do rio</dd></div><div><dt>Consultas</dt><dd>Nada consta</dd></div></dl>
+</div>
+<div class="d-body">
+<p><strong>Carla Nogueira</strong>, 34 anos, dá aula de geografia numa escola estadual de Varginha. A conta de luz da casa chegou a R$ 520 no último verão. Ela quer instalar placas solares no telhado e pagar com o que deixar de gastar na conta.</p><p>O pedido entrou na fila de pendências ambientais por um motivo que ninguém entendeu de primeira. A analista descobriu depois: o sistema novo marca qualquer proposta que tenha a palavra “energia” na finalidade.</p><p>Helena deixou a ficha no lote mesmo assim. “Uma régua que só sabe dizer não está quebrada”, disse ao superintendente.</p>
+<p class="d-end">É a primeira ficha da pilha.</p>
+<div class="scorer" data-ficha="1"></div>
+</div>
+</article>
+<div class="dil-nav">
+<a href="#" class="back" onclick="return show('clima')">← Voltar às fichas</a>
+<a href="#" class="back" style="margin-left:24px" onclick="return show('regua')">Abrir a régua</a>
+</div>
+<a href="#ficha-2" class="next" onclick="return show('ficha-2')"><div><div class="kicker">Ficha 2</div><h3>Depois da geada</h3></div><span class="go">Próxima ficha</span></a>
+</div>
+</section>
+</main>
+<main id="ficha-2" class="page">
+<header class="opening mini">
+<div class="wrap">
+<div class="place">Capítulo 3 · Ficha 2 de 6 · Marcada pela vistoria</div>
+<h1>Depois da geada</h1>
+</div>
+</header>
+<section class="block dil-page">
+<div class="wrap">
+<article class="dilema">
+<div class="d-side">
+<ul class="cast"><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-sebastiao"/></svg></div><div><b>Sebastião Mendes</b><span>Cafeicultor em Três Pontas, cooperado desde 1998</span></div></li><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-helena"/></svg></div><div><b>Helena Vilela</b><span>Diretora executiva, autora da régua</span></div></li></ul>
+<dl class="fdata"><div><dt>Pedido</dt><dd>Custeio da safra 2027</dd></div><div><dt>Valor</dt><dd>R$ 300 mil, pagamento na colheita</dd></div><div><dt>Garantia</dt><dd>Penhor da própria safra</dd></div><div><dt>Seguro</dt><dd>Nenhum</dd></div><div><dt>CAR</dt><dd>Inscrito e analisado</dd></div><div><dt>Consultas</dt><dd>Nada consta. Um atraso de 40 dias em 2026, depois da geada</dd></div></dl>
+</div>
+<div class="d-body">
+<p><strong>Sebastião Mendes</strong>, 61 anos, planta café em 40 hectares em Três Pontas. A geada de 2026 levou um terço da safra. Ele atrasou uma parcela em quarenta dias, pagou com juros e replantou o que dava para replantar.</p><p>Agora pede R$ 300 mil para o custeio da próxima safra. A garantia é a própria safra, a mesma que a geada pode levar de novo. Ele não tem seguro. “Seguro é caro, e eu nunca conheci ninguém que recebeu”, disse à analista.</p><p>Na vistoria, a analista anotou mais uma coisa: um terço da lavoura fica na baixada, onde a geada assenta primeiro. Pelo zoneamento agrícola, aquela parte da propriedade é a de maior risco do município.</p>
+<p class="d-end">Sebastião quer a resposta antes de comprar o adubo.</p>
+<div class="scorer" data-ficha="2"></div>
+</div>
+</article>
+<div class="dil-nav">
+<a href="#" class="back" onclick="return show('clima')">← Voltar às fichas</a>
+<a href="#" class="back" style="margin-left:24px" onclick="return show('regua')">Abrir a régua</a>
+</div>
+<a href="#ficha-3" class="next" onclick="return show('ficha-3')"><div><div class="kicker">Ficha 3</div><h3>O galpão na várzea</h3></div><span class="go">Próxima ficha</span></a>
+</div>
+</section>
+</main>
+<main id="ficha-3" class="page">
+<header class="opening mini">
+<div class="wrap">
+<div class="place">Capítulo 3 · Ficha 3 de 6 · Marcada pela avaliação da garantia</div>
+<h1>O galpão na várzea</h1>
+</div>
+</header>
+<section class="block dil-page">
+<div class="wrap">
+<article class="dilema">
+<div class="d-side">
+<ul class="cast"><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-wanderley"/></svg></div><div><b>Casa Sapucaí</b><span>Wanderley Souza, sócio da Casa Sapucaí Materiais de Construção, em Santa Rita do Sapucaí</span></div></li><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-helena"/></svg></div><div><b>Helena Vilela</b><span>Diretora executiva, autora da régua</span></div></li></ul>
+<dl class="fdata"><div><dt>Pedido</dt><dd>Capital de giro</dd></div><div><dt>Valor</dt><dd>R$ 200 mil em 24 meses</dd></div><div><dt>Garantia oferecida</dt><dd>Galpão da loja, avaliado em R$ 900 mil</dd></div><div><dt>Seguro</dt><dd>Seguro do galpão contra incêndio, sem cobertura para alagamento</dd></div><div><dt>Licenças</dt><dd>Alvará e licença municipal em dia</dd></div><div><dt>Consultas</dt><dd>Nada consta. Faturamento de R$ 4 milhões por ano</dd></div></dl>
+</div>
+<div class="d-body">
+<p><strong>Wanderley Souza</strong>, 49 anos, toca com o irmão a maior loja de material de construção de Santa Rita do Sapucaí. A empresa é saudável, paga em dia e tem conta na Confluência há doze anos. Ele pede R$ 200 mil de capital de giro para fazer estoque antes do verão.</p><p>Como garantia, oferece o galpão da loja, que é próprio e vale bem mais que o empréstimo. O avaliador foi até lá e voltou com fotos da marca da água na parede, a um metro e vinte do chão. O galpão fica na várzea do rio Sapucaí e alagou em dois dos últimos cinco verões. O seguro do imóvel não cobre alagamento.</p><p>Wanderley tem uma casa no centro, longe do rio, mas prefere não dá-la em garantia. “É onde mora a minha mãe.”</p>
+<p class="d-end">O estoque precisa ser comprado em dezembro.</p>
+<div class="scorer" data-ficha="3"></div>
+</div>
+</article>
+<div class="dil-nav">
+<a href="#" class="back" onclick="return show('clima')">← Voltar às fichas</a>
+<a href="#" class="back" style="margin-left:24px" onclick="return show('regua')">Abrir a régua</a>
+</div>
+<a href="#ficha-4" class="next" onclick="return show('ficha-4')"><div><div class="kicker">Ficha 4</div><h3>O café da Alemanha</h3></div><span class="go">Próxima ficha</span></a>
+</div>
+</section>
+</main>
+<main id="ficha-4" class="page">
+<header class="opening mini">
+<div class="wrap">
+<div class="place">Capítulo 3 · Ficha 4 de 6 · Marcada pelo próprio cooperado</div>
+<h1>O café da Alemanha</h1>
+</div>
+</header>
+<section class="block dil-page">
+<div class="wrap">
+<article class="dilema">
+<div class="d-side">
+<ul class="cast"><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-henrique"/></svg></div><div><b>Henrique Assis</b><span>Cafeicultor em Carmo de Minas, Fazenda Santa Inês</span></div></li><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-helena"/></svg></div><div><b>Helena Vilela</b><span>Diretora executiva, autora da régua</span></div></li></ul>
+<dl class="fdata"><div><dt>Pedido</dt><dd>Investimento em secador e terreiro suspenso</dd></div><div><dt>Valor</dt><dd>R$ 1,5 milhão em 6 anos</dd></div><div><dt>Garantia</dt><dd>Hipoteca da fazenda</dd></div><div><dt>Seguro</dt><dd>Seguro agrícola da safra</dd></div><div><dt>CAR</dt><dd>Inscrito e analisado</dd></div><div><dt>Consultas</dt><dd>Nada consta. Abertura de 35 hectares em 2021, com autorização do estado</dd></div></dl>
+</div>
+<div class="d-body">
+<p><strong>Henrique Assis</strong>, 44 anos, produz café especial em 90 hectares na Fazenda Santa Inês, em Carmo de Minas. Setenta por cento da safra vai para uma torrefação alemã, que paga 40% acima do preço do mercado. Ele quer um secador e um terreiro suspenso para melhorar ainda mais a qualidade.</p><p>Foi o próprio Henrique quem levou o problema à cooperativa. Junto com os documentos, anexou um questionário que a compradora mandou: ela pediu as coordenadas de cada talhão da fazenda. A União Europeia aprovou uma regra que proíbe a entrada de café plantado em área desmatada depois de 31 de dezembro de 2020. Depois de mais de um adiamento, a regra está para começar a valer.</p><p>Em 2021, Henrique abriu 35 hectares de mata para plantar café, com autorização do estado e tudo dentro da lei brasileira. Hoje são os talhões mais novos e mais produtivos da fazenda. “Eu não fiz nada errado”, escreveu ele no e-mail. “Mas a pergunta da Alemanha é sobre esses 35 hectares.”</p>
+<p class="d-end">A torrefação quer a resposta ao questionário até março.</p>
+<div class="scorer" data-ficha="4"></div>
+</div>
+</article>
+<div class="dil-nav">
+<a href="#" class="back" onclick="return show('clima')">← Voltar às fichas</a>
+<a href="#" class="back" style="margin-left:24px" onclick="return show('regua')">Abrir a régua</a>
+</div>
+<a href="#ficha-5" class="next" onclick="return show('ficha-5')"><div><div class="kicker">Ficha 5</div><h3>O cadastro na gaveta</h3></div><span class="go">Próxima ficha</span></a>
+</div>
+</section>
+</main>
+<main id="ficha-5" class="page">
+<header class="opening mini">
+<div class="wrap">
+<div class="place">Capítulo 3 · Ficha 5 de 6 · Marcada pela consulta ao CAR</div>
+<h1>O cadastro na gaveta</h1>
+</div>
+</header>
+<section class="block dil-page">
+<div class="wrap">
+<article class="dilema">
+<div class="d-side">
+<ul class="cast"><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-marlene"/></svg></div><div><b>Marlene Couto</b><span>Produtora de leite em Campos Gerais</span></div></li><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-helena"/></svg></div><div><b>Helena Vilela</b><span>Diretora executiva, autora da régua</span></div></li></ul>
+<dl class="fdata"><div><dt>Pedido</dt><dd>Investimento em ordenhadeira mecânica e tanque de resfriamento</dd></div><div><dt>Valor</dt><dd>R$ 120 mil em 5 anos</dd></div><div><dt>Garantia</dt><dd>Alienação dos equipamentos, mais aval</dd></div><div><dt>Seguro</dt><dd>Seguro do rebanho</dd></div><div><dt>CAR</dt><dd>Inscrito em 2016, situação “pendente de análise”</dd></div><div><dt>Consultas</dt><dd>Nada consta</dd></div></dl>
+</div>
+<div class="d-body">
+<p><strong>Marlene Couto</strong>, 52 anos, cria 60 vacas de leite em 45 hectares em Campos Gerais. Ordenha à mão, com dois empregados, desde que o marido morreu. Pede R$ 120 mil para uma ordenhadeira mecânica e um tanque de resfriamento, que o laticínio passou a exigir.</p><p>Os dejetos do curral vão para uma esterqueira construída em 2019. A estiagem de 2026 secou parte do pasto, e ela comprou silagem para atravessar o inverno. Tem seguro do rebanho e nunca recebeu autuação.</p><p>O sistema marcou a ficha porque o CAR da fazenda não aparece como “analisado”. Marlene fez a inscrição em 2016. Desde então, a situação é a mesma: “pendente de análise”. O órgão ambiental do estado nunca chegou a olhar.</p>
+<p class="d-end">O laticínio deu prazo até abril para o tanque.</p>
+<div class="scorer" data-ficha="5"></div>
+</div>
+</article>
+<div class="dil-nav">
+<a href="#" class="back" onclick="return show('clima')">← Voltar às fichas</a>
+<a href="#" class="back" style="margin-left:24px" onclick="return show('regua')">Abrir a régua</a>
+</div>
+<a href="#ficha-6" class="next" onclick="return show('ficha-6')"><div><div class="kicker">Ficha 6</div><h3>Trinta anos sem atraso</h3></div><span class="go">Próxima ficha</span></a>
+</div>
+</section>
+</main>
+<main id="ficha-6" class="page">
+<header class="opening mini">
+<div class="wrap">
+<div class="place">Capítulo 3 · Ficha 6 de 6 · Marcada pela consulta ao Ibama</div>
+<h1>Trinta anos sem atraso</h1>
+</div>
+</header>
+<section class="block dil-page">
+<div class="wrap">
+<article class="dilema">
+<div class="d-side">
+<ul class="cast"><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-joaquim"/></svg></div><div><b>Joaquim Prado</b><span>Pecuarista em Boa Esperança, cooperado desde 1993</span></div></li><li><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-helena"/></svg></div><div><b>Helena Vilela</b><span>Diretora executiva, autora da régua</span></div></li></ul>
+<dl class="fdata"><div><dt>Pedido</dt><dd>Custeio pecuário: ração, vacinas e reforma de pasto</dd></div><div><dt>Valor</dt><dd>R$ 250 mil em 12 meses</dd></div><div><dt>Garantia</dt><dd>Penhor do rebanho</dd></div><div><dt>Seguro</dt><dd>Nenhum</dd></div><div><dt>CAR</dt><dd>Inscrito e analisado</dd></div><div><dt>Consultas</dt><dd>22 hectares do imóvel na lista de áreas embargadas do Ibama</dd></div></dl>
+</div>
+<div class="d-body">
+<p><strong>Joaquim Prado</strong>, 71 anos, cria gado de corte em 300 hectares em Boa Esperança, à beira da represa de Furnas. É cooperado desde 1993 e nunca atrasou uma parcela. Pede R$ 250 mil para o custeio do ano.</p><p>A consulta ao Ibama trouxe um embargo de 2019 sobre 22 hectares da fazenda, por desmatamento na margem da represa. Joaquim comprou essa área do vizinho em 2020. Diz que o embargo é do antigo dono, que não sabia de nada quando assinou a escritura e que o advogado já entrou com recurso. O advogado acha que a decisão sai “em um ou dois anos”.</p><p>Nos 22 hectares, hoje, há pasto e gado.</p>
+<p class="d-end">Joaquim ligou duas vezes para o posto perguntando pela resposta.</p>
+<div class="scorer" data-ficha="6"></div>
+</div>
+</article>
+<div class="dil-nav">
+<a href="#" class="back" onclick="return show('clima')">← Voltar às fichas</a>
+<a href="#" class="back" style="margin-left:24px" onclick="return show('regua')">Abrir a régua</a>
+</div>
+<a href="#regua" class="next" onclick="return show('regua')"><div><div class="kicker">As seis fichas</div><h3>O quadro das notas</h3></div><span class="go">Ver a régua e o quadro</span></a>
 </div>
 </section>
 </main>
@@ -1056,7 +1410,18 @@
 </header>
 <section class="block dil-page">
 <div class="wrap">
-<h2 class="sec">Os quatro pedidos</h2>
+<h2 class="sec">A régua e as seis fichas</h2>
+<ul class="why">
+<li><div class="who">Ficha 1: A conta de luz<small>Nota esperada: 0 a 2. Taxa base</small></div><p>É a ficha de calibração: vale pontuar junto com a turma toda antes das outras, para que todos usem a régua do mesmo jeito. <strong>O que ensina:</strong> a régua também diz sim, e o sistema marca pendência onde não há. Crédito para energia solar ainda é uma oportunidade, não um risco.</p></li>
+<li><div class="who">Ficha 2: Depois da geada<small>Nota esperada: 10 a 12. Proteção forte</small></div><p>Físico 3, atividade 2, transição 0, garantia 3, falta de proteção 3, histórico 0. <strong>O que ensina:</strong> o risco físico e a garantia estão expostos ao mesmo evento. Com seguro e a lavoura da baixada fora do financiamento, a nota cai para 6 ou 7. Vale fazer a conta na calculadora: com R$ 300 mil, 4% de chance de não pagar e 60% de perda, a perda esperada é R$ 7.200 (2,4% ao ano). Com seguro, a perda cai para 20%, e a perda esperada fica em R$ 2.400 (0,8% ao ano). <strong>Toninho:</strong> “Vocês vão cobrar mais caro de quem perdeu o café na geada? Cooperativa existe para quê?”</p></li>
+<li><div class="who">Ficha 3: O galpão na várzea<small>Nota esperada: 8 a 10. Condição</small></div><p>Físico 3, atividade 0 ou 1, transição 0, garantia 3, falta de proteção 3, histórico 0. <strong>O que ensina:</strong> risco climático em crédito urbano. A empresa é boa e a garantia é ruim. A resposta certa não está na taxa, está em trocar a garantia ou exigir seguro com cobertura para alagamento. <strong>Toninho:</strong> “Banco da praça não pergunta de enchente. E o Wanderley vende o cimento que a cidade usa para se reerguer depois da cheia.”</p></li>
+<li><div class="who">Ficha 4: O café da Alemanha<small>Nota esperada: 6 a 9. Condição</small></div><p>Físico 1, atividade 1, transição 3, garantia 1 ou 2, falta de proteção 0 ou 1, histórico 0 ou 1. <strong>O que ensina:</strong> risco de transição. Henrique cumpre a lei brasileira, mas a receita que paga o empréstimo depende de um mercado que pode fechar para os 35 hectares. A régua subestima esse risco: um critério só vale 3 de 18 pontos, e a nota fica no meio da tabela. Condições possíveis: separar e rastrear o café dos talhões novos, um plano para vendê-lo em outro mercado, prazo ou limite menor. Antes da aula, convém confirmar a data em vigor da regra europeia. <strong>Toninho:</strong> “Ele cumpre a lei do Brasil. Desde quando a Europa manda na Confluência?”</p></li>
+<li><div class="who">Ficha 5: O cadastro na gaveta<small>Nota esperada: 3 a 6. Taxa base ou condição leve</small></div><p>É a pegadinha. CAR “pendente de análise” não é eliminatório: a régua só elimina imóvel sem inscrição ou com cadastro cancelado ou suspenso. Em Minas, a maior parte dos cadastros espera análise há anos. <strong>O que ensina:</strong> quem recusou leu a régua com pressa e negou crédito a uma boa cooperada. É o erro mais comum quando a régua é nova. <strong>Toninho:</strong> “Até a Marlene? O cadastro dela está há dez anos na gaveta do estado.”</p></li>
+<li><div class="who">Ficha 6: Trinta anos sem atraso<small>Eliminatório. Recusa</small></div><p>O embargo acompanha a área, não o dono. Ter comprado depois não muda isso, e há gado sobre os 22 hectares. <strong>O que ensina:</strong> o eliminatório elimina mesmo, inclusive o melhor pagador da casa. A saída cooperativa não é aprovar, é ajudar Joaquim a regularizar a área (recurso, recuperação da margem, isolamento do gado) e voltar depois. <strong>Toninho:</strong> “Trinta anos sem atrasar uma parcela. Uma lista do Ibama vale mais que trinta anos?”</p></li>
+</ul>
+<p class="prof-note">Para a comparação: com 7 ou 8 alunos, vale formar duplas ou trios com as mesmas seis fichas e levar ao quadro as notas de cada um. As divergências mostram que mapear risco também é julgamento, e que a régua só funciona se todos a usarem do mesmo jeito. Leia as falas do Toninho depois das notas, uma ficha por vez. Para fechar a rodada, volte à segunda advertência da Helena: a régua mede o risco para a cooperativa, e os quatro pedidos do comitê vão trazer o risco para os outros.</p>
+
+<h2 class="sec" style="margin-top:96px">Os quatro pedidos</h2>
 <ul class="why">
 <li><div class="who">Pedido 1: A nascente<small>Bom pagador, dano ambiental</small></div><p><strong>O ponto do Toninho:</strong> negar não recupera a mata; só manda Geraldo para um banco que não vai pedir nada, e a cooperativa perde a chance de influenciar. <strong>O que ele não diz:</strong> “depois eu converso” é a mesma promessa do Dilema 3, e financiar a lavoura plantada na nascente é financiar o dano. Saída mais defensável: aprovar com condição, com o custeio liberado e o plano de recuperação da mata assinado, e talvez a própria Confluência financiando a recuperação. A condição transforma o crédito em ferramenta, em vez de prêmio ou castigo.</p></li>
 <li><div class="who">Pedido 2: A água do vizinho<small>Adaptação ao clima contra impacto ambiental</small></div><p><strong>O ponto do Toninho:</strong> irrigar é proteger o cooperado e a carteira da próxima seca. <strong>O que ele não diz:</strong> a água que protege Fábio sai do córrego de 22 cooperados, menores e com menos garantias, e a autorização do estado não veio. É o caso em que o clima e o ambiente brigam. Saídas: condicionar a liberação à autorização, financiar reservatório de chuva em vez de captação direta no córrego, olhar a bacia inteira e não só o proponente.</p></li>
@@ -1135,9 +1500,10 @@
 <script>
   function show(pageId) {
     document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.id === pageId));
-    const navId = pageId.startsWith('dilema-') ? 'valores' : ((pageId.startsWith('pedido-') || pageId === 'notas-3') ? 'clima' : pageId);
+    const navId = pageId.startsWith('dilema-') ? 'valores' : ((pageId.startsWith('pedido-') || pageId.startsWith('ficha-') || pageId === 'regua' || pageId === 'notas-3') ? 'clima' : pageId);
     document.querySelectorAll('.topnav a.link').forEach(a => a.classList.toggle('active', a.dataset.page === navId));
     window.scrollTo(0, 0);
+    if (window.paintRegua) paintRegua();
     const h = pageId === 'inicio' ? '' : '#' + pageId;
     if (location.hash !== h) history.pushState(null, '', h || location.pathname);
     return false;
@@ -1198,6 +1564,109 @@
     });
     paint();
   });
+</script>
+<script>
+  (function () {
+    const KEY = 'confluencia-cap3-regua';
+    const CRIT = [["Risco físico do local", "Nenhum histórico de geada, seca ou enchente", "Evento grave nos últimos anos, e pode voltar"], ["Risco da atividade", "Baixo impacto e pouca dependência de água e clima", "Alto impacto ou forte dependência de água e clima"], ["Risco de transição", "Nenhum mercado ou regra à vista que mude o negócio", "Um mercado ou uma regra pode fechar a porta"], ["Garantia exposta ao clima", "Garantia fora do alcance do clima", "A garantia é a própria safra ou fica em área de risco"], ["Falta de proteção", "Seguro contratado e plantio dentro do zoneamento", "Nenhuma proteção"], ["Histórico ambiental", "Nenhuma autuação ou passivo", "Autuações, acordos ou passivo em aberto"]];
+    const ELIM = ["Área do imóvel embargada pelo Ibama ou pelo órgão estadual", "Empregador na Lista Suja do trabalho análogo à escravidão", "Imóvel sem inscrição no CAR, ou com o cadastro cancelado ou suspenso", "Imóvel sobreposto a terra indígena ou a unidade de conservação de domínio público"];
+    const BANDS = {
+      b0: ['Aprova com a taxa base.', 'Taxa base'],
+      b1: ['Aprova com condição: seguro, garantia adicional ou taxa maior.', 'Aprova com condição'],
+      b2: ['Aprova só com proteção forte, ou recusa e oferece um caminho de adaptação.', 'Proteção forte ou recusa'],
+      be: ['Recusa. Nenhum preço resolve.', 'Eliminatório: recusa']
+    };
+    let st = {};
+    try { st = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { st = {}; }
+    const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+    const rec = n => (st[n] = st[n] || { e: ELIM.map(() => 0), c: CRIT.map(() => null), t: '' });
+    function evalRec(r) {
+      if (!r) return { state: 'empty' };
+      if (r.e.some(v => v === 1)) return { state: 'done', band: 'be', sum: null };
+      const filled = r.c.filter(v => v !== null).length;
+      const sum = r.c.reduce((a, v) => a + (v || 0), 0);
+      if (filled === 0) return { state: 'empty', sum: 0 };
+      if (filled < CRIT.length) return { state: 'partial', sum, left: CRIT.length - filled };
+      return { state: 'done', sum, band: sum <= 5 ? 'b0' : (sum <= 10 ? 'b1' : 'b2') };
+    }
+    function build(box) {
+      const n = box.dataset.ficha, r = rec(n);
+      let h = '<h3>A pontuação</h3>';
+      h += '<div class="sc-step">Primeira pergunta: eliminatórios</div>';
+      ELIM.forEach((t, i) => {
+        h += '<div class="sc-row"><div><b>' + t + '</b></div><div class="pick yn" data-k="e" data-i="' + i + '"><button type="button" data-v="0">Não</button><button type="button" data-v="1" class="yes-btn">Sim</button></div></div>';
+      });
+      h += '<div class="sc-step">Segunda pergunta: quanto risco sobra</div>';
+      CRIT.forEach((c, i) => {
+        h += '<div class="sc-row"><div><b>' + c[0] + '</b><small>0: ' + c[1] + '. 3: ' + c[2] + '.</small></div><div class="pick" data-k="c" data-i="' + i + '">' + [0, 1, 2, 3].map(v => '<button type="button" data-v="' + v + '">' + v + '</button>').join('') + '</div></div>';
+      });
+      h += '<div class="sc-total"><div class="pts"></div><div class="res"><b>Resultado</b><span></span></div></div>';
+      h += '<label class="note" for="sc-t-' + n + '">Decisão e condição</label><textarea id="sc-t-' + n + '"></textarea>';
+      h += '<button type="button" class="reset">Apagar a pontuação desta ficha</button>';
+      box.innerHTML = h;
+      box.querySelectorAll('.pick button').forEach(b => b.addEventListener('click', () => {
+        const p = b.parentElement, k = p.dataset.k, i = +p.dataset.i, v = +b.dataset.v, r = rec(n);
+        if (k === 'c') r.c[i] = (r.c[i] === v ? null : v); else r.e[i] = v;
+        save(); paint(box);
+      }));
+      const ta = box.querySelector('textarea');
+      ta.value = r.t || '';
+      ta.addEventListener('input', () => { rec(n).t = ta.value; save(); });
+      box.querySelector('.reset').addEventListener('click', () => { delete st[n]; save(); ta.value = ''; paint(box); });
+      paint(box);
+    }
+    function paint(box) {
+      const n = box.dataset.ficha, r = st[n] || { e: ELIM.map(() => 0), c: CRIT.map(() => null) };
+      box.querySelectorAll('.pick').forEach(p => {
+        const cur = p.dataset.k === 'c' ? r.c[+p.dataset.i] : r.e[+p.dataset.i];
+        p.querySelectorAll('button').forEach(b => {
+          const on = cur !== null && cur !== undefined && +b.dataset.v === cur;
+          b.classList.toggle('on', on);
+          b.classList.toggle('yes', on && p.dataset.k === 'e' && cur === 1);
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+      });
+      const ev = evalRec(st[n]), tot = box.querySelector('.sc-total');
+      tot.className = 'sc-total' + (ev.band ? ' ' + ev.band : '');
+      const sum = ev.sum === null || ev.sum === undefined ? 0 : ev.sum;
+      tot.querySelector('.pts').innerHTML = ev.band === 'be' ? '–' : sum + '<small> de 18</small>';
+      let txt;
+      if (ev.band) txt = BANDS[ev.band][0];
+      else if (ev.state === 'partial') txt = (ev.left === 1 ? 'Falta 1 critério.' : 'Faltam ' + ev.left + ' critérios.');
+      else txt = 'Nenhum critério pontuado.';
+      tot.querySelector('.res span').textContent = txt;
+      paintRegua();
+    }
+    window.paintRegua = function () {
+      for (let n = 1; n <= 6; n++) {
+        const ev = evalRec(st[n]);
+        const pts = ev.band === 'be' ? 'Elim.' : (ev.state === 'empty' ? '–' : ev.sum + (ev.state === 'partial' ? '*' : ''));
+        const res = ev.band ? BANDS[ev.band][1] : (ev.state === 'partial' ? (ev.left === 1 ? 'Falta 1 critério' : 'Faltam ' + ev.left + ' critérios') : 'Sem nota');
+        document.querySelectorAll('[data-pts="' + n + '"]').forEach(el => el.textContent = pts);
+        document.querySelectorAll('[data-res="' + n + '"]').forEach(el => el.textContent = res);
+        document.querySelectorAll('.vs[data-score="' + n + '"]').forEach(el => {
+          el.textContent = ev.band === 'be' ? 'Eliminatório' : (ev.state === 'done' ? ev.sum + ' de 18 pontos' : (ev.state === 'partial' ? 'Em pontuação' : ''));
+          el.classList.toggle('done', ev.state === 'done' && ev.band !== 'be');
+          el.classList.toggle('elim', ev.band === 'be');
+        });
+      }
+    };
+    function calc() {
+      const v = parseFloat(document.getElementById('c-v').value) || 0;
+      const p = parseFloat(document.getElementById('c-p').value) || 0;
+      const l = parseFloat(document.getElementById('c-l').value) || 0;
+      const r = v * p / 100 * l / 100;
+      document.getElementById('c-r').textContent = r.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
+      const pct = v > 0 ? r / v * 100 : 0;
+      document.getElementById('c-t').textContent = pct.toLocaleString('pt-BR', { maximumFractionDigits: 2 }) + '% do valor, a mais na taxa ao ano';
+    }
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('.scorer').forEach(build);
+      ['c-v', 'c-p', 'c-l'].forEach(id => { const el = document.getElementById(id); if (el) el.addEventListener('input', calc); });
+      if (document.getElementById('c-v')) calc();
+      paintRegua();
+    });
+  })();
 </script>
 </body>
 </html>
