@@ -424,6 +424,20 @@
     .rck input { width: 18px; height: 18px; accent-color: var(--ink); flex: none; }
     .rck:has(input:checked) { background: var(--page); border-color: var(--ink); font-weight: 600; }
     @media (max-width: 640px) { .recs { grid-template-columns: 1fr; } }
+    .final { margin-top: 72px; padding-top: 40px; border-top: 2px solid var(--ink); max-width: 72ch; }
+    .final label.note { display: block; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--river); }
+    .grupo { display: block; width: 100%; max-width: 360px; margin: 8px 0 28px; font: inherit; font-size: 17px; padding: 10px 12px; border: 1px solid var(--rule); border-radius: 2px; color: var(--ink); }
+    .fin { padding: 20px 0; border-top: 1px solid var(--rule); }
+    .fin:last-child { border-bottom: 1px solid var(--rule); }
+    .fin-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin-bottom: 8px; }
+    .fin-h span { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--river); }
+    .fin-h b { font-family: var(--serif); font-size: 21px; color: var(--ink); }
+    .fin-h em { font-style: normal; font-weight: 600; font-size: 15px; color: var(--ink); background: var(--page); padding: 3px 10px; border-radius: 2px; }
+    .fin p { font-size: 15.5px; line-height: 1.55; margin-top: 4px; }
+    .fin p.fin-res { font-family: var(--serif); font-size: 17px; color: var(--ink); }
+    .copy-final { margin-top: 24px; font: inherit; font-weight: 600; font-size: 15px; padding: 12px 20px; border: 0; border-radius: 2px; background: var(--ink); color: #fff; cursor: pointer; }
+    .copy-final:hover { background: var(--river); }
+    .copy-ok { margin-left: 14px; font-size: 14px; color: var(--river); }
     .scorer label.note { display: block; margin-top: 24px; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--river); }
     .scorer textarea { display: block; width: 100%; min-height: 110px; margin-top: 8px; font: inherit; font-size: 16px; line-height: 1.5; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 2px; resize: vertical; color: var(--ink); }
     .scorer .reset { margin-top: 14px; }
@@ -1068,6 +1082,13 @@
 <div class="wrap">
 <h2 class="sec">Os quatro pedidos</h2>
 <div class="vals four"><a href="#ficha-1" class="val" onclick="return show('ficha-1')"><span class="vn">Pedido 1</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-sebastiao"/></svg></div>Depois da geada</span><span class="vs" data-score="1"></span></a><a href="#ficha-2" class="val" onclick="return show('ficha-2')"><span class="vn">Pedido 2</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-geraldo"/></svg></div>A nascente</span><span class="vs" data-score="2"></span></a><a href="#ficha-3" class="val" onclick="return show('ficha-3')"><span class="vn">Pedido 3</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-joaquim"/></svg></div>Trinta anos sem atraso</span><span class="vs" data-score="3"></span></a><a href="#ficha-4" class="val" onclick="return show('ficha-4')"><span class="vn">Pedido 4</span><span class="vt"><div class="ring"><svg class="av" viewBox="0 0 120 120" aria-hidden="true"><use href="#av-fabio"/></svg></div>A água do vizinho</span><span class="vs" data-score="4"></span></a></div>
+<div class="final" id="decisao-final">
+<h2 class="sec">Decisão final</h2>
+<label class="note" for="grupo">Nome do grupo</label>
+<input type="text" id="grupo" class="grupo" autocomplete="off" />
+<div class="final-list"></div>
+<button type="button" class="copy-final">Copiar a decisão final</button><span class="copy-ok" aria-live="polite"></span>
+</div>
 <div class="dil-nav" style="margin-top:40px"><a href="#" class="back" onclick="return show('clima')">← Voltar ao Capítulo 3</a></div>
 </div>
 </section>
@@ -1178,7 +1199,7 @@
 <div class="dil-nav">
 <a href="#" class="back" onclick="return show('matriz')">← Voltar à matriz e aos pedidos</a>
 </div>
-<a href="#matriz" class="next" onclick="return show('matriz')"><div><div class="kicker">Capítulo 3</div><h3>Matriz de risco socioambiental</h3></div><span class="go">Voltar à matriz</span></a>
+<a href="#matriz" class="next" onclick="show('matriz'); document.getElementById('decisao-final').scrollIntoView(); return false;"><div><div class="kicker">Os quatro pedidos</div><h3>Decisão final</h3></div><span class="go">Ver a decisão final</span></a>
 </div>
 </section>
 </main>
@@ -1417,7 +1438,33 @@
       tot.querySelector('.res span').textContent = txt;
       paintRegua();
     }
+    const TITLES = ["Depois da geada", "A nascente", "Trinta anos sem atraso", "A água do vizinho"];
+    function finalData() {
+      return TITLES.map((t, k) => {
+        const n = k + 1, r = st[n], ev = evalRec(r);
+        const nota = ev.band === 'be' ? 'Eliminatório' : (ev.state === 'done' ? ev.sum + ' de 18' : (ev.state === 'partial' ? ev.sum + ' de 18 (incompleta)' : 'Sem nota'));
+        const res = ev.band ? BANDS[ev.band][0] : '';
+        const recs = r && r.r ? REC.filter((x, i) => r.r[i]) : [];
+        return { n, t, nota, res, recs, dec: (r && r.t || '').trim() };
+      });
+    }
+    function esc(x) { return String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
+    function renderFinal() {
+      const box = document.querySelector('.final-list'); if (!box) return;
+      box.innerHTML = finalData().map(d => '<div class="fin"><div class="fin-h"><span>Pedido ' + d.n + '</span><b>' + esc(d.t) + '</b><em>' + esc(d.nota) + '</em></div>' +
+        (d.res ? '<p class="fin-res">' + esc(d.res) + '</p>' : '') +
+        '<p><strong>Recursos:</strong> ' + (d.recs.length ? esc(d.recs.join(', ')) : 'nenhum marcado') + '</p>' +
+        '<p><strong>Decisão e condição:</strong> ' + (d.dec ? esc(d.dec) : 'não escrita') + '</p></div>').join('');
+    }
+    function finalText() {
+      const g = (st.grupo || '').trim();
+      return 'Decisão final' + (g ? ' · ' + g : '') + '\n\n' + finalData().map(d =>
+        'Pedido ' + d.n + ' · ' + d.t + ': ' + d.nota + (d.res ? '. ' + d.res : '') +
+        '\nRecursos: ' + (d.recs.length ? d.recs.join(', ') : 'nenhum marcado') +
+        '\nDecisão e condição: ' + (d.dec || 'não escrita')).join('\n\n');
+    }
     window.paintRegua = function () {
+      renderFinal();
       for (let n = 1; n <= 4; n++) {
         const ev = evalRec(st[n]);
         const pts = ev.band === 'be' ? 'Elim.' : (ev.state === 'empty' ? '–' : ev.sum + (ev.state === 'partial' ? '*' : ''));
@@ -1433,6 +1480,15 @@
     };
     document.addEventListener('DOMContentLoaded', () => {
       document.querySelectorAll('.scorer').forEach(build);
+      const g = document.getElementById('grupo');
+      if (g) { g.value = st.grupo || ''; g.addEventListener('input', () => { st.grupo = g.value; save(); }); }
+      const cb = document.querySelector('.copy-final');
+      if (cb) cb.addEventListener('click', async () => {
+        const txt = finalText(), ok = document.querySelector('.copy-ok');
+        try { await navigator.clipboard.writeText(txt); ok.textContent = 'Copiado.'; }
+        catch (e) { const ta = document.createElement('textarea'); ta.value = txt; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); ok.textContent = 'Copiado.'; } catch (e2) { ok.textContent = 'Não foi possível copiar.'; } ta.remove(); }
+        setTimeout(() => { ok.textContent = ''; }, 2500);
+      });
       paintRegua();
     });
   })();
