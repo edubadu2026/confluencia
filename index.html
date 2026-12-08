@@ -316,6 +316,9 @@
     @media (max-width: 640px) {
       .wrap { padding: 0 18px; }
       .topnav .wrap { height: 64px; gap: 12px; }
+      .topnav nav { min-width: 0; overflow-x: auto; scrollbar-width: none; }
+      .topnav nav::-webkit-scrollbar { display: none; }
+      .topnav .logo { flex: none; }
       .topnav ul { gap: 14px; }
       .topnav a.link { font-size: 14px; }
       .logo { font-size: 17px; }
@@ -453,6 +456,46 @@
       .sc-total { grid-template-columns: 1fr; gap: 12px; }
       .rule-tbl tbody th { width: auto; }
     }
+
+    .vals.three-p { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .three-p .val .vt { font-size: 22px; }
+    .three-p .val .vd { margin-top: 12px; }
+    .three-p .val .vs { color: var(--ink); }
+    .lead-note { font-size: 17px; line-height: 1.65; max-width: 72ch; margin: 0 0 32px; color: var(--muted); }
+    .side-tbl { table-layout: fixed; }
+    .side-tbl td { font-size: 15px; }
+    .side-tbl td small, .prop-tbl small { color: var(--muted); font-size: 13px; white-space: nowrap; }
+    .side-tbl thead th { font-family: var(--serif); text-transform: none; letter-spacing: 0; font-size: 20px; color: var(--ink); }
+    .side-tbl tbody th { width: 22%; font-size: 17px; }
+    .facts-tbl tbody th { width: 24%; font-size: 17px; }
+    .prop-tbl td { font-size: 15.5px; }
+    .prop-tbl .n { text-align: right; white-space: nowrap; width: 120px; padding-right: 0; padding-left: 18px; }
+    .prop-tbl tr.pil th { padding-top: 40px; font-family: var(--serif); font-size: 24px; font-weight: 600; color: var(--ink); border-bottom: 2px solid var(--ink); width: auto; }
+    .prop-tbl .prob { display: block; margin-top: 8px; font-family: var(--sans); font-size: 15px; font-weight: 400; line-height: 1.55; color: var(--muted); max-width: 80ch; }
+    .prop-tbl .prob b { color: #8A6418; font-weight: 600; }
+    .prop-tbl tr.sub td { font-weight: 600; color: var(--river); }
+    .prop-tbl tr.tot td { padding-top: 28px; font-family: var(--serif); font-size: 21px; font-weight: 600; color: var(--ink); border-top: 2px solid var(--ink); border-bottom: 0; }
+    .prop-tbl tr.tot2 td { font-size: 15px; color: var(--muted); padding-top: 4px; }
+    .nao { margin-top: 32px; padding: 20px 24px; background: var(--page); border-left: 3px solid var(--signal); font-size: 15.5px; line-height: 1.6; max-width: 80ch; }
+    @media (max-width: 1000px) { .vals.three-p { grid-template-columns: 1fr; } }
+    @media (max-width: 640px) {
+      .prop-tbl, .prop-tbl tbody, .prop-tbl thead { display: block; width: 100%; }
+      .prop-tbl tr { display: grid; grid-template-columns: 1fr auto auto; column-gap: 18px; border-bottom: 1px solid var(--rule); }
+      .prop-tbl th, .prop-tbl td { border-bottom: 0; padding: 0; }
+      .prop-tbl tbody td:first-child, .prop-tbl thead th:first-child { grid-column: 1 / -1; padding-top: 14px; padding-bottom: 6px; }
+      .prop-tbl tbody td.n { grid-column: auto; padding-bottom: 14px; }
+      .prop-tbl tbody td.n:nth-child(2) { grid-column: 2; }
+      .prop-tbl thead tr { border-bottom: 2px solid var(--ink); }
+      .prop-tbl thead th.n { padding-bottom: 10px; }
+      .prop-tbl thead th:first-child { padding-bottom: 4px; }
+      .prop-tbl tr.pil { display: block; border-bottom: 2px solid var(--ink); }
+      .prop-tbl tr.pil th { display: block; padding: 32px 0 12px; border: 0; }
+      .prop-tbl tr.tot td:first-child { padding-top: 22px; }
+      .prop-tbl .n { width: auto; padding-left: 0; }
+      .prop-tbl thead th { border: 0 !important; }
+      .prop-tbl tr.tot { border-top: 2px solid var(--ink); border-bottom: 0; }
+      .prop-tbl tr.tot td { border: 0; padding-top: 0; }
+      .prop-tbl tr.tot td.n { padding-top: 8px; } .side-tbl tbody th, .facts-tbl tbody th { width: auto; } }
   </style>
 </head>
 <body>
@@ -470,6 +513,7 @@
 <li><a href="#" class="link" data-page="stakeholders" onclick="return show('stakeholders')">Capítulo 1</a></li>
 <li><a href="#" class="link" data-page="valores" onclick="return show('valores')">Capítulo 2</a></li>
 <li><a href="#" class="link" data-page="clima" onclick="return show('clima')">Capítulo 3</a></li>
+<li><a href="#" class="link" data-page="governanca" onclick="return show('governanca')">Capítulo 4</a></li>
 </ul>
 </nav>
 </div>
@@ -519,6 +563,15 @@
 <div class="kicker">Capítulo 3</div>
 <h3>A questão ambiental na Confluência</h3>
 <p>Uma matriz para medir o risco socioambiental e quatro pedidos de crédito para testá-la.</p>
+<span class="go">Abrir o capítulo</span>
+</div>
+</a>
+<a href="#" class="door chap" onclick="return show('governanca')">
+<div class="duo"><img src="https://images.unsplash.com/photo-1729551610680-c6ea05b08937?auto=format&fit=crop&w=1400&q=80" alt="" loading="lazy" /></div>
+<div class="txt">
+<div class="kicker">Capítulo 4</div>
+<h3>Quem decide o quê</h3>
+<p>Três consultorias de ESG, três propostas e um Conselho que vai votar regras que valem para ele mesmo.</p>
 <span class="go">Abrir o capítulo</span>
 </div>
 </a>
@@ -1027,6 +1080,7 @@
 <section class="block" style="padding-top:0;padding-bottom:40px">
 <div class="wrap">
 <a href="#matriz" class="next" onclick="return show('matriz')"><div><div class="kicker">O documento da Helena</div><h3>Matriz de risco socioambiental</h3></div><span class="go">Abrir a matriz</span></a>
+<a href="#" class="next" style="margin-top:56px" onclick="return show('governanca')"><div><div class="kicker">Capítulo 4</div><h3>Quem decide o quê</h3></div><span class="go">Abrir o capítulo</span></a>
 </div>
 </section>
 
@@ -1227,6 +1281,143 @@
 </section>
 </main>
 
+
+<!-- ═════════ CAPÍTULO 4 · GOVERNANÇA ═════════ -->
+<main id="governanca" class="page">
+<header class="opening">
+<div class="duo"><img src="https://images.unsplash.com/photo-1729551610680-c6ea05b08937?auto=format&fit=crop&w=2000&q=80" alt="" /></div>
+<div class="wrap">
+<div class="place">Capítulo 4 · Aula 4: Governança</div>
+<h1>Quem decide o quê</h1>
+<p class="sub">Três consultorias de ESG e uma escolha que o Conselho vai fazer sobre si mesmo.</p>
+</div>
+</header>
+
+<section class="block">
+<div class="wrap statement">
+<h2>Em todos os dilemas, a mesma voz.</h2>
+<div class="prose">
+<p>Em dezembro, o Conselho renovou o mandato de Helena. Por um ano, e não por dois, como da outra vez. Toninho explicou que era para dar tempo de ver os resultados.</p>
+<p>Na semana seguinte, Helena releu o ano. Em quatro dos cinco dilemas, o telefone tinha tocado à noite e, do outro lado, estava Toninho: para ela, para a gerente de Linhares, para a analista de Carmo de Minas, para o superintendente de BH. No quinto, ele tinha falado na reunião de gerentes. Em nenhum dos casos alguém pôde responder que aquela decisão não era dele, porque nenhum papel dizia de quem era.</p>
+<p>O resto do ano dizia a mesma coisa por outros caminhos. Noventa e seis por cento das fichas com “nada a declarar”, e uma matriz de duas páginas testada em quatro pedidos que ainda não valia como norma. Setenta por cento dos donos sem nenhuma cadeira no Conselho, e só 2% deles na assembleia. Linhares repetindo que ninguém a ouvia. Metas que faziam vender consórcio a quem não precisava. E um analista de BH dizendo em voz alta, na assembleia, que o Conselho aprovava crédito para as próprias famílias.</p>
+<p>Na agenda, Helena escreveu uma frase só: não falta gente séria na Confluência, falta regra escrita que diga quem decide o quê. Decidiu contratar uma consultoria de ESG e pediu cotação ao mercado. Voltaram três propostas, cada uma organizada em governança, meio ambiente, pessoas e uma oportunidade.</p>
+</div>
+</div>
+</section>
+
+<section class="block" style="padding-top:0">
+<div class="wrap statement">
+<h2>A conversa</h2>
+<div class="prose">
+<p>Antes de levar as propostas ao Conselho, Helena mandou as três ao Toninho. Ele ligou no mesmo dia, à noite.</p>
+<figure class="fala"><div class="ring"><svg class="av" viewBox="0 0 120 120" role="img" aria-label="Toninho"><use href="#av-toninho"/></svg></div><div><div class="who">Toninho</div><blockquote><p>“Helena, eu li as três. A primeira eu assino hoje: arruma a casa e não mexe em quem o cooperado elegeu. A terceira quer que uma consultoria de fora reescreva o estatuto que o meu avô assinou, seis meses antes da eleição, com o dinheiro da sobra que caiu pela metade.</p><p>Estatuto quem muda é a assembleia, não consultor. E conselheiro que precisa de consultoria para aprender a votar não devia ter sido eleito.”</p></blockquote></div></figure>
+<p>A escolha será votada na reunião do Conselho de fevereiro. Helena sabe que o Conselho vai votar regras que valem para ele mesmo, e que, em dezembro, o mesmo Conselho vai votar o mandato dela.</p>
+</div>
+</div>
+</section>
+
+<section class="block" style="padding-top:0">
+<div class="wrap">
+<h2 class="sec">As três propostas</h2>
+<p class="lead-note">Em 2026, as sobras da Confluência caíram de R$ 64 milhões para R$ 32 milhões. Cada proposta enfrenta os problemas da cooperativa em governança, meio ambiente e pessoas, e oferece uma oportunidade que vai além deles. O preço inclui tudo o que ela entrega, inclusive os profissionais externos que contrata. Os percentuais são calculados sobre as sobras de 2026.</p>
+<div class="vals three-p"><a href="#proposta-1" class="val" onclick="return show('proposta-1')"><span class="vn">Proposta 1 · básica</span><span class="vt">Prumo Consultoria ESG</span><span class="vd">Escreve as regras que faltam e transforma a matriz da Helena em norma de crédito. A implantação fica com a equipe da Confluência.</span><span class="vs">R$ 220 mil no primeiro ano</span></a><a href="#proposta-2" class="val" onclick="return show('proposta-2')"><span class="vn">Proposta 2 · intermediária</span><span class="vt">Vereda Consultoria ESG</span><span class="vd">Escreve as regras, cria quem as faça valer, acompanha os contratos rurais por satélite, muda as metas dos postos e abre caminhos para os cooperados de fora do Sul de Minas serem ouvidos, sem mexer no estatuto.</span><span class="vs">R$ 555 mil no primeiro ano</span></a><a href="#proposta-3" class="val" onclick="return show('proposta-3')"><span class="vn">Proposta 3 · ampla</span><span class="vt">Horizonte Consultoria ESG</span><span class="vd">Faz tudo o que a Vereda faz e vai além: propõe à assembleia uma reforma do estatuto que muda a forma de eleger o Conselho, mede quanto a carteira aguenta outra geada e liga o dinheiro dos cooperados urbanos ao crédito de adaptação no campo.</span><span class="vs">R$ 1.085 mil no primeiro ano</span></a></div>
+</div>
+</section>
+
+<section class="block" style="padding-top:0">
+<div class="wrap">
+<h2 class="sec">Lado a lado</h2>
+<div class="tbl-wrap"><table class="rule-tbl side-tbl"><thead><tr><th></th><th>Prumo</th><th>Vereda</th><th>Horizonte</th></tr></thead><tbody><tr><th>Preço no ano 1</th><td>R$ 220 mil <small>(0,7%)</small></td><td>R$ 555 mil <small>(1,7%)</small></td><td>R$ 1.085 mil <small>(3,4%)</small></td></tr><tr><th>Preço do ano 2 em diante</th><td>R$ 45 mil <small>(0,1%)</small></td><td>R$ 320 mil <small>(1,0%)</small></td><td>R$ 585 mil <small>(1,8%)</small></td></tr><tr><th>Governança, ano 1</th><td>R$ 110 mil <small>(0,3%)</small></td><td>R$ 225 mil <small>(0,7%)</small></td><td>R$ 450 mil <small>(1,4%)</small></td></tr><tr><th>Meio ambiente, ano 1</th><td>R$ 55 mil <small>(0,2%)</small></td><td>R$ 145 mil <small>(0,5%)</small></td><td>R$ 230 mil <small>(0,7%)</small></td></tr><tr><th>Pessoas, ano 1</th><td>R$ 30 mil <small>(0,1%)</small></td><td>R$ 125 mil <small>(0,4%)</small></td><td>R$ 255 mil <small>(0,8%)</small></td></tr><tr><th>Oportunidade, ano 1</th><td>R$ 25 mil <small>(0,1%)</small></td><td>R$ 60 mil <small>(0,2%)</small></td><td>R$ 150 mil <small>(0,5%)</small></td></tr><tr><th>Prazo</th><td>4 meses</td><td>8 meses de implantação e mais 12 de acompanhamento</td><td>18 meses</td></tr><tr><th>Tempo da equipe</th><td>80 horas da diretoria e dos gerentes no primeiro ano</td><td>300 horas da diretoria e dos gerentes no primeiro ano</td><td>500 horas da diretoria, dos gerentes e do Conselho no primeiro ano</td></tr><tr><th>Pagamento</th><td>2 parcelas, na assinatura e na entrega</td><td>12 parcelas mensais</td><td>18 parcelas mensais</td></tr><tr><th>Promessa mensurável</th><td>Normas aprovadas pelo Conselho em 120 dias.</td><td>Em 12 meses, as fichas com “nada a declarar” caem de 96% para menos de 30%, e a participação dos cooperados urbanos na assembleia sobe de 2% para 8%.</td><td>Reforma do estatuto pronta para votação na assembleia de 2027 e teste de estresse climático entregue à Central em 6 meses.</td></tr></tbody></table></div><p class="tbl-note">Entre parênteses, o percentual sobre as sobras de 2026, de R$ 32 milhões.</p>
+</div>
+</section>
+
+<section class="block" style="padding-top:0">
+<div class="wrap">
+<div class="task">
+<h2>A reunião de fevereiro</h2>
+<div>
+<p>Cada grupo defende uma proposta: o Grupo 1, a Prumo; o Grupo 2, a Vereda; o Grupo 3, a Horizonte. A tarefa é convencer Helena, Toninho e os outros dois grupos de que a sua proposta é a melhor escolha para a Confluência.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding:0 0 96px">
+<div class="wrap">
+<p class="fine">A Confluência, as consultorias e todos os personagens são fictícios. Os valores em reais, os percentuais e os prazos deste capítulo são ilustrativos.</p>
+</div>
+</section>
+</main>
+
+<!-- ═════════ PROPOSTA 1 (subpágina do Capítulo 4) ═════════ -->
+<main id="proposta-1" class="page">
+<header class="opening mini">
+<div class="wrap">
+<div class="place">Capítulo 4 · Proposta 1 de 3 · Proposta básica</div>
+<h1>Prumo Consultoria ESG</h1>
+<p class="sub">Escreve as regras que faltam e transforma a matriz da Helena em norma de crédito. A implantação fica com a equipe da Confluência.</p>
+</div>
+</header>
+
+<section class="block dil-page">
+<div class="wrap">
+<div class="tbl-wrap"><table class="rule-tbl facts-tbl"><tbody><tr><th>Prazo</th><td>4 meses</td></tr><tr><th>Tempo da equipe</th><td>80 horas da diretoria e dos gerentes no primeiro ano</td></tr><tr><th>Pagamento</th><td>2 parcelas, na assinatura e na entrega</td></tr><tr><th>Quem executa</th><td>A consultoria entrega os textos. A equipe de Helena implanta.</td></tr><tr><th>Promessa mensurável</th><td>Normas aprovadas pelo Conselho em 120 dias.</td></tr></tbody></table></div>
+<div class="tbl-wrap" style="margin-top:48px"><table class="rule-tbl prop-tbl"><thead><tr><th>O que a proposta entrega</th><th class="n">Ano 1</th><th class="n">Ano 2+</th></tr></thead><tbody><tr class="pil"><th colspan="3">Governança<span class="prob"><b>Problema.</b> Um presidente do Conselho que trata da operação direto com analistas e gerentes, crédito de conselheiros e familiares sem regra própria, 70% dos donos sem cadeira no Conselho e nenhum caminho seguro para quem vê algo errado.</span></th></tr><tr><td>Regimento do Conselho e da Diretoria: quem decide o quê, e o Conselho trata da operação só por meio da diretoria</td><td class="n">R$ 35 mil</td><td class="n">R$ 0</td></tr><tr><td>Política de partes relacionadas: o conselheiro declara o crédito próprio e o da família e não vota nele</td><td class="n">R$ 25 mil</td><td class="n">R$ 0</td></tr><tr><td>Revisão do código de conduta, incluindo o funcionário que também é cooperado</td><td class="n">R$ 15 mil</td><td class="n">R$ 0</td></tr><tr><td>Canal de denúncia terceirizado, por telefone e pelo site</td><td class="n">R$ 15 mil</td><td class="n">R$ 30 mil</td></tr><tr><td>Treinamento único de 4 horas para Conselho, diretoria e gerentes</td><td class="n">R$ 20 mil</td><td class="n">R$ 0</td></tr><tr class="sub"><td>Subtotal de governança</td><td class="n">R$ 110 mil</td><td class="n">R$ 30 mil</td></tr><tr class="pil"><th colspan="3">Meio ambiente<span class="prob"><b>Problema.</b> Uma matriz de duas páginas que ainda não é norma, 96% das fichas com “nada a declarar”, ninguém acompanhando o contrato depois da concessão e 40% da carteira em café, exposta a geada e seca.</span></th></tr><tr><td>A matriz de risco socioambiental vira norma de crédito, com manual e campo obrigatório no sistema</td><td class="n">R$ 30 mil</td><td class="n">R$ 0</td></tr><tr><td>Treinamento online de um dia para os analistas de crédito rural</td><td class="n">R$ 25 mil</td><td class="n">R$ 0</td></tr><tr class="sub"><td>Subtotal de meio ambiente</td><td class="n">R$ 55 mil</td><td class="n">R$ 0</td></tr><tr class="pil"><th colspan="3">Pessoas<span class="prob"><b>Problema.</b> Metas que levam a vender consórcio e previdência a quem não precisa, gerentes que saem levando a carteira, Linhares sem voz e sem o seu fundo, e colhedores alojados num galpão na fazenda de um cooperado.</span></th></tr><tr><td>Regra de adequação: consórcio e previdência só com ficha de perfil do cooperado; venda a quem tem mais de 65 anos ou acabou de receber indenização exige uma segunda assinatura</td><td class="n">R$ 30 mil</td><td class="n">R$ 0</td></tr><tr class="sub"><td>Subtotal de pessoas</td><td class="n">R$ 30 mil</td><td class="n">R$ 0</td></tr><tr class="pil"><th colspan="3">Oportunidade<span class="prob">O que a proposta oferece além dos problemas atuais, e que pode trazer benefício à cooperativa e aos cooperados.</span></th></tr><tr><td>Relatório anual de sustentabilidade, simples e sem verificação externa</td><td class="n">R$ 25 mil</td><td class="n">R$ 15 mil</td></tr><tr class="sub"><td>Subtotal de oportunidade</td><td class="n">R$ 25 mil</td><td class="n">R$ 15 mil</td></tr><tr class="tot"><td>Preço total</td><td class="n">R$ 220 mil</td><td class="n">R$ 45 mil</td></tr><tr class="tot2"><td>Percentual das sobras de 2026 (R$ 32 milhões)</td><td class="n">0,7%</td><td class="n">0,1%</td></tr></tbody></table></div>
+<p class="nao"><b>Não incluído no preço.</b> Mudança no estatuto ou na composição do Conselho; acompanhamento dos contratos depois da concessão; metas e bônus dos postos; Linhares.</p>
+<div class="dil-nav" style="margin-top:48px">
+<a href="#" class="back" onclick="return show('governanca')">← Voltar às três propostas</a>
+<a href="#proposta-2" class="next" onclick="return show('proposta-2')"><div><div class="kicker">Proposta 2</div><h3>Vereda Consultoria ESG</h3></div><span class="go">Próxima proposta</span></a>
+</div>
+</div>
+</section>
+</main>
+
+<!-- ═════════ PROPOSTA 2 (subpágina do Capítulo 4) ═════════ -->
+<main id="proposta-2" class="page">
+<header class="opening mini">
+<div class="wrap">
+<div class="place">Capítulo 4 · Proposta 2 de 3 · Proposta intermediária</div>
+<h1>Vereda Consultoria ESG</h1>
+<p class="sub">Escreve as regras, cria quem as faça valer, acompanha os contratos rurais por satélite, muda as metas dos postos e abre caminhos para os cooperados de fora do Sul de Minas serem ouvidos, sem mexer no estatuto.</p>
+</div>
+</header>
+
+<section class="block dil-page">
+<div class="wrap">
+<div class="tbl-wrap"><table class="rule-tbl facts-tbl"><tbody><tr><th>Prazo</th><td>8 meses de implantação e mais 12 de acompanhamento</td></tr><tr><th>Tempo da equipe</th><td>300 horas da diretoria e dos gerentes no primeiro ano</td></tr><tr><th>Pagamento</th><td>12 parcelas mensais</td></tr><tr><th>Quem executa</th><td>A consultoria coordena a implantação, com um gestor da Confluência responsável por cada frente.</td></tr><tr><th>Promessa mensurável</th><td>Em 12 meses, as fichas com “nada a declarar” caem de 96% para menos de 30%, e a participação dos cooperados urbanos na assembleia sobe de 2% para 8%.</td></tr></tbody></table></div>
+<div class="tbl-wrap" style="margin-top:48px"><table class="rule-tbl prop-tbl"><thead><tr><th>O que a proposta entrega</th><th class="n">Ano 1</th><th class="n">Ano 2+</th></tr></thead><tbody><tr class="pil"><th colspan="3">Governança<span class="prob"><b>Problema.</b> Um presidente do Conselho que trata da operação direto com analistas e gerentes, crédito de conselheiros e familiares sem regra própria, 70% dos donos sem cadeira no Conselho e nenhum caminho seguro para quem vê algo errado.</span></th></tr><tr><td>Regimento do Conselho e da Diretoria, política de partes relacionadas e código de conduta, com manual e fluxos de aprovação</td><td class="n">R$ 90 mil</td><td class="n">R$ 15 mil</td></tr><tr><td>Comitê de crédito para operações de conselheiros e familiares, com um membro externo</td><td class="n">R$ 20 mil</td><td class="n">R$ 60 mil</td></tr><tr><td>Canal de denúncia com apuração por terceiro e proteção a quem denuncia</td><td class="n">R$ 25 mil</td><td class="n">R$ 60 mil</td></tr><tr><td>Avaliação anual do Conselho e da diretoria</td><td class="n">R$ 30 mil</td><td class="n">R$ 30 mil</td></tr><tr><td>Pré-assembleias por região (Sul de Minas, Centro-Oeste, BH, Campinas e Linhares), presenciais e pelo aplicativo, sem mudar o estatuto</td><td class="n">R$ 60 mil</td><td class="n">R$ 40 mil</td></tr><tr class="sub"><td>Subtotal de governança</td><td class="n">R$ 225 mil</td><td class="n">R$ 205 mil</td></tr><tr class="pil"><th colspan="3">Meio ambiente<span class="prob"><b>Problema.</b> Uma matriz de duas páginas que ainda não é norma, 96% das fichas com “nada a declarar”, ninguém acompanhando o contrato depois da concessão e 40% da carteira em café, exposta a geada e seca.</span></th></tr><tr><td>A matriz de risco socioambiental vira norma de crédito, com manual e treinamento dos analistas</td><td class="n">R$ 55 mil</td><td class="n">R$ 10 mil</td></tr><tr><td>Acompanhamento por imagem de satélite dos contratos rurais acima de R$ 200 mil, durante todo o contrato</td><td class="n">R$ 60 mil</td><td class="n">R$ 60 mil</td></tr><tr><td>Campanha de seguro rural e de plantio dentro do zoneamento com os cafeicultores</td><td class="n">R$ 30 mil</td><td class="n">R$ 10 mil</td></tr><tr class="sub"><td>Subtotal de meio ambiente</td><td class="n">R$ 145 mil</td><td class="n">R$ 80 mil</td></tr><tr class="pil"><th colspan="3">Pessoas<span class="prob"><b>Problema.</b> Metas que levam a vender consórcio e previdência a quem não precisa, gerentes que saem levando a carteira, Linhares sem voz e sem o seu fundo, e colhedores alojados num galpão na fazenda de um cooperado.</span></th></tr><tr><td>Regra de adequação de produto e revisão das metas: 40% do bônus dos postos passa a depender de qualidade (reclamações e consórcios cancelados no primeiro ano)</td><td class="n">R$ 50 mil</td><td class="n">R$ 0</td></tr><tr><td>Comitê consultivo de cooperados em Linhares e proposta sobre o fundo social levada à assembleia</td><td class="n">R$ 35 mil</td><td class="n">R$ 15 mil</td></tr><tr><td>Pesquisa de clima e plano de carreira para gerentes</td><td class="n">R$ 40 mil</td><td class="n">R$ 20 mil</td></tr><tr class="sub"><td>Subtotal de pessoas</td><td class="n">R$ 125 mil</td><td class="n">R$ 35 mil</td></tr><tr class="pil"><th colspan="3">Oportunidade<span class="prob">O que a proposta oferece além dos problemas atuais, e que pode trazer benefício à cooperativa e aos cooperados.</span></th></tr><tr><td>Linha de crédito para adaptação ao clima (reservatório, recuperação de mata, irrigação com autorização de uso da água), montada com os repasses do BNDES e do BDMG</td><td class="n">R$ 60 mil</td><td class="n">R$ 0</td></tr><tr class="sub"><td>Subtotal de oportunidade</td><td class="n">R$ 60 mil</td><td class="n">R$ 0</td></tr><tr class="tot"><td>Preço total</td><td class="n">R$ 555 mil</td><td class="n">R$ 320 mil</td></tr><tr class="tot2"><td>Percentual das sobras de 2026 (R$ 32 milhões)</td><td class="n">1,7%</td><td class="n">1,0%</td></tr></tbody></table></div>
+<p class="nao"><b>Não incluído no preço.</b> Mudança no estatuto ou na composição do Conselho; o efeito das novas metas sobre a receita de consórcio e previdência; o dinheiro emprestado pela linha de adaptação, que vem dos repasses.</p>
+<div class="dil-nav" style="margin-top:48px">
+<a href="#" class="back" onclick="return show('governanca')">← Voltar às três propostas</a>
+<a href="#proposta-3" class="next" onclick="return show('proposta-3')"><div><div class="kicker">Proposta 3</div><h3>Horizonte Consultoria ESG</h3></div><span class="go">Próxima proposta</span></a>
+</div>
+</div>
+</section>
+</main>
+
+<!-- ═════════ PROPOSTA 3 (subpágina do Capítulo 4) ═════════ -->
+<main id="proposta-3" class="page">
+<header class="opening mini">
+<div class="wrap">
+<div class="place">Capítulo 4 · Proposta 3 de 3 · Proposta ampla</div>
+<h1>Horizonte Consultoria ESG</h1>
+<p class="sub">Faz tudo o que a Vereda faz e vai além: propõe à assembleia uma reforma do estatuto que muda a forma de eleger o Conselho, mede quanto a carteira aguenta outra geada e liga o dinheiro dos cooperados urbanos ao crédito de adaptação no campo.</p>
+</div>
+</header>
+
+<section class="block dil-page">
+<div class="wrap">
+<div class="tbl-wrap"><table class="rule-tbl facts-tbl"><tbody><tr><th>Prazo</th><td>18 meses</td></tr><tr><th>Tempo da equipe</th><td>500 horas da diretoria, dos gerentes e do Conselho no primeiro ano</td></tr><tr><th>Pagamento</th><td>18 parcelas mensais</td></tr><tr><th>Quem executa</th><td>Equipe da consultoria em Varginha, com reunião quinzenal com Helena e com um representante do Conselho.</td></tr><tr><th>Promessa mensurável</th><td>Reforma do estatuto pronta para votação na assembleia de 2027 e teste de estresse climático entregue à Central em 6 meses.</td></tr></tbody></table></div>
+<div class="tbl-wrap" style="margin-top:48px"><table class="rule-tbl prop-tbl"><thead><tr><th>O que a proposta entrega</th><th class="n">Ano 1</th><th class="n">Ano 2+</th></tr></thead><tbody><tr class="pil"><th colspan="3">Governança<span class="prob"><b>Problema.</b> Um presidente do Conselho que trata da operação direto com analistas e gerentes, crédito de conselheiros e familiares sem regra própria, 70% dos donos sem cadeira no Conselho e nenhum caminho seguro para quem vê algo errado.</span></th></tr><tr><td>Regimento, partes relacionadas, código de conduta, comitê de crédito com membro externo, canal de denúncia e avaliação do Conselho, como na Vereda</td><td class="n">R$ 190 mil</td><td class="n">R$ 165 mil</td></tr><tr><td>Núcleos de cooperados por região, com delegados eleitos</td><td class="n">R$ 80 mil</td><td class="n">R$ 50 mil</td></tr><tr><td>Proposta de reforma do estatuto para a assembleia de 2027: Conselho com cadeiras por região, eleição por delegados e limite de dois mandatos seguidos</td><td class="n">R$ 90 mil</td><td class="n">R$ 0</td></tr><tr><td>Comitê de auditoria e riscos do Conselho, com um especialista externo sem voto</td><td class="n">R$ 40 mil</td><td class="n">R$ 90 mil</td></tr><tr><td>Regulamento eleitoral e voto pelo aplicativo com auditoria</td><td class="n">R$ 50 mil</td><td class="n">R$ 0</td></tr><tr class="sub"><td>Subtotal de governança</td><td class="n">R$ 450 mil</td><td class="n">R$ 305 mil</td></tr><tr class="pil"><th colspan="3">Meio ambiente<span class="prob"><b>Problema.</b> Uma matriz de duas páginas que ainda não é norma, 96% das fichas com “nada a declarar”, ninguém acompanhando o contrato depois da concessão e 40% da carteira em café, exposta a geada e seca.</span></th></tr><tr><td>A matriz de risco socioambiental vira norma de crédito, com manual e treinamento dos analistas</td><td class="n">R$ 55 mil</td><td class="n">R$ 10 mil</td></tr><tr><td>Acompanhamento por imagem de satélite de toda a carteira rural, durante todo o contrato</td><td class="n">R$ 75 mil</td><td class="n">R$ 80 mil</td></tr><tr><td>Campanha de seguro rural e de plantio dentro do zoneamento com os cafeicultores</td><td class="n">R$ 30 mil</td><td class="n">R$ 10 mil</td></tr><tr><td>Teste de estresse climático da carteira: quanto sobe a inadimplência e quanto capital falta se vier outra geada ou uma seca</td><td class="n">R$ 70 mil</td><td class="n">R$ 30 mil</td></tr><tr class="sub"><td>Subtotal de meio ambiente</td><td class="n">R$ 230 mil</td><td class="n">R$ 130 mil</td></tr><tr class="pil"><th colspan="3">Pessoas<span class="prob"><b>Problema.</b> Metas que levam a vender consórcio e previdência a quem não precisa, gerentes que saem levando a carteira, Linhares sem voz e sem o seu fundo, e colhedores alojados num galpão na fazenda de um cooperado.</span></th></tr><tr><td>Regra de adequação de produto e revisão das metas dos postos, como na Vereda</td><td class="n">R$ 50 mil</td><td class="n">R$ 0</td></tr><tr><td>Comitê consultivo de cooperados em Linhares e proposta sobre o fundo social levada à assembleia</td><td class="n">R$ 35 mil</td><td class="n">R$ 15 mil</td></tr><tr><td>Educação financeira para os cooperados de Linhares que receberam indenização</td><td class="n">R$ 40 mil</td><td class="n">R$ 20 mil</td></tr><tr><td>Vistoria de alojamento na colheita, com cláusula no contrato de crédito, para cooperados que contratam turmas de colhedores</td><td class="n">R$ 70 mil</td><td class="n">R$ 40 mil</td></tr><tr><td>Pesquisa de clima e plano de carreira para gerentes</td><td class="n">R$ 60 mil</td><td class="n">R$ 20 mil</td></tr><tr class="sub"><td>Subtotal de pessoas</td><td class="n">R$ 255 mil</td><td class="n">R$ 95 mil</td></tr><tr class="pil"><th colspan="3">Oportunidade<span class="prob">O que a proposta oferece além dos problemas atuais, e que pode trazer benefício à cooperativa e aos cooperados.</span></th></tr><tr><td>Linha de crédito para adaptação ao clima, montada com os repasses do BNDES e do BDMG</td><td class="n">R$ 60 mil</td><td class="n">R$ 0</td></tr><tr><td>Aplicação verde no aplicativo: o depósito do cooperado urbano financia a linha de adaptação, com relatório de onde o dinheiro foi parar</td><td class="n">R$ 50 mil</td><td class="n">R$ 15 mil</td></tr><tr><td>Relatório anual de sustentabilidade com verificação externa</td><td class="n">R$ 40 mil</td><td class="n">R$ 40 mil</td></tr><tr class="sub"><td>Subtotal de oportunidade</td><td class="n">R$ 150 mil</td><td class="n">R$ 55 mil</td></tr><tr class="tot"><td>Preço total</td><td class="n">R$ 1.085 mil</td><td class="n">R$ 585 mil</td></tr><tr class="tot2"><td>Percentual das sobras de 2026 (R$ 32 milhões)</td><td class="n">3,4%</td><td class="n">1,8%</td></tr></tbody></table></div>
+<p class="nao"><b>Não incluído no preço.</b> O custo da assembleia extraordinária para votar o estatuto; o efeito das novas metas sobre a receita de consórcio e previdência; capital adicional, se o teste de estresse mostrar que falta.</p>
+<div class="dil-nav" style="margin-top:48px">
+<a href="#" class="back" onclick="return show('governanca')">← Voltar às três propostas</a>
+<a href="#governanca" class="next" onclick="return show('governanca')"><div><div class="kicker">Capítulo 4</div><h3>As três propostas lado a lado</h3></div><span class="go">Voltar ao capítulo</span></a>
+</div>
+</div>
+</section>
+</main>
+
 <!-- ═════════ GABARITO (fora do menu: uso do professor) ═════════ -->
 <main id="gabarito" class="page">
 <header class="opening">
@@ -1293,7 +1484,7 @@
 <script>
   function show(pageId) {
     document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.id === pageId));
-    const navId = pageId.startsWith('dilema-') ? 'valores' : ((pageId.startsWith('pedido-') || pageId.startsWith('ficha-') || pageId === 'matriz' || pageId === 'notas-3') ? 'clima' : pageId);
+    const navId = pageId.startsWith('proposta-') ? 'governanca' : pageId.startsWith('dilema-') ? 'valores' : ((pageId.startsWith('pedido-') || pageId.startsWith('ficha-') || pageId === 'matriz' || pageId === 'notas-3') ? 'clima' : pageId);
     document.querySelectorAll('.topnav a.link').forEach(a => a.classList.toggle('active', a.dataset.page === navId));
     window.scrollTo(0, 0);
     if (window.paintRegua) paintRegua();
